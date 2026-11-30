@@ -19,63 +19,17 @@ St. Thomas Aquinas
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
+.. card:: super_boetium_de_trinitate/index
+   :layout: hero
+   :highlights: Q. 5 · Art. 3 (Abstraction) <super_boetium_de_trinitate/art_03/index>, Q. 6 · Art. 2 (Imagination) <super_boetium_de_trinitate/art_06/index>
 
-   .. container:: home-book-thumb
+.. card:: analytica_posteriora/index
+   :layout: hero
+   :highlights: Book I · Lect. 1 <analytica_posteriora/lect_01/index>
 
-      .. image:: super_boetium_de_trinitate/art_03/figure.svg
-         :alt: Mathematical Abstraction and Intelligible Matter in Aquinas's Commentary on Boethius
-         :target: super_boetium_de_trinitate/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Treatise I · c. 1257–1259 · 6 Articles · 4 Tracks
-
-      **Commentary on Boethius's On the Trinity (Questions V–VI)** — Aquinas's foundational division of speculative science: distinguishing mathematical *abstractio formae* from metaphysical *separatio*, defining *materia intelligibilis*, and showing why mathematical judgment terminates at the imagination.
-
-      .. container:: home-actions
-
-         * :doc:`Open De Trinitate → <super_boetium_de_trinitate/index>`
-         * :doc:`Q. 5, Art. 3 (Abstraction) → <super_boetium_de_trinitate/art_03/index>`
-         * :doc:`Q. 6, Art. 2 (Imagination) → <super_boetium_de_trinitate/art_06/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: analytica_posteriora/lect_01/figure.svg
-         :alt: Demonstrative Certitude in Aquinas's Posterior Analytics Commentary
-         :target: analytica_posteriora/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Treatise II · c. 1270–1272 · 11 Lectures · 4 Tracks
-
-      **Commentary on Aristotle's Posterior Analytics** — An exposition of mathematical demonstration (*apodeixis*): why mathematics holds the highest place in demonstrative certitude, how common conceptions relate to postulates, and how universal principles arise from sense and intellect.
-
-      .. container:: home-actions
-
-         * :doc:`Open Posterior Analytics → <analytica_posteriora/index>`
-         * :doc:`Book I, Lect. 1 → <analytica_posteriora/lect_01/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: metaphysica/lect_05/figure.svg
-         :alt: Discovering Geometric Truth by Dividing Figures in Act (Metaphysics IX)
-         :target: metaphysica/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Treatise V · c. 1270–1272 · 5 Lectures · 4 Tracks
-
-      **Commentary on Aristotle's Metaphysics** — Individual versus common intelligible matter, mathematical intermediates, and the landmark analysis of geometric discovery: geometers bring hidden truths to light by dividing figures in act (Euclid I.32 and III.31).
-
-      .. container:: home-actions
-
-         * :doc:`Open Metaphysics → <metaphysica/index>`
-         * :doc:`Book IX, Lect. 10 (Euclid I.32 & III.31) → <metaphysica/lect_05/index>`
+.. card:: metaphysica/index
+   :layout: hero
+   :highlights: Book IX · Lect. 10 (Euclid I.32 & III.31) <metaphysica/lect_05/index>
 
 .. container:: home-feature-grid
 

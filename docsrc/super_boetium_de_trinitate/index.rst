@@ -15,6 +15,9 @@
 :year_label: ca. 1257–1259
 :tracks: English: index | Latin: title-la
 :excerpt: Aquinas's foundational treatise on the division of speculative science, distinguishing mathematical abstraction of form (abstractio formae) and intelligible matter from metaphysical separation (separatio), and establishing why mathematical judgment terminates at the imagination.
+:kicker: Treatise I · c. 1257–1259 · 6 Articles · 4 Tracks
+:description: Aquinas's foundational division of speculative science: distinguishing mathematical abstractio formae from metaphysical separatio, defining materia intelligibilis.
+:card_image: super_boetium_de_trinitate/art_03/figure.svg
 
 .. _super_boetium_de_trinitate:
 .. _super_boetium_de_trinitate-index:
