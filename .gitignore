@@ -30,3 +30,4 @@ docs/
 docs.bak/
 docsrc/modules/api/
 .doctrees
+docsrc/_static/social/*.png.sha
