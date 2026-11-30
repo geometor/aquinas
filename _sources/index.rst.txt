@@ -84,7 +84,7 @@ Key Features
 
       **Geometric Noetics Apparatus**
 
-      Begin with the :doc:`Prooemium <prooemium/index>`, browse 36 foundational scholastic concepts in the :doc:`Technical Glossary <glossary>`, or trace 113 sources in the :doc:`Bibliography <bibliography>`.
+      Begin with the :doc:`Prooemium <prooemium/index>`, browse 36 foundational scholastic concepts in the :doc:`Technical Glossary <glossary>`, or trace 113 sources in the :doc:`Bibliography </bibliography/index>`.
 
 Reference & Project
 -------------------
@@ -97,7 +97,7 @@ Reference & Project
 
       * :doc:`Introduction (Prooemium) <prooemium/index>` — Aquinas's philosophy of mathematical science
       * :doc:`Master Concordance <concordance>` — 78-locus Hoenen–Aquinas–Aristotle–Euclid matrix
-      * :doc:`Technical Glossary <glossary>`, :doc:`People <people/index>`, & :doc:`Bibliography <bibliography>` — 36 scholastic terms and 113 cited editions
+      * :doc:`Technical Glossary <glossary>`, :doc:`People <people/index>`, & :doc:`Bibliography </bibliography/index>` — 36 scholastic terms and 113 cited editions
 
    .. container:: home-col
 
@@ -120,7 +120,7 @@ Reference & Project
    summa_theologiae/index
    prooemium/index
    concordance
-   bibliography
+   bibliography/index
    people/index
    glossary
    usage/index
