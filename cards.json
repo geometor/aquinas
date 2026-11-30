@@ -75,11 +75,13 @@
       "title": "Commentary on Aristotle’s Posterior Analytics",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/",
       "subtitle": "Expositio libri Posteriorum Analyticorum (c. 1270–1272)",
-      "description": "Aquinas’s exposition of Aristotle’s theory of demonstration: supreme certitude in mathematics, subject-genus vs proper attributes, common conceptions vs postulates, why geometers do not demonstrate of dust diagrams, and the genesis of…",
+      "kicker": "Treatise II · c. 1270–1272 · 11 Lectures · 4 Tracks",
+      "hero_kicker": "Treatise II · c. 1270–1272 · 11 Lectures · 4 Tracks",
+      "description": "An exposition of mathematical demonstration (apodeixis): why mathematics holds the highest place in demonstrative certitude, how common conceptions relate to postulates.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure6.svg",
-      "image_alt": "On the Necessity of Logic and the Most Certain Mode of Demonstration in the Mathematical Sciences",
+      "image_alt": "Commentary on Aristotle’s Posterior Analytics",
       "facets": {
         "author": "St. Thomas Aquinas, O.P. (1225–1274)",
         "year": "1270",
@@ -1210,10 +1212,11 @@
       "title": "Commentary on Aristotle’s On the Soul",
       "url": "https://geometor.github.io/aquinas/de_anima/",
       "subtitle": "Sentencia libri De anima (c. 1267–1268)",
+      "hero_kicker": "ca. 1267–1268 · GEOMETOR Classical Canon · Critical Multi-Track Codex",
       "description": "Aquinas’s psychological foundations for mathematics: why the human soul never understands without turning to phantasms (conversio ad phantasmata), the distinction between physical flesh/bone and spatial continuum, and the hand as organ of…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
       "image_alt": "On Democritus's Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
       "facets": {
         "author": "St. Thomas Aquinas, O.P. (1225–1274)",
@@ -1246,7 +1249,7 @@
       "description": "[lib. 1 l. 11 n. 1 · Marietti #168] After the Philosopher refuted the opinion of those who said without qualification that the soul is moved, here he consequently argues against the opinion of Xenocrates, who added something further…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
       "image_alt": "On Democritus's Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
       "facets": {
         "tags": [
@@ -1271,7 +1274,7 @@
       "description": "[lib. 1 l. 11 n. 1 · Marietti #168] Postquam philosophus improbavit opinionem illorum, qui dixerunt simpliciter animam moveri, hic consequenter arguit contra opinionem Xenocratis, qui supra motum addidit aliquid aliud, scilicet quod anima…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
       "image_alt": "On Democritus's Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
       "labels": [
         "de_anima-lect_01-la",
@@ -1288,7 +1291,7 @@
       "description": "Aquinas comments here on Aristotle‘s De Anima I.4 (408b32–409b18), continuing the critique of kinetic theories of the soul begun at I.3 (406b15–25, where Democritus‘s spherical fire-atoms and Plato‘s Timaeus circles were first paired).…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
       "image_alt": "On Democritus's Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
       "labels": [
         "de_anima-lect_01-notes",
@@ -1305,7 +1308,7 @@
       "description": "In Lecture 11 (Pirotta nos. 168–177), Aquinas expounds Aristotle‘s refutation of Xenocrates’s definition of the soul as a ‘self-moving number.’ Aquinas structures the critique first around the substance of the soul through six dialectical…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
       "image_alt": "On Democritus's Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
       "labels": [
         "de_anima-lect_01-summary",
@@ -1322,7 +1325,7 @@
       "description": "[lib. 2 l. 16 n. 1 · Marietti #438] After the Philosopher determined concerning the visible, here he determines concerning the audible, that is, concerning sound. And this is divided into two parts. In the first, he determines concerning…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
       "image_alt": "On Sound in Act and Potency and Its Fluent Mode of Being in Motion",
       "facets": {
         "tags": [
@@ -1347,7 +1350,7 @@
       "description": "[lib. 2 l. 16 n. 1 · Marietti #438] Postquam philosophus determinavit de visibili, hic determinat de audibili, id est de sono. Et dividitur in duas partes. In prima determinat de sono in communi. In secunda determinat de quadam specie…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
       "image_alt": "On Sound in Act and Potency and Its Fluent Mode of Being in Motion",
       "labels": [
         "de_anima-lect_02-la",
@@ -1364,7 +1367,7 @@
       "description": "Commenting on Aristotle‘s De Anima II.8 (419b4–420a19), Aquinas situates acoustics within Aristotle’s hierarchy of the external senses: sight perceives through a purely spiritual or intentional immutation of the pellucid medium, whereas…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
       "image_alt": "On Sound in Act and Potency and Its Fluent Mode of Being in Motion",
       "labels": [
         "de_anima-lect_02-notes",
@@ -1381,7 +1384,7 @@
       "description": "In Lecture 16 (Pirotta nos. 438–449), Aquinas introduces Aristotle‘s treatise on the audible by solving a methodological puzzle: why does De Anima investigate the physical generation of sound, whereas earlier it treated color only insofar…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
       "image_alt": "On Sound in Act and Potency and Its Fluent Mode of Being in Motion",
       "labels": [
         "de_anima-lect_02-summary",
@@ -1398,7 +1401,7 @@
       "description": "[lib. 3 l. 8 n. 1 · Marietti #699] After the Philosopher determined concerning the possible intellect, which is in potency to intelligible things, here he shows how it is reduced to act. First, he shows that the intellect sometimes comes…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
       "image_alt": "On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm",
       "facets": {
         "tags": [
@@ -1423,7 +1426,7 @@
       "description": "[lib. 3 l. 8 n. 1 · Marietti #699] Postquam philosophus determinavit de intellectu possibili, qui est in potentia ad intelligibilia, hic ostendit quomodo in actum reducatur. Et primo ostendit quod intellectus aliquando fit in actu.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
       "image_alt": "On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm",
       "labels": [
         "de_anima-lect_03-la",
@@ -1440,7 +1443,7 @@
       "description": "Expounding the notoriously terse and contested text of De Anima III.4 (429b5–22), Aquinas weaves together Metaphysics VII (Z.6 and Z.10–11 on essence, individual composites, and intelligible matter) with De Anima III to solve how a single…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
       "image_alt": "On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm",
       "labels": [
         "de_anima-lect_03-notes",
@@ -1457,7 +1460,7 @@
       "description": "Lecture 8 (Pirotta nos. 699–718) is Aquinas’s decisive psychological analysis of intellectual habit, mathematical abstraction, and the proper object of the human mind. Beginning with the transition of the possible intellect from pure…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
       "image_alt": "On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm",
       "labels": [
         "de_anima-lect_03-summary",
@@ -1474,7 +1477,7 @@
       "description": "[lib. 3 l. 12 n. 1 · Marietti #764] After the Philosopher determined concerning the intellect in itself, here he determines concerning the intellect in comparison with sense. And concerning this he does two things: first, he shows of what…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
       "image_alt": "Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction",
       "facets": {
         "tags": [
@@ -1499,7 +1502,7 @@
       "description": "[lib. 3 l. 12 n. 1 · Marietti #764] Postquam philosophus determinavit de intellectu secundum se, hic determinat de intellectu per comparationem ad sensum. Et circa hoc duo facit. Primo ostendit qualis sit motus sensus. Secundo, assimilat…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
       "image_alt": "Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction",
       "labels": [
         "de_anima-lect_04-la",
@@ -1516,7 +1519,7 @@
       "description": "Aquinas expounds De Anima III.7 (431a1–b19), a dense dossier of Aristotelian insights uniting cognitive psychology, theory of action, and philosophy of mathematics. Beginning from the crucial distinction at 431a4–7 between physical…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
       "image_alt": "Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction",
       "labels": [
         "de_anima-lect_04-notes",
@@ -1533,7 +1536,7 @@
       "description": "In Lecture 12 (Pirotta nos. 764–785), Aquinas examines the operation of the intellect in comparison with sensation and appetite. First, he distinguishes physical motion (actus imperfecti, a transitive passage from contrary to contrary…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
       "image_alt": "Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction",
       "labels": [
         "de_anima-lect_04-summary",
@@ -1749,11 +1752,13 @@
       "title": "Commentary on Aristotle’s Metaphysics",
       "url": "https://geometor.github.io/aquinas/metaphysica/",
       "subtitle": "Sententia super Metaphysicam (c. 1270–1272)",
-      "description": "Aquinas’s metaphysical pinnacle of geometric epistemology: individual vs common intelligible matter, the derivation of actuality from motion, and the famous revelation of heuristic discovery: geometers discover truth by dividing figures…",
+      "kicker": "Treatise V · c. 1270–1272 · 5 Lectures · 4 Tracks",
+      "hero_kicker": "Treatise V · c. 1270–1272 · 5 Lectures · 4 Tracks",
+      "description": "Individual versus common intelligible matter, mathematical intermediates, and the landmark analysis of geometric discovery: geometers bring hidden truths to light by dividing figures in act…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
-      "image_alt": "On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
+      "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
+      "image_alt": "Commentary on Aristotle’s Metaphysics",
       "facets": {
         "author": "St. Thomas Aquinas, O.P. (1225–1274)",
         "year": "1270",
@@ -1785,7 +1790,7 @@
       "description": "[lib. 5 l. 9 n. 1 · Marietti #885] Here the Philosopher distinguishes in how many ways being is spoken of. And concerning this he does three things. First, he divides being into being per se and being per accidens. Second, he…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
       "image_alt": "On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
       "facets": {
         "tags": [
@@ -1810,7 +1815,7 @@
       "description": "[lib. 5 l. 9 n. 1 · Marietti #885] Hic philosophus distinguit quot modis dicitur ens. Et circa hoc tria facit. Primo distinguit ens in ens per se et per accidens. Secundo distinguit modos entis per accidens, ibi, secundum accidens quidem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
       "image_alt": "On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
       "labels": [
         "metaphysica-lect_01-la",
@@ -1827,7 +1832,7 @@
       "description": "Aquinas’s exposition of Metaphysics Δ.7 (1017a7–b9) transforms Aristotle‘s compact lexical entry into a foundational treatise on analogical predication and the architecture of the categories (paralleled in In III Physicorum, lect. 5, in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
       "image_alt": "On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
       "labels": [
         "metaphysica-lect_01-notes",
@@ -1844,7 +1849,7 @@
       "description": "Commenting on Aristotle‘s philosophical lexicon (Metaphysics Δ.7, 1017a7–b9), Aquinas distinguishes ens per accidens (accidental predication across a common subject) from ens per se, which he subdivides into three fundamental orders…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
       "image_alt": "On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
       "labels": [
         "metaphysica-lect_01-summary",
@@ -1861,7 +1866,7 @@
       "description": "[lib. 7 l. 10 n. 1 · Marietti #1482] Because the solution set forth above was not in every respect manifest—for he had not yet shown how parts are prior and posterior, nor again had he distinguished the universal composite from the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
       "image_alt": "On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter",
       "facets": {
         "tags": [
@@ -1886,7 +1891,7 @@
       "description": "[lib. 7 l. 10 n. 1 · Marietti #1482] Quia solutio superius posita non erat usquequaque manifesta, nondum enim ostenderat quomodo partes sunt priores et posteriores, nec iterum distinxerat compositum universale a particulari, nec etiam…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
       "image_alt": "On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter",
       "labels": [
         "metaphysica-lect_02-la",
@@ -1903,7 +1908,7 @@
       "description": "Expositing Metaphysics Z.10 (1034b20–1036a25), Aquinas brings crisp scholastic order to one of the most intricate chapters in the Aristotelian corpus. He introduces a fourfold distinction—form (forma), universal species (quod quid erat…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
       "image_alt": "On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter",
       "labels": [
         "metaphysica-lect_02-notes",
@@ -1920,7 +1925,7 @@
       "description": "Expositing Metaphysics Z.10 (1034b20–1036a25), Aquinas resolves whether the parts of a whole are prior to the whole and enter its definition. He distinguishes parts of the form or ratio—which are prior to the composite and belong to the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
       "image_alt": "On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter",
       "labels": [
         "metaphysica-lect_02-summary",
@@ -1937,7 +1942,7 @@
       "description": "[lib. 7 l. 11 n. 1 · Marietti #1501] In this part he resolves a certain doubt that could arise from the solution of the preceding question. For in solving the preceding question he had distinguished between the parts of the species and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
       "image_alt": "How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter",
       "facets": {
         "tags": [
@@ -1962,7 +1967,7 @@
       "description": "[lib. 7 l. 11 n. 1 · Marietti #1501] In ista parte determinat quamdam dubitationem, quae poterat oriri ex solutione praemissae quaestionis. Distinxerat enim, solvendo praemissam quaestionem, inter partes speciei, et partes individui, quod…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
       "image_alt": "How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter",
       "labels": [
         "metaphysica-lect_03-la",
@@ -1979,7 +1984,7 @@
       "description": "In Metaphysics Z.11 (1036a26–1037b7), Aquinas tracks Aristotle‘s polemic against two wings of the Old Academy: Platonists who collapsed mathematical objects directly into Ideal Numbers (identifying the straight line itself with the Dyad…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
       "image_alt": "How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter",
       "labels": [
         "metaphysica-lect_03-notes",
@@ -1996,7 +2001,7 @@
       "description": "Continuing into Metaphysics Z.11 (1036a26–1037b7), Aquinas confronts the Platonic and Pythagorean error—including the misleading ‘parable of Socrates the Younger’—which argued that just as bronze forms no part of the circle’s essence…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
       "image_alt": "How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter",
       "labels": [
         "metaphysica-lect_03-summary",
@@ -2013,7 +2018,7 @@
       "description": "[lib. 9 l. 3 n. 1 · Marietti #1795] After the Philosopher has above compared potencies with one another, he here begins to show how potency and act stand in relation to the same subject; and this text is divided into two parts. In the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
       "image_alt": "How the Name and Notion of Actuality Are Derived First from Sensible Motion",
       "facets": {
         "tags": [
@@ -2038,7 +2043,7 @@
       "description": "[lib. 9 l. 3 n. 1 · Marietti #1795] Postquam philosophus comparavit superius potentias adinvicem, hic incipit ostendere quomodo potentia et actus se habent in eodem subiecto: et dividitur in duas partes. In prima excludit quorumdam falsas…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
       "image_alt": "How the Name and Notion of Actuality Are Derived First from Sensible Motion",
       "labels": [
         "metaphysica-lect_04-la",
@@ -2055,7 +2060,7 @@
       "description": "Commenting on Metaphysics Θ.3–4 (1046b29–1047b30), Aquinas confronts the Megarian school (Eucleides of Megara and his followers, whom Aristotle names in 1046b29), who collapsed dynamis into energeia out of deterministic convictions.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
       "image_alt": "How the Name and Notion of Actuality Are Derived First from Sensible Motion",
       "labels": [
         "metaphysica-lect_04-notes",
@@ -2072,7 +2077,7 @@
       "description": "Commenting on Metaphysics Θ.3–4 (1046b29–1047b30), Aquinas first refutes the Megarian thesis that potency exists only when acting—showing that it abolishes habitual art and geometry, resurrects Protagorean subjectivism regarding sensible…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
       "image_alt": "How the Name and Notion of Actuality Are Derived First from Sensible Motion",
       "labels": [
         "metaphysica-lect_04-summary",
@@ -2089,7 +2094,7 @@
       "description": "[lib. 9 l. 10 n. 1 · Marietti #1883] After the Philosopher has compared act and potency with respect to the prior and the posterior, he here compares them with respect to good and evil; and concerning this he does two things. First, he…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
       "image_alt": "On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)",
       "facets": {
         "tags": [
@@ -2114,7 +2119,7 @@
       "description": "[lib. 9 l. 10 n. 1 · Marietti #1883] Postquam comparavit philosophus actum et potentiam secundum prius et posterius, hic comparat ea secundum bonum et malum; et circa hoc duo facit. Primo dicit quod in bonis, actus est melior potentia.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
       "image_alt": "On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)",
       "labels": [
         "metaphysica-lect_05-la",
@@ -2131,7 +2136,7 @@
       "description": "In Metaphysics Θ.9 (1051a21–33), Aristotle compressed two famous geometric proofs into ten terse, elliptical Greek lines that baffled commentators from Alexander of Aphrodisias to pseudo-Alexander and Averroes. Aquinas’s exposition in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
       "image_alt": "On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)",
       "labels": [
         "metaphysica-lect_05-notes",
@@ -2148,7 +2153,7 @@
       "description": "Expositing Metaphysics Θ.9 (1051a4–33), Aquinas first shows why actuality is better than potency in good things (and worse in evils, excluding evil and corruption from eternal beings lacking potency) and then delivers the locus classicus…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
       "image_alt": "On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)",
       "labels": [
         "metaphysica-lect_05-summary",
@@ -2854,10 +2859,11 @@
       "title": "Commentaries on Physics and On the Heavens",
       "url": "https://geometor.github.io/aquinas/physica/",
       "subtitle": "In octo libros Physicorum et In libros De caelo et mundo expositio (c. 1268–1273)",
+      "hero_kicker": "ca. 1268–1273 · GEOMETOR Classical Canon · Critical Multi-Track Codex",
       "description": "Aquinas’s physical doctrine on mathematical entities: abstrahentium non est mendacium (no falsehood in abstraction), immobile place grounding rigid translation, the impossibility of composing a continuum from indivisible points, and…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
       "image_alt": "How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
       "facets": {
         "author": "St. Thomas Aquinas, O.P. (1225–1274)",
@@ -2890,7 +2896,7 @@
       "description": "[lib. 2 l. 3 n. 1] After the Philosopher has shown what nature is and in how many ways it is spoken of, here he consequently intends to show what things natural science considers. And it is divided into two parts: in the first, he shows…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
       "image_alt": "How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
       "facets": {
         "tags": [
@@ -2915,7 +2921,7 @@
       "description": "[lib. 2 l. 3 n. 1] Postquam philosophus ostendit quid sit natura et quot modis dicitur, hic consequenter intendit ostendere de quibus considerat scientia naturalis. Et dividitur in partes duas: in prima ostendit quomodo differat naturalis…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
       "image_alt": "How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
       "labels": [
         "physica-lect_01-la",
@@ -2932,7 +2938,7 @@
       "description": "Aquinas’s exposition comments on Aristotle‘s Physics II.2 (193b22–194a12), the locus classicus distinguishing natural philosophy (physike) from mathematics against Platonic Realism. Where Aristotle tersely remarks that the mathematician…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
       "image_alt": "How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
       "labels": [
         "physica-lect_01-notes",
@@ -2949,7 +2955,7 @@
       "description": "Aquinas examines how mathematics and natural philosophy can treat the very same geometric realities—points, lines, surfaces, and solid bodies—without collapsing into a single science. Beginning with two aporiae (that natural bodies…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
       "image_alt": "How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
       "labels": [
         "physica-lect_01-summary",
@@ -2966,7 +2972,7 @@
       "description": "[lib. 3 l. 5 n. 1] After the Philosopher has shown that motion is the act of the mobile and of the mover, he now raises a certain doubt concerning what has gone before. And first, he raises the doubt; second, he resolves it, at Yet…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
       "image_alt": "On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating",
       "facets": {
         "tags": [
@@ -2991,7 +2997,7 @@
       "description": "[lib. 3 l. 5 n. 1] Postquam philosophus ostendit quod motus est actus mobilis et moventis, nunc movet quandam dubitationem circa praemissa. Et primo movet dubitationem: secundo solvit, ibi: at neque actum et cetera. Circa primum duo…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
       "image_alt": "On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating",
       "labels": [
         "physica-lect_02-la",
@@ -3008,7 +3014,7 @@
       "description": "Commenting on Physics III.3 (202a13–202b29), Aquinas resolves Aristotle‘s famous aporia on the locus of motion—whether teaching (didaxis) and learning (mathesis), or action (poiesis) and passion (pathesis), are two motions or one—using…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
       "image_alt": "On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating",
       "labels": [
         "physica-lect_02-notes",
@@ -3025,7 +3031,7 @@
       "description": "Commenting on Aristotle‘s dialectical investigation into where motion resides relative to mover and moved, Aquinas demonstrates that action (the act of the active principle) and passion (the act of the passive principle) are numerically…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
       "image_alt": "On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating",
       "labels": [
         "physica-lect_02-summary",
@@ -3042,7 +3048,7 @@
       "description": "[lib. 4 l. 7 n. 1] After the Philosopher has defined place, here he shows how something is in place. And concerning this he does two things: first, he shows how something is simply in place, and how not; second, he shows how that which is…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
       "image_alt": "On the Definition of Immobile Place from Local Translation and Themistius's Solution",
       "facets": {
         "tags": [
@@ -3067,7 +3073,7 @@
       "description": "[lib. 4 l. 7 n. 1] Postquam philosophus definivit locum, hic ostendit qualiter aliquid sit in loco. Et circa hoc duo facit: primo ostendit qualiter aliquid simpliciter sit in loco, et qualiter non; secundo ostendit quomodo illud quod non…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
       "image_alt": "On the Definition of Immobile Place from Local Translation and Themistius's Solution",
       "labels": [
         "physica-lect_03-la",
@@ -3084,7 +3090,7 @@
       "description": "Aquinas expounds Physics IV.5 (212a31–212b29), where Aristotle applies his definition of place—the first immobile boundary of what contains (to tou periechontos peras akinēton prōton, 212a20)—to the cosmos as a whole. Because the aporia…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
       "image_alt": "On the Definition of Immobile Place from Local Translation and Themistius's Solution",
       "labels": [
         "physica-lect_03-notes",
@@ -3101,7 +3107,7 @@
       "description": "Having established Aristotle‘s definition of immobile place as the innermost immobile surface of the containing body, Aquinas confronts the classic cosmological and topological aporia of the outermost celestial sphere: since nothing…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
       "image_alt": "On the Definition of Immobile Place from Local Translation and Themistius's Solution",
       "labels": [
         "physica-lect_03-summary",
@@ -3118,7 +3124,7 @@
       "description": "[lib. 6 l. 1 n. 1] After the Philosopher has made determinations concerning the division of motion into its species, and concerning the unity and contrariety of motions and rests, in this sixth book he intends to determine the things that…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
       "image_alt": "That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points",
       "facets": {
         "tags": [
@@ -3143,7 +3149,7 @@
       "description": "[lib. 6 l. 1 n. 1] Postquam philosophus determinavit de divisione motus in suas species, et de unitate et contrarietate motuum et quietum, in hoc sexto libro intendit determinare ea quae pertinent ad divisionem motus, secundum quod…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
       "image_alt": "That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points",
       "labels": [
         "physica-lect_04-la",
@@ -3160,7 +3166,7 @@
       "description": "Aquinas comments on the celebrated opening chapter of Physics VI (231a21–231b18), where Aristotle launches his refutation of spatial, temporal, and kinematic atomism (directed historically against Democritus, Xenocrates’ indivisible…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
       "image_alt": "That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points",
       "labels": [
         "physica-lect_04-notes",
@@ -3177,7 +3183,7 @@
       "description": "Opening Book VI on the quantitative divisibility of motion, Aquinas presents Aristotle‘s apodictic demonstration that no continuum—whether a geometric line, temporal duration, or continuous motion—can be composed out of indivisibles (such…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
       "image_alt": "That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points",
       "labels": [
         "physica-lect_04-summary",
@@ -3194,7 +3200,7 @@
       "description": "[lib. 1 l. 2 n. 1] After the Philosopher has shown by way of prologue that bodies and magnitudes must be treated in natural science, here he begins to pursue his principal purpose. And because, as was said above, in this work Aristotle…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
       "image_alt": "On the Perfection of Three-Dimensional Body and the Geometers' Mode of Speaking of a Moving Point",
       "facets": {
         "tags": [
@@ -3219,7 +3225,7 @@
       "description": "[lib. 1 l. 2 n. 1] Postquam philosophus ostendit prooemialiter quod determinandum est de corporibus et magnitudinibus in scientia naturali, hic incipit prosequi principale propositum. Et quia, ut supra dictum est, in hoc libro…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
       "image_alt": "On the Perfection of Three-Dimensional Body and the Geometers' Mode of Speaking of a Moving Point",
       "labels": [
         "physica-lect_05-la",
@@ -3236,7 +3242,7 @@
       "description": "Commenting on the opening argument of De Caelo I.1 (268a1–268b10), Aquinas harmonizes the formal definition of the continuum in Categories 6 (5a1–2: parts joined at a common boundary, pros hena koinon horon) with the material definition…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
       "image_alt": "On the Perfection of Three-Dimensional Body and the Geometers' Mode of Speaking of a Moving Point",
       "labels": [
         "physica-lect_05-notes",
@@ -3253,7 +3259,7 @@
       "description": "Launching the treatise on the corporeal universe, Aquinas synthesizes Aristotle‘s dual definitions of the continuum—the formal logical definition of the Categories (that whose parts are joined at one common boundary) and the material…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
       "image_alt": "On the Perfection of Three-Dimensional Body and the Geometers' Mode of Speaking of a Moving Point",
       "labels": [
         "physica-lect_05-summary",
@@ -3270,7 +3276,7 @@
       "description": "[lib. 2 l. 2 n. 1] After the Philosopher has made determinations concerning the perpetuity of the heaven, here he treats of the diversity of its parts. And first, he treats of the diversity of the parts of the heaven taken according to…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
       "image_alt": "On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures",
       "facets": {
         "tags": [
@@ -3295,7 +3301,7 @@
       "description": "[lib. 2 l. 2 n. 1] Postquam philosophus determinavit de perpetuitate caeli, hic determinat de diversitate partium eius. Et primo determinat de diversitate partium caeli quae accipiuntur secundum diversitatem situs in eodem caelo; secundo…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
       "image_alt": "On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures",
       "labels": [
         "physica-lect_06-la",
@@ -3312,7 +3318,7 @@
       "description": "Aquinas comments here on the first half of De Caelo II.2 (284b6–285b8), where Aristotle critiques the Pythagorean attribution of right and left to the cosmos (cf. Metaphysics I.5, 986a22–26, the ten-column systoichia of principles) by…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
       "image_alt": "On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures",
       "labels": [
         "physica-lect_06-notes",
@@ -3329,7 +3335,7 @@
       "description": "Investigating whether positional polarities such as right and left belong intrinsically to the celestial sphere as the Pythagoreans claimed, Aquinas develops a rigorous ontology of directional orientation (differentiae positionum) across…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
       "image_alt": "On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures",
       "labels": [
         "physica-lect_06-summary",
@@ -3365,7 +3371,7 @@
       "description": "Across the history of Western mathematics and philosophy, few problems have proved deeper than the paradox of geometric exactitude and necessity. A circle traced by a brass compass upon parchment or rendered as pixels upon a screen is…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
       "image_alt": "Aquinas Philosophy of Geometry",
       "labels": [
         "prooemium",
@@ -3381,7 +3387,7 @@
       "description": "Hic codex colligit atque integre exhibet triginta septem lectiones et articulos capitales quibus Sanctus Thomas de Aquino (1225–1274) naturam, obiectum, methodum et certitudinem scientiae mathematicae fundavit. Omnes textus Latini (613…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
       "image_alt": "Aquinas Philosophy of Geometry",
       "labels": [
         "prooemium-la"
@@ -3396,7 +3402,7 @@
       "description": "Within the geometor workspace, geometor-aquinas bridges the classical mathematical canon (euclid, elements, pappus, pacioli) and the modern epistemological synthesis of Peter Hoenen (hoenen). When Fra Luca Pacioli argued in De Divina…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
       "image_alt": "Aquinas Philosophy of Geometry",
       "labels": [
         "prooemium-notes"
@@ -3411,7 +3417,7 @@
       "description": "This Codex unites the foundational primary texts in which St. Thomas Aquinas establishes the ontology, psychology, logic, and heuristic discovery of geometry across six canonical treatises.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
       "image_alt": "Aquinas Philosophy of Geometry",
       "labels": [
         "prooemium-summary"
@@ -3464,7 +3470,7 @@
       "description": "[I q. 7 a. 1 arg. 1] We proceed thus to the first article. It seems that God is not infinite. For everything infinite is imperfect, since it has the character of part and of matter, as is said in Book III of the Physics. But God is most…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
       "image_alt": "Being Itself as Most Formal of All; the Geometer's Infinite Line; Apprehending Absolute Being",
       "facets": {
         "tags": [
@@ -3489,7 +3495,7 @@
       "description": "[I q. 7 a. 1 arg. 1] Ad primum sic proceditur. Videtur quod Deus non sit infinitus. Omne enim infinitum est imperfectum, quia habet rationem partis et materiae, ut dicitur in III Physic. Sed Deus est perfectissimus. Ergo non est infinitus.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
       "image_alt": "Being Itself as Most Formal of All; the Geometer's Infinite Line; Apprehending Absolute Being",
       "labels": [
         "summa_theologiae-art_01-la",
@@ -3506,7 +3512,7 @@
       "description": "In Summa Theologiae I, q. 7, a. 1 and 3, Aquinas transforms Aristotle‘s critique of the actual infinite (Physics III.4–8 and De Caelo I.5–7) by synthesizing it with Neoplatonic-Christian participation metaphysics (John Damascene and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
       "image_alt": "Being Itself as Most Formal of All; the Geometer's Infinite Line; Apprehending Absolute Being",
       "labels": [
         "summa_theologiae-art_01-notes",
@@ -3523,7 +3529,7 @@
       "description": "These three articles from the Prima Pars establish the metaphysical polarity between quantitative limitation and subsistent esse, together with the abstractive power of created intellect. In Question 7, Article 1, Aquinas distinguishes…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
       "image_alt": "Being Itself as Most Formal of All; the Geometer's Infinite Line; Apprehending Absolute Being",
       "labels": [
         "summa_theologiae-art_01-summary",
@@ -3540,7 +3546,7 @@
       "description": "[I q. 84 a. 6 arg. 1] We proceed thus to the sixth article. It seems that intellectual knowledge is not received from sensible things. For Augustine says in the Book of Eighty-Three Questions that the pureness of truth is not to be…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
       "image_alt": "On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction",
       "facets": {
         "tags": [
@@ -3565,7 +3571,7 @@
       "description": "[I q. 84 a. 6 arg. 1] Ad sextum sic proceditur. Videtur quod intellectiva cognitio non accipiatur a rebus sensibilibus. Dicit enim Augustinus, in libro octoginta trium quaest., quod non est expectanda sinceritas veritatis a corporis…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
       "image_alt": "On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction",
       "labels": [
         "summa_theologiae-art_02-la",
@@ -3582,7 +3588,7 @@
       "description": "Written at the height of Aquinas’s maturity (c. 1267–1268, contemporary with his Sentencia libri De anima in Part III of this Codex), Questions 84 and 85 orchestrate a grand historical dialectic among Democritus (De Somno, De Generatione…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
       "image_alt": "On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction",
       "labels": [
         "summa_theologiae-art_02-notes",
@@ -3599,7 +3605,7 @@
       "description": "In the Treatise on Man, Aquinas delivers his definitive account of human intellectual cognition. Question 84, Article 6 traces an Aristotelian middle path between Democritus (who reduced intellect to passive sensory effluxes) and Plato…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
       "image_alt": "On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction",
       "labels": [
         "summa_theologiae-art_02-summary",
@@ -3616,7 +3622,7 @@
       "description": "[q. 7 a. 2 arg. 1] For Damascene says in Book I of On the Orthodox Faith: That God is, indeed, is manifest to us; yet what He is according to substance and nature is altogether incomprehensible and unknown. Now one and the same thing…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
       "image_alt": "That Esse Is the Actuality of All Acts and the Perfection of All Perfections",
       "facets": {
         "tags": [
@@ -3641,7 +3647,7 @@
       "description": "[q. 7 a. 2 arg. 1] Dicit enim Damascenus, in I Lib. Orth. fidei: quoniam quidem Deus est, manifestum est nobis; quid vero sit secundum substantiam et naturam, incomprehensibile est omnino et ignotum. Non autem potest esse idem notum et…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
       "image_alt": "That Esse Is the Actuality of All Acts and the Perfection of All Perfections",
       "labels": [
         "summa_theologiae-art_03-la",
@@ -3658,7 +3664,7 @@
       "description": "De Potentia q. 7, a. 2 (disputed at Rome c. 1265–1266) represents Aquinas’s most daring metaphysical synthesis, weaving together Aristotle (Metaphysics IV, V.7, Posterior Analytics I–II, On Interpretation I.1), Boethius (De Hebdomadibus)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
       "image_alt": "That Esse Is the Actuality of All Acts and the Perfection of All Perfections",
       "labels": [
         "summa_theologiae-art_03-notes",
@@ -3675,7 +3681,7 @@
       "description": "Addressing eleven incisive objections against the identity of essence and esse in God, Aquinas constructs a rigorous causal and metaphysical demonstration. Because all created causes, despite differing in their proper specific effects…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
       "image_alt": "That Esse Is the Actuality of All Acts and the Perfection of All Perfections",
       "labels": [
         "summa_theologiae-art_03-summary",
@@ -3692,7 +3698,7 @@
       "description": "[q. 10 a. 6 arg. 1] For between things that do not share in matter there can be neither action nor passion, as is clear through Boethius in the book On the Two Natures and through the Philosopher in the book On Generation and Corruption.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
       "image_alt": "Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles",
       "facets": {
         "tags": [
@@ -3717,7 +3723,7 @@
       "description": "[q. 10 a. 6 arg. 1] Eorum enim quae non communicant in materia, non potest esse actio et passio, ut per Boetium in Lib. de duabus naturis patet et per philosophum in libro de generatione. Sed mens nostra non communicat in materia cum…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
       "image_alt": "Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles",
       "labels": [
         "summa_theologiae-art_04-la",
@@ -3734,7 +3740,7 @@
       "description": "Disputed at Paris c. 1256–1259, De Veritate q. 10, a. 6 presents Aquinas’s earliest comprehensive map of ancient and medieval epistemology, testing Aristotle‘s De Anima III.4–5 and Posterior Analytics I.18 and II.19 against nine…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
       "image_alt": "Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles",
       "labels": [
         "summa_theologiae-art_04-notes",
@@ -3751,7 +3757,7 @@
       "description": "In this masterly disputed question on the mind (De Mente), Aquinas classifies and critiques four historical accounts of the origin of science—two purely extrinsic (Platonic separate Ideas and Avicenna‘s separate intelligentia agens) and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
       "image_alt": "Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles",
       "labels": [
         "summa_theologiae-art_04-summary",
@@ -3766,10 +3772,11 @@
       "title": "Summa Theologiae and Disputed Questions",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/",
       "subtitle": "Summa Theologiae et Quaestiones Disputatae de Potentia et de Veritate (c. 1256–1273)",
+      "hero_kicker": "ca. 1256–1273 · GEOMETOR Classical Canon · Critical Multi-Track Codex",
       "description": "Aquinas’s mature theological syntheses: Ipsum Esse as the actuality of all acts, the geometer’s infinite line, turning to phantasms in the Summa Theologiae, and the origin of indemonstrable principles in De Potentia and De Veritate.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
       "image_alt": "Being Itself as Most Formal of All; the Geometer's Infinite Line; Apprehending Absolute Being",
       "facets": {
         "author": "St. Thomas Aquinas, O.P. (1225–1274)",
@@ -3816,7 +3823,7 @@
       "description": "[pars 3 q. 5 pr.] Here there is a twofold question. The first concerns the division of speculative science, which he sets down in the text. The second concerns the modes which he attributes to the parts of speculative science. Concerning…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
       "image_alt": "Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
       "facets": {
         "tags": [
@@ -3841,7 +3848,7 @@
       "description": "[pars 3 q. 5 pr.] Hic est duplex quaestio. Prima de divisione speculativae, quam in littera ponit. Secunda de modis, quos partibus speculativae attribuit. Circa primum quaeruntur quattuor.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
       "image_alt": "Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
       "labels": [
         "super_boetium_de_trinitate-art_01-la",
@@ -3858,7 +3865,7 @@
       "description": "Aquinas constructs his division of theoretical philosophy by synthesizing Boethius‘s De Trinitate (c. 2) with three canonical Aristotelian loci: Metaphysics VI.1 (1026a10–19), which establishes physics, mathematics, and theology according…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
       "image_alt": "Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
       "labels": [
         "super_boetium_de_trinitate-art_01-notes",
@@ -3875,7 +3882,7 @@
       "description": "Ten objections challenge the Boethian and Aristotelian division of theoretical philosophy into physics, mathematics, and theology. They argue successively from Aristotle‘s three intellectual virtues in Ethics VI (wisdom, science…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
       "image_alt": "Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
       "labels": [
         "super_boetium_de_trinitate-art_01-summary",
@@ -3892,7 +3899,7 @@
       "description": "[pars 3 q. 5 a. 2 arg. 1] We proceed thus to the second article. It seems that natural science does not treat of those things that exist in motion and matter. For matter is the principle of individuation. Now no science treats of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
       "image_alt": "Whether Natural Philosophy Treats of What Exists in Motion and Matter",
       "facets": {
         "tags": [
@@ -3917,7 +3924,7 @@
       "description": "[pars 3 q. 5 a. 2 arg. 1] Ad secundum sic proceditur. Videtur quod scientia naturalis non sit de his quae sunt in motu et materia. Materia enim est individuationis principium. Sed nulla scientia est de individuis, sed de solis…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
       "image_alt": "Whether Natural Philosophy Treats of What Exists in Motion and Matter",
       "labels": [
         "super_boetium_de_trinitate-art_02-la",
@@ -3934,7 +3941,7 @@
       "description": "Article 2 rests upon Aristotle‘s anti-Platonic polemic in Metaphysics I.6 (987a32–b10) and VII.7–11 (1033a24–1037a10), together with Physics II.2 and VIII.5–10 and On the Soul III.4 (429b10–22). Whereas Plato inferred from Cratylean…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
       "image_alt": "Whether Natural Philosophy Treats of What Exists in Motion and Matter",
       "labels": [
         "super_boetium_de_trinitate-art_02-notes",
@@ -3951,7 +3958,7 @@
       "description": "Seven objections question how a true demonstrative science of mobile and material things is possible at all: matter is the principle of individuation whereas science treats solely of universals; intellection inherently abstracts from…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
       "image_alt": "Whether Natural Philosophy Treats of What Exists in Motion and Matter",
       "labels": [
         "super_boetium_de_trinitate-art_02-summary",
@@ -3968,7 +3975,7 @@
       "description": "[pars 3 q. 5 a. 3 arg. 1] We proceed thus to the third article. It seems that mathematical consideration is not without matter concerning things that have their being in matter. For since truth consists in the adequation of thing and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
       "image_alt": "Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)",
       "facets": {
         "tags": [
@@ -3993,7 +4000,7 @@
       "description": "[pars 3 q. 5 a. 3 arg. 1] Ad tertium sic proceditur. Videtur quod mathematica consideratio non sit sine materia de his quae habent esse in materia. Cum enim veritas consistat in adaequatione rei ad intellectum, oportet esse falsitatem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
       "image_alt": "Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)",
       "labels": [
         "super_boetium_de_trinitate-art_03-la",
@@ -4010,7 +4017,7 @@
       "description": "This article—universally recognized as Aquinas’s masterwork on the philosophy of mathematics—weaves together On the Soul III.6 (430a26–b6, the understanding of indivisibles versus composition and division), Physics II.2 (193b31–35…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
       "image_alt": "Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)",
       "labels": [
         "super_boetium_de_trinitate-art_03-notes",
@@ -4027,7 +4034,7 @@
       "description": "Eight objections challenge the claim that mathematics considers material realities without matter and motion: considering material things without matter seems to violate truth as adaequatio rei et intellectus; every science must consider…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
       "image_alt": "Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)",
       "labels": [
         "super_boetium_de_trinitate-art_03-summary",
@@ -4044,7 +4051,7 @@
       "description": "[pars 3 q. 5 a. 4 arg. 1] We proceed thus to the fourth article. It seems that divine science does not treat of things separated from motion and matter. For divine science seems above all to treat of God. Yet we cannot arrive at the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
       "image_alt": "Whether Divine Science Treats of What Exists Without Matter and Motion",
       "facets": {
         "tags": [
@@ -4069,7 +4076,7 @@
       "description": "[pars 3 q. 5 a. 4 arg. 1] Ad quartum sic proceditur. Videtur quod scientia divina non sit de rebus a motu et materia separatis. Scientia enim divina maxime videtur esse de Deo. Sed ad Dei cognitionem pervenire non possumus nisi per…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
       "image_alt": "Whether Divine Science Treats of What Exists Without Matter and Motion",
       "labels": [
         "super_boetium_de_trinitate-art_04-la",
@@ -4086,7 +4093,7 @@
       "description": "In reconciling Aristotle‘s two characterizations of first philosophy—as the universal science of being insofar as it is being (Metaphysics IV.1, 1003a21) and as theology studying immobile, separable divine substance (Metaphysics VI.1…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
       "image_alt": "Whether Divine Science Treats of What Exists Without Matter and Motion",
       "labels": [
         "super_boetium_de_trinitate-art_04-notes",
@@ -4103,7 +4110,7 @@
       "description": "Eight objections argue that divine science cannot treat realities wholly separated from matter and motion: human reason reaches God only through visible material effects (Romans 1); Scripture, Augustine, and Plato speak of divine wisdom…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
       "image_alt": "Whether Divine Science Treats of What Exists Without Matter and Motion",
       "labels": [
         "super_boetium_de_trinitate-art_04-summary",
@@ -4120,7 +4127,7 @@
       "description": "[pars 3 q. 6 pr.] Next we inquire concerning the modes which he attributes to the speculative sciences. And concerning this, four points are asked.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
       "image_alt": "Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things",
       "facets": {
         "tags": [
@@ -4145,7 +4152,7 @@
       "description": "[pars 3 q. 6 pr.] Deinde quaeritur de modis quos scientiis speculativis attribuit. Et circa hoc quaeruntur quattuor.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
       "image_alt": "Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things",
       "labels": [
         "super_boetium_de_trinitate-art_05-la",
@@ -4162,7 +4169,7 @@
       "description": "Expounding Boethius‘s famous methodological triad (De Trinitate c. 2: in naturalibus rationabiliter, in mathematicis disciplinaliter, in divinis intellectualiter), Aquinas synthesizes Posterior Analytics I.27 (87a31–37, arithmetic as more…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
       "image_alt": "Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things",
       "labels": [
         "super_boetium_de_trinitate-art_05-notes",
@@ -4179,7 +4186,7 @@
       "description": "Organized as a triple disputation with twelve objections and six sed contra authorities, Question VI, Article 1 examines Boethius‘s appropriation of three cognitive modes to the three theoretical sciences: proceeding rationally…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
       "image_alt": "Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things",
       "labels": [
         "super_boetium_de_trinitate-art_05-summary",
@@ -4196,7 +4203,7 @@
       "description": "[pars 3 q. 6 a. 2 arg. 1] We proceed thus to the second article. It seems that in divine things one must be led to imaginations. For divine science is never handed down more fittingly than in Sacred Scripture. Yet in Sacred Scripture…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
       "image_alt": "Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)",
       "facets": {
         "tags": [
@@ -4221,7 +4228,7 @@
       "description": "[pars 3 q. 6 a. 2 arg. 1] Ad secundum sic proceditur. Videtur quod in divinis oporteat ad imaginationes deduci. Scientia enim divina numquam competentius traditur quam in sacra Scriptura. Sed in sacra Scriptura in divinis deducimur ad…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
       "image_alt": "Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)",
       "labels": [
         "super_boetium_de_trinitate-art_06-la",
@@ -4238,7 +4245,7 @@
       "description": "Question VI, Article 2 brings Aquinas’s theory of scientific judgment to completion by uniting On the Soul III.7–8 (431a16–b2, 432a8–14: the soul never understands without a phantasm, and phantasms stand to the intellective soul as…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
       "image_alt": "Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)",
       "labels": [
         "super_boetium_de_trinitate-art_06-notes",
@@ -4255,7 +4262,7 @@
       "description": "Six objections contend that even divine science must be led back to the imagination (ad imaginationes deduci): Sacred Scripture clothes divine truths in sensible metaphors; Aristotle teaches in On the Soul that the soul never understands…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
-      "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
+      "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
       "image_alt": "Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)",
       "labels": [
         "super_boetium_de_trinitate-art_06-summary",
@@ -4270,11 +4277,13 @@
       "title": "Commentary on Boethius’s On the Trinity (Questions V–VI)",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/",
       "subtitle": "Expositio super librum Boethii De Trinitate — De Divisione Scientiae Speculativae et Materia Intelligibili (c. 1257–1259)",
-      "description": "Aquinas’s foundational treatise on the division of speculative science, distinguishing mathematical abstraction of form (abstractio formae) and intelligible matter from metaphysical separation (separatio), and establishing why…",
+      "kicker": "Treatise I · c. 1257–1259 · 6 Articles · 4 Tracks",
+      "hero_kicker": "Treatise I · c. 1257–1259 · 6 Articles · 4 Tracks",
+      "description": "Aquinas’s foundational division of speculative science: distinguishing mathematical abstractio formae from metaphysical separatio, defining materia intelligibilis.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
-      "image_alt": "Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
+      "image_alt": "Commentary on Boethius’s On the Trinity (Questions V–VI)",
       "facets": {
         "author": "St. Thomas Aquinas, O.P. (1225–1274)",
         "year": "1257",

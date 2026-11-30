@@ -15,6 +15,9 @@
 :year_label: ca. 1270–1272
 :tracks: English: index | Latin: title-la
 :excerpt: Aquinas's metaphysical pinnacle of geometric epistemology: individual vs common intelligible matter, the derivation of actuality from motion, and the famous revelation of heuristic discovery: geometers discover truth by dividing figures in act (Euclid I.32 and III.31).
+:kicker: Treatise V · c. 1270–1272 · 5 Lectures · 4 Tracks
+:description: Individual versus common intelligible matter, mathematical intermediates, and the landmark analysis of geometric discovery: geometers bring hidden truths to light by dividing figures in act…
+:card_image: metaphysica/lect_05/figure.svg
 
 .. _metaphysica:
 .. _metaphysica-index:

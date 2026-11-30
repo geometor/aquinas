@@ -15,6 +15,9 @@
 :year_label: ca. 1270–1272
 :tracks: English: index | Latin: title-la
 :excerpt: Aquinas's exposition of Aristotle's theory of demonstration: supreme certitude in mathematics, subject-genus vs proper attributes, common conceptions vs postulates, why geometers do not demonstrate of dust diagrams, and the genesis of first principles from experience.
+:kicker: Treatise II · c. 1270–1272 · 11 Lectures · 4 Tracks
+:description: An exposition of mathematical demonstration (apodeixis): why mathematics holds the highest place in demonstrative certitude, how common conceptions relate to postulates.
+:card_image: analytica_posteriora/lect_01/figure.svg
 
 .. _analytica_posteriora:
 .. _analytica_posteriora-index:
