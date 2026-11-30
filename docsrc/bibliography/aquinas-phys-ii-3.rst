@@ -10,7 +10,8 @@
 Commentaria in Octo Libros Physicorum Aristotelis (aquinas:phys:II.3)
 =====================================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: II.3 (Leonine II, Lib. II, lect. 3, nos. 1–9; ed. Maggiòlo, nos. 157–165)
 
 .. citation-formats::

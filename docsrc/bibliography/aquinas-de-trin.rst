@@ -10,7 +10,8 @@
 Super Boetium De Trinitate (Expositio super librum Boethii De Trinitate, qq. 5–6) (aquinas:de-trin)
 ===================================================================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: ed. Bruno Decker (Brill, 1959); Editio Leonina, Tom. L (1992)
 
 .. citation-formats::

@@ -10,7 +10,8 @@
 Commentaria in Octo Libros Physicorum Aristotelis (aquinas:phys:V.2.9)
 ======================================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: V.2.9 (Leonine II, Lib. V, lect. 2, n. 9)
 
 .. citation-formats::

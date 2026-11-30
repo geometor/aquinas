@@ -10,7 +10,8 @@
 De Caelo (aristotle:de-caelo)
 =============================
 
-* **Author / Editor**: Aristotle (384 – 322 BC)
+**Author / Editor**: Aristotle (384 – 322 BC)
+
 * **Edition / Locus**: Bekker 268a1–313b23
 
 .. citation-formats::

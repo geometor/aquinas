@@ -10,7 +10,8 @@
 In Libros Aristotelis De Caelo et Mundo Expositio (aquinas:de-caelo:b2-l2)
 ==========================================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: b2-l2 (Leonine III, Lib. II, lect. 2, n. 11)
 
 .. citation-formats::

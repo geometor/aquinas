@@ -10,7 +10,8 @@
 Sentencia Libri De Anima (aquinas:de-anima:III.12.770-777)
 ==========================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: III.12.770-777 (Leonine XLV.1, Lib. III, lect. 12; ed. Pirotta (Marietti), nos. 770–777)
 
 .. citation-formats::

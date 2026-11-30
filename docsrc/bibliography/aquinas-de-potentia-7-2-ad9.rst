@@ -10,7 +10,8 @@
 Quaestiones Disputatae de Potentia Dei (aquinas:de-potentia:7.2.ad9)
 ====================================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: 7.2.ad9 (ed. Bazzi (Marietti), De Potentia, q. 7, a. 2, co. & ad 9)
 
 .. citation-formats::

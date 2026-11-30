@@ -10,7 +10,8 @@
 The Concept of Verbum in the Writings of St. Thomas Aquinas (Verbum: Word and Idea in Aquinas) (lonergan:1946:verbum)
 =====================================================================================================================
 
-* **Author / Editor**: Lonergan, Bernard J. F., S.J. (1904 – 1984)
+**Author / Editor**: Lonergan, Bernard J. F., S.J. (1904 – 1984)
+
 * **Edition / Locus**: Theological Studies 7–10 (1946–1949); Notre Dame, 1967
 
 .. citation-formats::

@@ -10,7 +10,8 @@
 Summa contra Gentiles (aquinas:scg:1.26.2)
 ==========================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: 1.26.2 (Leonine XIII, Summa contra Gentiles, Lib. I, cap. 26, n. 2)
 
 .. citation-formats::

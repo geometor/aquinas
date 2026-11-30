@@ -10,7 +10,8 @@
 Summa Theologiae (aquinas:st:II-II.24.4.ad3)
 ============================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: II-II.24.4.ad3 (Leonine VIII, ST II-II, q. 24, a. 4, ad 3)
 
 .. citation-formats::

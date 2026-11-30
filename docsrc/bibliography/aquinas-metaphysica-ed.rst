@@ -10,7 +10,8 @@
 Sententia super Metaphysicam (In duodecim libros Metaphysicorum expositio) (aquinas:metaphysica-ed)
 ===================================================================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: ed. M.-R. Cathala & R. M. Spiazzi (Marietti, 1950)
 
 .. citation-formats::

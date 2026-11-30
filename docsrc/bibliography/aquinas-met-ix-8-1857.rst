@@ -10,7 +10,8 @@
 Sententia super Metaphysicam (aquinas:met:IX.8.1857)
 ====================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: IX.8.1857 (ed. Cathala–Spiazzi (Marietti), Lib. IX, lect. 8, n. 1857)
 
 .. citation-formats::

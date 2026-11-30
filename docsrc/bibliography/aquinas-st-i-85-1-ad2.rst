@@ -10,7 +10,8 @@
 Summa Theologiae (aquinas:st:I.85.1.ad2)
 ========================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: I.85.1.ad2 (Leonine V, ST I, q. 85, a. 1, co. & ad 2)
 
 .. citation-formats::

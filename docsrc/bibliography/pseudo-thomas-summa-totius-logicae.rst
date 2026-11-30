@@ -9,7 +9,8 @@
 Summa Totius Logicae Aristotelis (pseudo-thomas:summa-totius-logicae)
 =====================================================================
 
-* **Author / Editor**: Pseudo-Thomas Aquinas / Pseudo-Scotus
+**Author / Editor**: Pseudo-Thomas Aquinas / Pseudo-Scotus
+
 * **Edition / Locus**: passim (Opuscula spuria (ed. Mandonnet, Opuscula Omnia, t. V, tract. VII, pp. 102–111))
 
 .. citation-formats::

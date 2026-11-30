@@ -78,7 +78,7 @@ Key Features
 
       **78-Locus Hoenen Concordance**
 
-      The :doc:`Master Concordance <concordance>` maps 100% of the Thomistic citation keys in Peter Hoenen S.J.'s *De Noetica Geometriae* (1954) to Aristotle, Euclid, and GEOMETOR.
+      The :doc:`Master Concordance </concordance/index>` maps 100% of the Thomistic citation keys in Peter Hoenen S.J.'s *De Noetica Geometriae* (1954) to Aristotle, Euclid, and GEOMETOR.
 
    .. container:: home-feature-card
 
@@ -96,7 +96,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`Introduction (Prooemium) <prooemium/index>` — Aquinas's philosophy of mathematical science
-      * :doc:`Master Concordance <concordance>` — 78-locus Hoenen–Aquinas–Aristotle–Euclid matrix
+      * :doc:`Master Concordance </concordance/index>` — 78-locus Hoenen–Aquinas–Aristotle–Euclid matrix
       * :doc:`Technical Glossary <glossary>`, :doc:`People <people/index>`, & :doc:`Bibliography </bibliography/index>` — 36 scholastic terms and 113 cited editions
 
    .. container:: home-col
@@ -119,7 +119,7 @@ Reference & Project
    metaphysica/index
    summa_theologiae/index
    prooemium/index
-   concordance
+   concordance/index
    bibliography/index
    people/index
    glossary

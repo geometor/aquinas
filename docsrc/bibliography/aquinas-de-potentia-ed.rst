@@ -10,7 +10,8 @@
 Quaestiones disputatae de potentia Dei (aquinas:de-potentia-ed)
 ===============================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: ed. P. Bazzi et al. (Marietti, 1953)
 
 .. citation-formats::

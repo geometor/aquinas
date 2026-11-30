@@ -12,7 +12,8 @@
 Elements (Stoicheia, Books I–XIII) (euclid:elements)
 ====================================================
 
-* **Author / Editor**: Euclid of Alexandria (fl. c. 300 BC)
+**Author / Editor**: Euclid of Alexandria (fl. c. 300 BC)
+
 * **Edition / Locus**: ed. J. L. Heiberg (Teubner, 1883–1888); trans. T. L. Heath (Cambridge, 1908 / 1926)
 
 .. citation-formats::

@@ -10,7 +10,8 @@
 In libros Aristotelis De caelo et mundo expositio (aquinas:de-caelo-ed)
 =======================================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: Editio Leonina, Tom. III (1886); ed. R. M. Spiazzi (Marietti, 1952)
 
 .. citation-formats::

@@ -10,7 +10,8 @@
 Sentencia libri De anima (aquinas:de-anima-ed)
 ==============================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: ed. A. M. Pirotta (Marietti, 1936/1959); Editio Leonina, Tom. XLV.1 (1984)
 
 .. citation-formats::

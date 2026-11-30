@@ -10,7 +10,8 @@
 Sentencia Libri De Anima (aquinas:de-anima:III.8)
 =================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: III.8 (Leonine XLV.1, Lib. III, lect. 8; ed. Pirotta (Marietti), nos. 705–719)
 
 .. citation-formats::

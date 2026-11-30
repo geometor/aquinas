@@ -10,7 +10,8 @@
 Analytica Posteriora (aristotle:anal-post)
 ==========================================
 
-* **Author / Editor**: Aristotle (384 – 322 BC)
+**Author / Editor**: Aristotle (384 – 322 BC)
+
 * **Edition / Locus**: Bekker 71a1–100b17
 
 .. citation-formats::

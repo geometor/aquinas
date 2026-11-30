@@ -10,7 +10,8 @@
 Summa Theologiae, Prima Pars (aquinas:st-ed)
 ============================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: Editio Leonina, Tom. IV–V (1888–1889); English Dominican Fathers (1920)
 
 .. citation-formats::

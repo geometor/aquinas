@@ -10,7 +10,8 @@
 Metaphysica (aristotle:metaphysica)
 ===================================
 
-* **Author / Editor**: Aristotle (384 – 322 BC)
+**Author / Editor**: Aristotle (384 – 322 BC)
+
 * **Edition / Locus**: Bekker 980a21–1093b29
 
 .. citation-formats::
