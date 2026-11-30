@@ -1509,49 +1509,7 @@ pseudo-thomas:summa-totius-logicae:VII.2 — VII.2
 Subsequent Scholarship & Mathematical Lineage
 ---------------------------------------------
 
-Later studies, commentaries, and mathematical developments written after the original author's lifetime—housed here in the Concordance rather than the primary :doc:`Bibliography <bibliography/index>`:
+Later studies, commentaries, and mathematical developments written after the original author's lifetime—each record provides standardized citations (*Chicago · MLA · APA · BibTeX*) and automated section backlinks into the English text.
 
-.. _cite-corpus-thomisticum:
-
-* **Busa, Roberto, S.J. & Alarcón, Enrique (eds.)** (2000) — *Corpus Thomisticum: S. Thomae de Aquino Opera Omnia (corpus-thomisticum)*
-  Author / Editor: Busa, Roberto, S.J. & Alarcón, Enrique (eds.) Edition / Locus: Pompaelone ad Universitatis Studiorum Navarrensis aedes (2000–)
-
-.. _cite-alvarez-laso-1952:
-
-* **Alvarez Laso, José, C.M.F.** (1910) — *La Filosofía de las Matemáticas en Santo Tomás (alvarez-laso:1952)*
-  Author / Editor: Alvarez Laso, José, C.M.F. (1910 – 1993) Edition / Locus: México: Editorial Jus, 1952
-
-.. _cite-gilson-1948:
-
-* **Gilson, Étienne** (1884) — *L'être et l'essence / Being and Some Philosophers (gilson:1948)*
-  Author / Editor: Gilson, Étienne (1884 – 1978) Edition / Locus: Paris: Vrin, 1948 / Toronto: PIMS, 1949
-
-.. _cite-hilbert-1899:
-
-* **Hilbert, David** (1862) — *Grundlagen der Geometrie (hilbert:1899)*
-  Author / Editor: Hilbert, David (1862 – 1943) Edition / Locus: Leipzig: Teubner, 1899
-
-.. _cite-hoenen-1953-gregorianum:
-
-* **Hoenen, Petrus Hubertus Jacobus, S.J.** (1880) — *De duratione successiva & De connexionibus necessariis inter actus existentiales (hoenen:1953:gregorianum)*
-  Author / Editor: Hoenen, Petrus Hubertus Jacobus, S.J. (1880 – 1961) Edition / Locus: Gregorianum XXXIV (1953), pp. 3–31 & 603–639
-
-.. _cite-hoenen-1954:
-
-* **Hoenen, Petrus Hubertus Jacobus, S.J.** (1880) — *De Noetica Geometriae: Origine Theoriae Cognitionis (hoenen:1954)*
-  Author / Editor: Hoenen, Petrus Hubertus Jacobus, S.J. (1880 – 1961) Edition / Locus: Analecta Gregoriana 63, Romae: Apud Aedes Universitatis Gregorianae, 1954
-
-.. _cite-lonergan-1957-insight:
-
-* **Lonergan, Bernard J. F., S.J.** (1904) — *Insight: A Study of Human Understanding (lonergan:1957:insight)*
-  Author / Editor: Lonergan, Bernard J. F., S.J. (1904 – 1984) Edition / Locus: London: Longmans, Green & Co., 1957 (Ch. 1 on Euclid I.1)
-
-.. _cite-pacioli-1509:
-
-* **Pacioli, Fra Luca, O.F.M.** (1447) — *De Divina Proportione (pacioli:1509)*
-  Author / Editor: Pacioli, Fra Luca, O.F.M. (c. 1447 – 1517) Edition / Locus: Venice: Paganino Paganini, 1509 (Pars I, Capp. II–VII)
-
-.. _cite-russell-1903:
-
-* **Russell, Bertrand** (1872) — *The Principles of Mathematics (russell:1903)*
-  Author / Editor: Russell, Bertrand (1872 – 1970) Edition / Locus: Cambridge University Press, 1903
+.. reference-directory::
+   :sort: year

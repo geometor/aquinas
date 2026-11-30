@@ -11,7 +11,8 @@
 Elements (euclid:elements:I.4)
 ==============================
 
-* **Author / Editor**: Euclid of Alexandria (fl. c. 300 BC)
+**Author / Editor**: Euclid of Alexandria (fl. c. 300 BC)
+
 * **Edition / Locus**: Book I, Proposition 4 (Side-Angle-Side Congruence by Superposition)
 
 .. citation-formats::

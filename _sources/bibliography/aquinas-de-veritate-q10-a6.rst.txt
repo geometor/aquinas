@@ -10,7 +10,8 @@
 Quaestiones Disputatae de Veritate (aquinas:de-veritate:q10-a6)
 ===============================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: q10-a6 (Leonine XXII.2, De Veritate, q. 10, a. 6 (entire article))
 
 .. citation-formats::

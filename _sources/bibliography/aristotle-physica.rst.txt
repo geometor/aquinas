@@ -10,7 +10,8 @@
 Physica (aristotle:physica)
 ===========================
 
-* **Author / Editor**: Aristotle (384 – 322 BC)
+**Author / Editor**: Aristotle (384 – 322 BC)
+
 * **Edition / Locus**: Bekker 184a10–267b26
 
 .. citation-formats::

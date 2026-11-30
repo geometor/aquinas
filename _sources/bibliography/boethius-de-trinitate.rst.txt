@@ -10,7 +10,8 @@
 Quomodo Trinitas unus Deus ac non tres dii (De Trinitate) (boethius:de-trinitate)
 =================================================================================
 
-* **Author / Editor**: Boethius, Anicius Manlius Severinus (c. 477 – 524)
+**Author / Editor**: Boethius, Anicius Manlius Severinus (c. 477 – 524)
+
 * **Edition / Locus**: Caput II (PL 64, 1250A–B)
 
 .. citation-formats::

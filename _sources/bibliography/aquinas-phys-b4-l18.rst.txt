@@ -10,7 +10,8 @@
 Commentaria in Octo Libros Physicorum Aristotelis (aquinas:phys:b4-l18)
 =======================================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: b4-l18 (Leonine II, Lib. IV, lect. 18, n. 4)
 
 .. citation-formats::

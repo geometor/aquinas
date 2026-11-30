@@ -10,7 +10,8 @@
 Quaestiones Disputatae de Veritate (aquinas:de-veritate:4.2)
 ============================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: 4.2 (Leonine XXII.1, De Veritate, q. 4, a. 2)
 
 .. citation-formats::

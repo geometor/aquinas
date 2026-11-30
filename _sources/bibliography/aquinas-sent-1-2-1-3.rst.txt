@@ -10,7 +10,8 @@
 Scriptum super Libros Sententiarum (aquinas:sent:1.2.1.3)
 =========================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: 1.2.1.3 (ed. Mandonnet, In I Sent., d. 2, q. 1, a. 3)
 
 .. citation-formats::

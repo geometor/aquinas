@@ -10,7 +10,8 @@
 Sententia super Metaphysicam (aquinas:met:III.7.416)
 ====================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: III.7.416 (ed. Cathala–Spiazzi (Marietti), Lib. III, lect. 7, n. 416)
 
 .. citation-formats::

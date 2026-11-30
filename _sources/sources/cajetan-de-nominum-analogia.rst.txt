@@ -10,7 +10,8 @@
 De Nominum Analogia & Commentaria in Summam Theologiae I, q. 85, a. 1 (cajetan:de-nominum-analogia)
 ===================================================================================================
 
-* **Author / Editor**: Cajetan, Thomas de Vio, O.P. (1469 – 1534)
+**Author / Editor**: Cajetan, Thomas de Vio, O.P. (1469 – 1534)
+
 * **Edition / Locus**: Venice, 1498 /Editio Leonina, Tom. IV–V
 
 .. citation-formats::

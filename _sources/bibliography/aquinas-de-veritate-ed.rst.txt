@@ -10,7 +10,8 @@
 Quaestiones disputatae de veritate (aquinas:de-veritate-ed)
 ===========================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: Editio Leonina, Tom. XXII (1970–1976); ed. R. M. Spiazzi (Marietti, 1949)
 
 .. citation-formats::

@@ -10,7 +10,8 @@
 De Anima (aristotle:de-anima)
 =============================
 
-* **Author / Editor**: Aristotle (384 – 322 BC)
+**Author / Editor**: Aristotle (384 – 322 BC)
+
 * **Edition / Locus**: Bekker 402a1–435b25
 
 .. citation-formats::

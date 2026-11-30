@@ -10,7 +10,8 @@
 Quaestiones Disputatae de Malo (aquinas:de-malo:6.1.ad18)
 =========================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: 6.1.ad18 (Leonine XXIII, De Malo, q. 6, a. 1, ad 18)
 
 .. citation-formats::

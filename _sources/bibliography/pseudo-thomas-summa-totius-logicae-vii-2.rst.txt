@@ -9,7 +9,8 @@
 Summa Totius Logicae Aristotelis (pseudo-thomas:summa-totius-logicae:VII.2)
 ===========================================================================
 
-* **Author / Editor**: Pseudo-Thomas Aquinas / Pseudo-Scotus
+**Author / Editor**: Pseudo-Thomas Aquinas / Pseudo-Scotus
+
 * **Edition / Locus**: VII.2 (ed. Mandonnet, Opuscula Omnia, t. V, tract. VII, cap. 2 & 6, pp. 102–104, 111)
 
 .. citation-formats::

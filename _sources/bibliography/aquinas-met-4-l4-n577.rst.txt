@@ -10,7 +10,8 @@
 Sententia super Metaphysicam (aquinas:met:4.l4.n577)
 ====================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: 4.l4.n577 (ed. Cathala–Spiazzi (Marietti), Lib. IV, lect. 4, n. 577)
 
 .. citation-formats::

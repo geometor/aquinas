@@ -10,7 +10,8 @@
 Sententia super Metaphysicam (aquinas:met:5.9)
 ==============================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: 5.9 (ed. Cathala–Spiazzi (Marietti), Lib. V, lect. 9, nos. 885–897)
 
 .. citation-formats::

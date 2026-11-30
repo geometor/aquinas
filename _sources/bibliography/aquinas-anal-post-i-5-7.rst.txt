@@ -3,14 +3,15 @@
 :year: 1225
 :edition_year: 1274
 :citation_key: aquinas_anal_post_i_5_7
-:description: Author / Editor: Thomas Aquinas, St., O.P. (1225 – 1274) Edition / Locus: I.5.7 (Leonine I* 2, Lib. I, lect. 5, n. 7)
+:description: Author / Editor: Thomas Aquinas, St., O.P. (1225 – 1274) Edition / Locus: I.5.7 (Leonine I 2, Lib. I, lect. 5, n. 7)
 
 .. _cite-aquinas-anal-post-i-5-7:
 
 In Aristotelis Libros Posteriorum Analyticorum Expositio (aquinas:anal-post:I.5.7)
 ==================================================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: I.5.7 (Leonine I* 2, Lib. I, lect. 5, n. 7)
 
 .. citation-formats::

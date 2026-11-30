@@ -10,7 +10,8 @@
 Reality and Judgment According to St. Thomas (hoenen:1952)
 ==========================================================
 
-* **Author / Editor**: Hoenen, Petrus Hubertus Jacobus, S.J. (1880 – 1961)
+**Author / Editor**: Hoenen, Petrus Hubertus Jacobus, S.J. (1880 – 1961)
+
 * **Edition / Locus**: trans. H. F. Tiblier, S.J. (Chicago: Henry Regnery, 1952)
 
 .. citation-formats::

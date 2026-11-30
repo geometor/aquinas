@@ -10,7 +10,8 @@
 Expositio super Librum Boethii De Trinitate (aquinas:de-trin:q5-a3)
 ===================================================================
 
-* **Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+**Author / Editor**: Thomas Aquinas, St., O.P. (1225 – 1274)
+
 * **Edition / Locus**: q5-a3 (Leonine L, q. 5 a. 3 co. & ad 3; ed. Decker, pp. 181–189)
 
 .. citation-formats::

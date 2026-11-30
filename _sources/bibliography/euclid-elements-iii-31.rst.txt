@@ -11,7 +11,8 @@
 Elements (euclid:elements:III.31)
 =================================
 
-* **Author / Editor**: Euclid of Alexandria (fl. c. 300 BC)
+**Author / Editor**: Euclid of Alexandria (fl. c. 300 BC)
+
 * **Edition / Locus**: Book III, Proposition 31 (Right Angle Inscribed in a Semicircle)
 
 .. citation-formats::
