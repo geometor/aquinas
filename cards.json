@@ -17,6 +17,7 @@
       "type": "article",
       "title": "Critical Editions: Leonine, Marietti, Decker & Corpus Thomisticum",
       "url": "https://geometor.github.io/aquinas/about/corpus-thomisticum-editions.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "To ensure complete philological reliability and 1-to-1 cross-referencing with twentieth-century Thomistic scholarship (especially Fr. Peter Hoenen, S.J.’s De Noetica Geometriae, 1954), geometor-aquinas preserves the exact diplomatic Latin…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -31,6 +32,7 @@
       "type": "article",
       "title": "About",
       "url": "https://geometor.github.io/aquinas/about/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "GEOMETOR • aquinas recovers, translates, and annotates the foundational writings of St. Thomas Aquinas, O.P. (1225–1274) on mathematical science, materia intelligibilis (intelligible matter), abstraction, and constructive geometry.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -46,6 +48,7 @@
       "type": "article",
       "title": "St. Thomas Aquinas (1225–1274) & the Philosophy of Mathematics",
       "url": "https://geometor.github.io/aquinas/about/thomas-aquinas.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Born at Roccasecca near Aquino around 1225, Thomas Aquinas, O.P. studied the liberal arts and the quadrivium (arithmetic, geometry, music, and astronomy) at the University of Naples before entering the Order of Preachers and studying…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -60,6 +63,7 @@
       "type": "article",
       "title": "Thomistic Noetics, Peter Hoenen & the GEOMETOR Symbolic Engine",
       "url": "https://geometor.github.io/aquinas/about/thomistic-noetics-and-geometor.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Modern dynamic geometry systems typically split into two disconnected worlds: numerical canvas tools (such as GeoGebra) that approximate coordinates in IEEE-754 floating-point arithmetic, and purely syntactic proof assistants that…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -75,7 +79,7 @@
       "title": "Commentary on Aristotle’s Posterior Analytics",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/",
       "subtitle": "Expositio libri Posteriorum Analyticorum (c. 1270–1272)",
-      "kicker": "Treatise II · c. 1270–1272 · 11 Lectures · 4 Tracks",
+      "kicker": "GEOMETOR • aquinas",
       "hero_kicker": "Treatise II · c. 1270–1272 · 11 Lectures · 4 Tracks",
       "description": "An exposition of mathematical demonstration (apodeixis): why mathematics holds the highest place in demonstrative certitude, how common conceptions relate to postulates.",
       "description_source": "meta",
@@ -88,7 +92,11 @@
         "year_sort": 1270,
         "year_label": "ca. 1270–1272",
         "year_display": "ca. 1270–1272",
-        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex"
+        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "bib": {
         "publisher": "GEOMETOR Scriptorium (ex Editionibus Leonina, Marietti et Decker)",
@@ -110,12 +118,17 @@
       "type": "article",
       "title": "On the Necessity of Logic and the Most Certain Mode of Demonstration in the Mathematical Sciences",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_01/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 1 n. 1] As Aristotle says at the beginning of the Metaphysics, the human race lives by art and reasonings: in saying which the Philosopher seems to touch upon a certain property of man whereby he differs from the other animals.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure6.svg",
       "image_alt": "On the Necessity of Logic and the Most Certain Mode of Demonstration in the Mathematical Sciences",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "analytica_posteriora"
@@ -135,11 +148,18 @@
       "type": "article",
       "title": "De necessitate artis logicae et certissimo modo demonstrationis in scientiis mathematicis",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_01/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 1 n. 1] Sicut dicit Aristoteles in principio metaphysicae, hominum genus arte et rationibus vivit: in quo videtur philosophus tangere quoddam hominis proprium quo a caeteris animalibus differt. Alia enim animalia quodam…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure6.svg",
       "image_alt": "On the Necessity of Logic and the Most Certain Mode of Demonstration in the Mathematical Sciences",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_01-la",
         "analytica_posteriora-s1-la",
@@ -152,11 +172,18 @@
       "type": "article",
       "title": "Commentary & Notes — On the Necessity of Logic and the Most Certain Mode of Demonstration in the Mathematical Sciences",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_01/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on the opening lines of Aristotle‘s Posterior Analytics I.1 (71a1–11)—in the Greco-Latin translation of James of Venice revised by William of Moerbeke—Aquinas precedes the text with an architectural prooemium synthesizing…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure6.svg",
       "image_alt": "On the Necessity of Logic and the Most Certain Mode of Demonstration in the Mathematical Sciences",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_01-notes",
         "analytica_posteriora-s1-notes",
@@ -169,11 +196,18 @@
       "type": "article",
       "title": "Summary — On the Necessity of Logic and the Most Certain Mode of Demonstration in the Mathematical Sciences",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_01/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Aquinas opens his commentary with a celebrated prooemium grounding the art of logic in the reflexivity of human reason. Because intellect and reason reflect upon their own operations, humanity requires an art of arts—logic—to direct the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure6.svg",
       "image_alt": "On the Necessity of Logic and the Most Certain Mode of Demonstration in the Mathematical Sciences",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_01-summary",
         "analytica_posteriora-s1-summary",
@@ -186,12 +220,17 @@
       "type": "article",
       "title": "On the Twofold Foreknowledge (That It Is and What It Is) of Subject and Attribute: Unit and Triangle",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_02/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 2 n. 1] After the Philosopher has shown that all learning comes about from pre-existing knowledge, he now shows what the mode of foreknowledge is. And concerning this he does two things: first, he determines the mode of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure7.svg",
       "image_alt": "On the Twofold Foreknowledge (That It Is and What It Is) of Subject and Attribute: Unit and Triangle",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "analytica_posteriora"
@@ -211,11 +250,18 @@
       "type": "article",
       "title": "De duplici praecognitione (quia est et quid est) circa subiectum et passionem: unitas et triangulus",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_02/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 2 n. 1] Postquam ostendit philosophus quod omnis disciplina ex praeexistenti fit cognitione nunc ostendit quis sit modus praecognitionis. Et circa hoc duo facit: primo, determinat modum praecognitionis quantum ad illa quae…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure7.svg",
       "image_alt": "On the Twofold Foreknowledge (That It Is and What It Is) of Subject and Attribute: Unit and Triangle",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_02-la",
         "analytica_posteriora-s2-la",
@@ -228,11 +274,18 @@
       "type": "article",
       "title": "Commentary & Notes — On the Twofold Foreknowledge (That It Is and What It Is) of Subject and Attribute: Unit and Triangle",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_02/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Expositing Posterior Analytics I.1 (71a11–29), Aquinas resolves a classic exegetical puzzle already debated by Themistius, Philoponus, and Grosseteste: why Aristotle cites unit (monas) as requiring foreknowledge of both what it is and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure7.svg",
       "image_alt": "On the Twofold Foreknowledge (That It Is and What It Is) of Subject and Attribute: Unit and Triangle",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_02-notes",
         "analytica_posteriora-s2-notes",
@@ -245,11 +298,18 @@
       "type": "article",
       "title": "Summary — On the Twofold Foreknowledge (That It Is and What It Is) of Subject and Attribute: Unit and Triangle",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_02/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Expositing Aristotle‘s doctrine of foreknowledge (praecognitio), Aquinas analyzes both what must be known prior to a scientific conclusion and the order in which it is known. Because every demonstrative conclusion predicates a proper…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure7.svg",
       "image_alt": "On the Twofold Foreknowledge (That It Is and What It Is) of Subject and Attribute: Unit and Triangle",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_02-summary",
         "analytica_posteriora-s2-summary",
@@ -262,12 +322,17 @@
       "type": "article",
       "title": "On Universal Knowledge and Recognizing the Singular Triangle Inscribed in a Semicircle",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_03/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 3 n. 1] After the Philosopher has shown how certain other things must be foreknown before knowledge of the conclusion is acquired, he now wishes to show how it happens that the conclusion itself is foreknown before knowledge of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure8.svg",
       "image_alt": "On Universal Knowledge and Recognizing the Singular Triangle Inscribed in a Semicircle",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "analytica_posteriora"
@@ -287,11 +352,18 @@
       "type": "article",
       "title": "De cognitione universali et recognitione figurae singularis in semicirculo descriptae",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_03/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 3 n. 1] Postquam ostendit philosophus quomodo oportet praecognoscere quaedam alia, antequam de conclusione cognitio sumatur, nunc vult ostendere quomodo ipsam conclusionem contingit praecognoscere, antequam cognitio sumatur de…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure8.svg",
       "image_alt": "On Universal Knowledge and Recognizing the Singular Triangle Inscribed in a Semicircle",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_03-la",
         "analytica_posteriora-s3-la",
@@ -304,11 +376,18 @@
       "type": "article",
       "title": "Commentary & Notes — On Universal Knowledge and Recognizing the Singular Triangle Inscribed in a Semicircle",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_03/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on Posterior Analytics I.1 (71a24–b8), Aquinas situates Aristotle‘s solution to the eristic paradox of Plato‘s Meno (80d–86c) within the overarching Aristotelian metaphysics of potency and act (Physics I.8, II.3; Metaphysics…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure8.svg",
       "image_alt": "On Universal Knowledge and Recognizing the Singular Triangle Inscribed in a Semicircle",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_03-notes",
         "analytica_posteriora-s3-notes",
@@ -321,11 +400,18 @@
       "type": "article",
       "title": "Summary — On Universal Knowledge and Recognizing the Singular Triangle Inscribed in a Semicircle",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_03/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In Lecture 3, Aquinas examines how the demonstrative conclusion itself is foreknown prior to syllogistic deduction and resolves the epistemological dilemma posed in Plato‘s Meno. Before a learner receives the demonstration that a triangle…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure8.svg",
       "image_alt": "On Universal Knowledge and Recognizing the Singular Triangle Inscribed in a Semicircle",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_03-summary",
         "analytica_posteriora-s3-summary",
@@ -338,12 +424,17 @@
       "type": "article",
       "title": "What Unqualified Scientific Knowledge Is and How Demonstration Proceeds from Primary, True, Immediate Causes",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_04/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 4 n. 1] After the Philosopher has shown the necessity of the demonstrative syllogism, here he now begins to determine the nature of the demonstrative syllogism itself. And this is divided into two parts: in the first, he…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure9.svg",
       "image_alt": "What Unqualified Scientific Knowledge Is and How Demonstration Proceeds from Primary, True, Immediate Causes",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "analytica_posteriora"
@@ -363,11 +454,18 @@
       "type": "article",
       "title": "Quid sit scire simpliciter et quomodo demonstratio ex primis, veris et immediatis procedat",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_04/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 4 n. 1] Postquam ostendit philosophus necessitatem syllogismi demonstrativi, hic iam incipit de ipso syllogismo demonstrativo determinare. Et dividitur in duas partes: in prima, determinat de syllogismo demonstrativo; in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure9.svg",
       "image_alt": "What Unqualified Scientific Knowledge Is and How Demonstration Proceeds from Primary, True, Immediate Causes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_04-la",
         "analytica_posteriora-s4-la",
@@ -380,11 +478,18 @@
       "type": "article",
       "title": "Commentary & Notes — What Unqualified Scientific Knowledge Is and How Demonstration Proceeds from Primary, True, Immediate Causes",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_04/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Expositing Posterior Analytics I.2 (71b9–29), Aquinas displays classic Scholastic mastery by uniting Physics II.9 and De Anima I.1 (the final-cause definition as middle term proving the material-cause definition) with Metaphysics II.1…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure9.svg",
       "image_alt": "What Unqualified Scientific Knowledge Is and How Demonstration Proceeds from Primary, True, Immediate Causes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_04-notes",
         "analytica_posteriora-s4-notes",
@@ -397,11 +502,18 @@
       "type": "article",
       "title": "Summary — What Unqualified Scientific Knowledge Is and How Demonstration Proceeds from Primary, True, Immediate Causes",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_04/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Beginning the treatise on the demonstrative syllogism proper, Aquinas explains why Aristotle constructs two linked definitions of demonstration: a formal-teleological definition taken from its end (to know scientifically, scire), which…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure9.svg",
       "image_alt": "What Unqualified Scientific Knowledge Is and How Demonstration Proceeds from Primary, True, Immediate Causes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_04-summary",
         "analytica_posteriora-s4-summary",
@@ -414,12 +526,17 @@
       "type": "article",
       "title": "On the Division of Immediate Principles into Axioms, Hypotheses, and Postulates",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_05/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 5 n. 1] Because the Philosopher had said above that demonstration proceeds from primary and immediate things, and these had not yet been explained by him, he therefore intends to make them clear. And this part is divided into…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure10.svg",
       "image_alt": "On the Division of Immediate Principles into Axioms, Hypotheses, and Postulates",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "analytica_posteriora"
@@ -439,11 +556,18 @@
       "type": "article",
       "title": "De divisione principiorum immediatorum in dignitates, suppositiones et petitiones",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_05/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 5 n. 1] Quia superius philosophus dixerat quod demonstratio est ex primis et immediatis, et haec ab ipso nondum manifestata erant, ideo intendit ista notificare. Et dividitur in partes tres: in prima, ostendit quid sit…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure10.svg",
       "image_alt": "On the Division of Immediate Principles into Axioms, Hypotheses, and Postulates",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_05-la",
         "analytica_posteriora-s5-la",
@@ -456,11 +580,18 @@
       "type": "article",
       "title": "Commentary & Notes — On the Division of Immediate Principles into Axioms, Hypotheses, and Postulates",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_05/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on Posterior Analytics I.2 (72a5–24), Aquinas synthesizes Aristotle‘s division of immediate principles (archai amesoi) into axioms (axiomata, rendered dignitates or maximae propositiones via Boethius‘s De hebdomadibus and De…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure10.svg",
       "image_alt": "On the Division of Immediate Principles into Axioms, Hypotheses, and Postulates",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_05-notes",
         "analytica_posteriora-s5-notes",
@@ -473,11 +604,18 @@
       "type": "article",
       "title": "Summary — On the Division of Immediate Principles into Axioms, Hypotheses, and Postulates",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_05/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "To clarify what makes a principle immediate—namely, having no prior proposition or middle term through which its predicate is proved of its subject—Aquinas first distinguishes the demonstrative proposition from the dialectical problem and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure10.svg",
       "image_alt": "On the Division of Immediate Principles into Axioms, Hypotheses, and Postulates",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_05-summary",
         "analytica_posteriora-s5-summary",
@@ -490,12 +628,17 @@
       "type": "article",
       "title": "Against Those Who Deny Demonstration or Posit Circular Demonstration",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_06/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 6 n. 1] After the Philosopher has shown what the immediate principles are, here he determines the nature of our knowledge of them. And concerning this he does two things: first, he shows that the immediate principles are better…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure.svg",
       "image_alt": "Against Those Who Deny Demonstration or Posit Circular Demonstration",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "analytica_posteriora"
@@ -515,11 +658,18 @@
       "type": "article",
       "title": "Contra negantes demonstrationem vel ponentes demonstrationem circularem",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_06/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 6 n. 1] Postquam ostendit philosophus quae sunt immediata principia, hic de eorum cognitione determinat. Et circa hoc duo facit: primo, ostendit quod immediata principia sunt magis nota conclusione; secundo, ostendit quod etiam…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure.svg",
       "image_alt": "Against Those Who Deny Demonstration or Posit Circular Demonstration",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_06-la",
         "analytica_posteriora-s6-la",
@@ -532,11 +682,18 @@
       "type": "article",
       "title": "Commentary & Notes — Against Those Who Deny Demonstration or Posit Circular Demonstration",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_06/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Expositing Posterior Analytics I.2 (72a25–b4)—the immediate premise for Aristotle‘s refutation of both epistemological skepticism/infinite regress and circular syllogism in I.3 (72b5–73a20, Lectures 7–8)—Aquinas displays philological care…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure.svg",
       "image_alt": "Against Those Who Deny Demonstration or Posit Circular Demonstration",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_06-notes",
         "analytica_posteriora-s6-notes",
@@ -549,11 +706,18 @@
       "type": "article",
       "title": "Summary — Against Those Who Deny Demonstration or Posit Circular Demonstration",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_06/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In Lecture 6, Aquinas establishes the epistemic asymmetry that renders both infinite regress and circular demonstration impossible (which Aristotle explicitly refutes immediately thereafter on this very basis): the immediate principles of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure.svg",
       "image_alt": "Against Those Who Deny Demonstration or Posit Circular Demonstration",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_06-summary",
         "analytica_posteriora-s6-summary",
@@ -566,12 +730,17 @@
       "type": "article",
       "title": "That No Particular Science Demonstrates Its Own Proper Principles, Which Belong to First Philosophy",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_07/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 17 n. 1] Above, the Philosopher had shown that demonstration does not proceed from extraneous principles; here, however, he shows that it does not proceed from common principles alone. And concerning this he does two things…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure1.svg",
       "image_alt": "That No Particular Science Demonstrates Its Own Proper Principles, Which Belong to First Philosophy",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "analytica_posteriora"
@@ -591,11 +760,18 @@
       "type": "article",
       "title": "Quod nulla scientia particularis demonstrat sua principia propria, sed philosophia prima",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_07/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 17 n. 1] Ostenderat supra philosophus quod demonstratio non procedit ex principiis extraneis; hic autem ostendit quod non procedit ex communibus. Et circa hoc duo facit: primo, ostendit propositum; secundo, inducit quandam…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure1.svg",
       "image_alt": "That No Particular Science Demonstrates Its Own Proper Principles, Which Belong to First Philosophy",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_07-la",
         "analytica_posteriora-s7-la",
@@ -608,11 +784,18 @@
       "type": "article",
       "title": "Commentary & Notes — That No Particular Science Demonstrates Its Own Proper Principles, Which Belong to First Philosophy",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_07/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on Posterior Analytics I.9 (75b37–76a30), Aquinas integrates Aristotle‘s prohibition of kind-crossing (metabasis eis allo genos, established in I.7) with the hierarchy of subalternated sciences (harmonics under arithmetic…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure1.svg",
       "image_alt": "That No Particular Science Demonstrates Its Own Proper Principles, Which Belong to First Philosophy",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_07-notes",
         "analytica_posteriora-s7-notes",
@@ -625,11 +808,18 @@
       "type": "article",
       "title": "Summary — That No Particular Science Demonstrates Its Own Proper Principles, Which Belong to First Philosophy",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_07/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Aquinas here establishes that genuine propter quid demonstration requires proper and proximate principles belonging per se to the subject-genus, not merely true and immediate common axioms. He illustrates this failure of generic proximity…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure1.svg",
       "image_alt": "That No Particular Science Demonstrates Its Own Proper Principles, Which Belong to First Philosophy",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_07-summary",
         "analytica_posteriora-s7-summary",
@@ -642,12 +832,17 @@
       "type": "article",
       "title": "On the Three Elements Required in Every Demonstrative Science: Subject-Genus, Proper Attributes, and Common Axioms",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_08/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 18 n. 1] After he has shown that demonstration proceeds not from common principles alone, but from proper principles, here, in order to make clear what has preceded, he determines the nature of proper and common principles. And…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure2.svg",
       "image_alt": "On the Three Elements Required in Every Demonstrative Science: Subject-Genus, Proper Attributes, and Common Axioms",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "analytica_posteriora"
@@ -667,11 +862,18 @@
       "type": "article",
       "title": "De tribus in omni scientia demonstrativa requisitis: genus subiectum, passiones et communes dignitates",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_08/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 18 n. 1] Postquam ostendit quod demonstratio non procedit ex principiis communibus sed ex propriis, hic ad evidentiam praemissorum determinat de principiis propriis et communibus. Et circa hoc duo facit. Primo, ostendit…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure2.svg",
       "image_alt": "On the Three Elements Required in Every Demonstrative Science: Subject-Genus, Proper Attributes, and Common Axioms",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_08-la",
         "analytica_posteriora-s8-la",
@@ -684,11 +886,18 @@
       "type": "article",
       "title": "Commentary & Notes — On the Three Elements Required in Every Demonstrative Science: Subject-Genus, Proper Attributes, and Common Axioms",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_08/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Expositing Posterior Analytics I.10 (76a31–b22), Aquinas systematizes Aristotle‘s canonical triad of every demonstrative science (omnis scientia demonstrativa est circa tria: genus subiectum, communes dignitates, passiones). Particularly…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure2.svg",
       "image_alt": "On the Three Elements Required in Every Demonstrative Science: Subject-Genus, Proper Attributes, and Common Axioms",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_08-notes",
         "analytica_posteriora-s8-notes",
@@ -701,11 +910,18 @@
       "type": "article",
       "title": "Summary — On the Three Elements Required in Every Demonstrative Science: Subject-Genus, Proper Attributes, and Common Axioms",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_08/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Synthesizing the relationship between proper and common principles, Aquinas sets forth the canonical triad governing every demonstrative science. First, distinguishing principles from derived theorems (ea quae sunt ex principiis), he…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure2.svg",
       "image_alt": "On the Three Elements Required in Every Demonstrative Science: Subject-Genus, Proper Attributes, and Common Axioms",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_08-summary",
         "analytica_posteriora-s8-summary",
@@ -718,12 +934,17 @@
       "type": "article",
       "title": "On Common Conceptions of the Mind, Hypotheses, Postulates, and Why the Geometer Does Not Demonstrate of Lines Drawn in Dust",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_09/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 19 n. 1] After Aristotle has divided common principles from proper principles, here he distinguishes common principles from one another. And this is divided into three parts: in the first, he sets down the distinction of common…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure3.svg",
       "image_alt": "On Common Conceptions of the Mind, Hypotheses, Postulates, and Why the Geometer Does Not Demonstrate of Lines Drawn in Dust",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "analytica_posteriora"
@@ -743,11 +964,18 @@
       "type": "article",
       "title": "De communibus animi conceptionibus, suppositionibus et petitionibus ac de lineis a geometra in pulvere descriptis",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_09/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 19 n. 1] Postquam divisit Aristoteles principia communia a propriis, hic distinguit communia principia ad invicem. Et dividitur in partes tres: in prima, ponit distinctionem communium principiorum ad invicem; in secunda…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure3.svg",
       "image_alt": "On Common Conceptions of the Mind, Hypotheses, Postulates, and Why the Geometer Does Not Demonstrate of Lines Drawn in Dust",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_09-la",
         "analytica_posteriora-s9-la",
@@ -760,11 +988,18 @@
       "type": "article",
       "title": "Commentary & Notes — On Common Conceptions of the Mind, Hypotheses, Postulates, and Why the Geometer Does Not Demonstrate of Lines Drawn in Dust",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_09/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on Posterior Analytics I.10 (76b23–77a9), Aquinas weaves together three landmark Aristotelian arguments: (1) the distinction between outward spoken discourse (exo logos, ratio exterior) and inward discourse in the soul (eso…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure3.svg",
       "image_alt": "On Common Conceptions of the Mind, Hypotheses, Postulates, and Why the Geometer Does Not Demonstrate of Lines Drawn in Dust",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_09-notes",
         "analytica_posteriora-s9-notes",
@@ -777,11 +1012,18 @@
       "type": "article",
       "title": "Summary — On Common Conceptions of the Mind, Hypotheses, Postulates, and Why the Geometer Does Not Demonstrate of Lines Drawn in Dust",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_09/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Lecture 19 delivers Aquinas’s most penetrating analysis of axiomatic foundations and geometric idealization. First, he distinguishes common conceptions of the mind (communes animi conceptiones, dignitates) from hypotheses (suppositiones)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure3.svg",
       "image_alt": "On Common Conceptions of the Mind, Hypotheses, Postulates, and Why the Geometer Does Not Demonstrate of Lines Drawn in Dust",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_09-summary",
         "analytica_posteriora-s9-summary",
@@ -794,12 +1036,17 @@
       "type": "article",
       "title": "How One Science Is More Certain and Prior to Another: The Unit Without Position and the Point Having Position",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_10/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 42 n. 1] After the Philosopher has assigned the reason for the unity and diversity of the sciences on the part of the subject-genus and on the part of the principles, here he pursues both further: and first, concerning the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure4.svg",
       "image_alt": "How One Science Is More Certain and Prior to Another: The Unit Without Position and the Point Having Position",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "analytica_posteriora"
@@ -819,11 +1066,18 @@
       "type": "article",
       "title": "Quomodo una scientia sit certior et prior alia: unitas sine positione et punctus habens positionem",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_10/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 42 n. 1] Postquam philosophus assignavit rationem unitatis et diversitatis scientiarum ex parte generis subiecti, et ex parte principiorum, hic de utrisque prosequitur. Et primo, de subiectis de quibus est scientia; secundo, de…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure4.svg",
       "image_alt": "How One Science Is More Certain and Prior to Another: The Unit Without Position and the Point Having Position",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_10-la",
         "analytica_posteriora-s10-la",
@@ -836,11 +1090,18 @@
       "type": "article",
       "title": "Commentary & Notes — How One Science Is More Certain and Prior to Another: The Unit Without Position and the Point Having Position",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_10/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "This section forms the culmination of the Posterior Analytics I.27–31 treatise on the hierarchy and boundaries of scientific exactitude (Lectures 41–42). In Lecture 41 (on I.27, 87a31–37), Aquinas expounded Aristotle‘s criterion that a…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure4.svg",
       "image_alt": "How One Science Is More Certain and Prior to Another: The Unit Without Position and the Point Having Position",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_10-notes",
         "analytica_posteriora-s10-notes",
@@ -853,11 +1114,18 @@
       "type": "article",
       "title": "Summary — How One Science Is More Certain and Prior to Another: The Unit Without Position and the Point Having Position",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_10/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Following immediately upon his ranking of scientific certitude and priority by ontological simplicity—where arithmetic excels geometry because the unit is substance without position (unitas sine positione) whereas the point adds…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure4.svg",
       "image_alt": "How One Science Is More Certain and Prior to Another: The Unit Without Position and the Point Having Position",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_10-summary",
         "analytica_posteriora-s10-summary",
@@ -870,12 +1138,17 @@
       "type": "article",
       "title": "On the Origin of the Habit of First Principles (Intellectus) from Sense, Memory, and Experience",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_11/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 2 l. 20 n. 1] After the Philosopher has shown how that which serves as the principle of demonstration as its middle term—namely, what a thing is and the reason why—becomes known, here he shows how the first common principles of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure5.svg",
       "image_alt": "On the Origin of the Habit of First Principles (Intellectus) from Sense, Memory, and Experience",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "analytica_posteriora"
@@ -895,11 +1168,18 @@
       "type": "article",
       "title": "De generatione habitus primorum principiorum (intellectus) ex sensu, memoria et experimento",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_11/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 2 l. 20 n. 1] Postquam philosophus ostendit quomodo cognoscatur illud quod est principium demonstrationis sicut medium, scilicet quid et propter quid, hic ostendit quomodo cognoscantur prima principia demonstrationis communia. Et…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure5.svg",
       "image_alt": "On the Origin of the Habit of First Principles (Intellectus) from Sense, Memory, and Experience",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_11-la",
         "analytica_posteriora-s11-la",
@@ -912,11 +1192,18 @@
       "type": "article",
       "title": "Commentary & Notes — On the Origin of the Habit of First Principles (Intellectus) from Sense, Memory, and Experience",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_11/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Expositing the famous closing chapter of the Posterior Analytics (II.19, 99b15–100b17, numbered Lecture 20 in the Leonine division), Aquinas harmonizes Aristotle‘s genetic account of epagoge (induction)—rising from aisthesis (sense)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure5.svg",
       "image_alt": "On the Origin of the Habit of First Principles (Intellectus) from Sense, Memory, and Experience",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_11-notes",
         "analytica_posteriora-s11-notes",
@@ -929,11 +1216,18 @@
       "type": "article",
       "title": "Summary — On the Origin of the Habit of First Principles (Intellectus) from Sense, Memory, and Experience",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/lect_11/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In the crowning final lecture of the Posterior Analytics, Aquinas resolves how the first indemonstrable principles become known and by what intellectual habit they are held. Confronting the dilemma between innate Platonism (which absurdly…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure5.svg",
       "image_alt": "On the Origin of the Habit of First Principles (Intellectus) from Sense, Memory, and Experience",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "analytica_posteriora-lect_11-summary",
         "analytica_posteriora-s11-summary",
@@ -947,12 +1241,17 @@
       "title": "Expositio libri Posteriorum Analyticorum",
       "url": "https://geometor.github.io/aquinas/analytica_posteriora/title-la.html",
       "subtitle": "In Aristotelis Librum Posteriorum Analyticorum Expositio (c. 1270–1272)",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Bibliographia et Fontes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image_alt": "Expositio libri Posteriorum Analyticorum",
       "facets": {
-        "author": "S. Thomas Aquinas, O.P. (1225–1274)"
+        "author": "S. Thomas Aquinas, O.P. (1225–1274)",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "analytica_posteriora-title-la",
@@ -965,6 +1264,7 @@
       "type": "section",
       "title": "Bibliography",
       "url": "https://geometor.github.io/aquinas/bibliography.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "This registry catalogues all 113 bibliographic editions and cited loci across geometor-aquinas. Every inline :cite: reference resolves directly to its #cite-<slug> anchor below and displays hover metadata automatically.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -1093,6 +1393,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/aquinas/changelog.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Standardized top-level About page (docsrc/about/index.rst promoted to top header :order: 10) with the three-pillar GEOMETOR semantic-extraction mission and archival provenance; retired docsrc/mission/ stubs cleanly into Home and About.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -1104,6 +1405,7 @@
       "type": "section",
       "title": "Hoenen–Aquinas–Aristotle–Euclid–GEOMETOR Concordance",
       "url": "https://geometor.github.io/aquinas/concordance.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Complete critical concordance mapping 100% of the 78 Thomistic and Pseudo-Thomistic citation keys in Peter Hoenen S.J.’s De Noetica Geometriae (1954)—together with Luca Pacioli’s De Divina Proportione (1509), Hoenen’s La théorie du…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -1197,6 +1499,7 @@
       "type": "section",
       "title": "Connect",
       "url": "https://geometor.github.io/aquinas/connect.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -1212,6 +1515,7 @@
       "title": "Commentary on Aristotle’s On the Soul",
       "url": "https://geometor.github.io/aquinas/de_anima/",
       "subtitle": "Sentencia libri De anima (c. 1267–1268)",
+      "kicker": "GEOMETOR • aquinas",
       "hero_kicker": "ca. 1267–1268 · GEOMETOR Classical Canon · Critical Multi-Track Codex",
       "description": "Aquinas’s psychological foundations for mathematics: why the human soul never understands without turning to phantasms (conversio ad phantasmata), the distinction between physical flesh/bone and spatial continuum, and the hand as organ of…",
       "description_source": "meta",
@@ -1224,7 +1528,11 @@
         "year_sort": 1267,
         "year_label": "ca. 1267–1268",
         "year_display": "ca. 1267–1268",
-        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex"
+        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "bib": {
         "publisher": "GEOMETOR Scriptorium (ex Editionibus Leonina, Marietti et Decker)",
@@ -1246,12 +1554,17 @@
       "type": "article",
       "title": "On Democritus’s Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_01/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 11 n. 1 · Marietti #168] After the Philosopher refuted the opinion of those who said without qualification that the soul is moved, here he consequently argues against the opinion of Xenocrates, who added something further…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
       "image_alt": "On Democritus's Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "de_anima"
@@ -1271,11 +1584,18 @@
       "type": "article",
       "title": "De motu animae secundum Democritum et quomodo geometrae imaginantur punctum motu suo lineam describere",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_01/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 11 n. 1 · Marietti #168] Postquam philosophus improbavit opinionem illorum, qui dixerunt simpliciter animam moveri, hic consequenter arguit contra opinionem Xenocratis, qui supra motum addidit aliquid aliud, scilicet quod anima…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
       "image_alt": "On Democritus's Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_01-la",
         "de_anima-s1-la",
@@ -1288,11 +1608,18 @@
       "type": "article",
       "title": "Commentary & Notes — On Democritus’s Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_01/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Aquinas comments here on Aristotle‘s De Anima I.4 (408b32–409b18), continuing the critique of kinetic theories of the soul begun at I.3 (406b15–25, where Democritus‘s spherical fire-atoms and Plato‘s Timaeus circles were first paired).…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
       "image_alt": "On Democritus's Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_01-notes",
         "de_anima-s1-notes",
@@ -1305,11 +1632,18 @@
       "type": "article",
       "title": "Summary — On Democritus’s Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_01/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In Lecture 11 (Pirotta nos. 168–177), Aquinas expounds Aristotle‘s refutation of Xenocrates’s definition of the soul as a ‘self-moving number.’ Aquinas structures the critique first around the substance of the soul through six dialectical…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure32.svg",
       "image_alt": "On Democritus's Account of Motion and How Geometers Imagine a Moving Point Describing a Line",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_01-summary",
         "de_anima-s1-summary",
@@ -1322,12 +1656,17 @@
       "type": "article",
       "title": "On Sound in Act and Potency and Its Fluent Mode of Being in Motion",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_02/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 2 l. 16 n. 1 · Marietti #438] After the Philosopher determined concerning the visible, here he determines concerning the audible, that is, concerning sound. And this is divided into two parts. In the first, he determines concerning…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
       "image_alt": "On Sound in Act and Potency and Its Fluent Mode of Being in Motion",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "de_anima"
@@ -1347,11 +1686,18 @@
       "type": "article",
       "title": "De sono secundum actum et potentiam ac de eius esse fluenti in motu",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_02/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 2 l. 16 n. 1 · Marietti #438] Postquam philosophus determinavit de visibili, hic determinat de audibili, id est de sono. Et dividitur in duas partes. In prima determinat de sono in communi. In secunda determinat de quadam specie…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
       "image_alt": "On Sound in Act and Potency and Its Fluent Mode of Being in Motion",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_02-la",
         "de_anima-s2-la",
@@ -1364,11 +1710,18 @@
       "type": "article",
       "title": "Commentary & Notes — On Sound in Act and Potency and Its Fluent Mode of Being in Motion",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_02/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on Aristotle‘s De Anima II.8 (419b4–420a19), Aquinas situates acoustics within Aristotle’s hierarchy of the external senses: sight perceives through a purely spiritual or intentional immutation of the pellucid medium, whereas…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
       "image_alt": "On Sound in Act and Potency and Its Fluent Mode of Being in Motion",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_02-notes",
         "de_anima-s2-notes",
@@ -1381,11 +1734,18 @@
       "type": "article",
       "title": "Summary — On Sound in Act and Potency and Its Fluent Mode of Being in Motion",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_02/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In Lecture 16 (Pirotta nos. 438–449), Aquinas introduces Aristotle‘s treatise on the audible by solving a methodological puzzle: why does De Anima investigate the physical generation of sound, whereas earlier it treated color only insofar…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure33.svg",
       "image_alt": "On Sound in Act and Potency and Its Fluent Mode of Being in Motion",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_02-summary",
         "de_anima-s2-summary",
@@ -1398,12 +1758,17 @@
       "type": "article",
       "title": "On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_03/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 3 l. 8 n. 1 · Marietti #699] After the Philosopher determined concerning the possible intellect, which is in potency to intelligible things, here he shows how it is reduced to act. First, he shows that the intellect sometimes comes…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
       "image_alt": "On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "de_anima"
@@ -1423,11 +1788,18 @@
       "type": "article",
       "title": "De obiecto intellectus: caro et os contra continuum, simum contra rectum et reflexio supra phantasma",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_03/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 3 l. 8 n. 1 · Marietti #699] Postquam philosophus determinavit de intellectu possibili, qui est in potentia ad intelligibilia, hic ostendit quomodo in actum reducatur. Et primo ostendit quod intellectus aliquando fit in actu.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
       "image_alt": "On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_03-la",
         "de_anima-s3-la",
@@ -1440,11 +1812,18 @@
       "type": "article",
       "title": "Commentary & Notes — On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_03/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Expounding the notoriously terse and contested text of De Anima III.4 (429b5–22), Aquinas weaves together Metaphysics VII (Z.6 and Z.10–11 on essence, individual composites, and intelligible matter) with De Anima III to solve how a single…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
       "image_alt": "On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_03-notes",
         "de_anima-s3-notes",
@@ -1457,11 +1836,18 @@
       "type": "article",
       "title": "Summary — On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_03/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Lecture 8 (Pirotta nos. 699–718) is Aquinas’s decisive psychological analysis of intellectual habit, mathematical abstraction, and the proper object of the human mind. Beginning with the transition of the possible intellect from pure…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure34.svg",
       "image_alt": "On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_03-summary",
         "de_anima-s3-summary",
@@ -1474,12 +1860,17 @@
       "type": "article",
       "title": "Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_04/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 3 l. 12 n. 1 · Marietti #764] After the Philosopher determined concerning the intellect in itself, here he determines concerning the intellect in comparison with sense. And concerning this he does two things: first, he shows of what…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
       "image_alt": "Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "de_anima"
@@ -1499,11 +1890,18 @@
       "type": "article",
       "title": "Quod nequaquam sine phantasmate intelligit anima et quomodo mathematica in abstractione intelliguntur",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_04/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 3 l. 12 n. 1 · Marietti #764] Postquam philosophus determinavit de intellectu secundum se, hic determinat de intellectu per comparationem ad sensum. Et circa hoc duo facit. Primo ostendit qualis sit motus sensus. Secundo, assimilat…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
       "image_alt": "Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_04-la",
         "de_anima-s4-la",
@@ -1516,11 +1914,18 @@
       "type": "article",
       "title": "Commentary & Notes — Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_04/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Aquinas expounds De Anima III.7 (431a1–b19), a dense dossier of Aristotelian insights uniting cognitive psychology, theory of action, and philosophy of mathematics. Beginning from the crucial distinction at 431a4–7 between physical…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
       "image_alt": "Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_04-notes",
         "de_anima-s4-notes",
@@ -1533,11 +1938,18 @@
       "type": "article",
       "title": "Summary — Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_04/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In Lecture 12 (Pirotta nos. 764–785), Aquinas examines the operation of the intellect in comparison with sensation and appetite. First, he distinguishes physical motion (actus imperfecti, a transitive passage from contrary to contrary…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure35.svg",
       "image_alt": "Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_04-summary",
         "de_anima-s4-summary",
@@ -1550,12 +1962,17 @@
       "type": "article",
       "title": "How the Soul Is in a Way All Things, the Hand the Organ of Organs, and the Intellect the Form of Forms",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_05/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 3 l. 13 n. 1 · Marietti #786] After the Philosopher determined concerning sense and the intellect, now through what has been stated concerning both he shows what ought to be held regarding the nature of the soul. And this is divided…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure11.svg",
       "image_alt": "How the Soul Is in a Way All Things, the Hand the Organ of Organs, and the Intellect the Form of Forms",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "de_anima"
@@ -1575,11 +1992,18 @@
       "type": "article",
       "title": "Quomodo anima sit quodammodo omnia, manus organum organorum et intellectus species specierum",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_05/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 3 l. 13 n. 1 · Marietti #786] Postquam philosophus determinavit de sensu et intellectu, nunc per ea quae de utroque dicta sunt ostendit quid de natura animae sit sentiendum. Et dividitur in partes duas. In prima ostendit, quod…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure11.svg",
       "image_alt": "How the Soul Is in a Way All Things, the Hand the Organ of Organs, and the Intellect the Form of Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_05-la",
         "de_anima-s5-la",
@@ -1592,11 +2016,18 @@
       "type": "article",
       "title": "Commentary & Notes — How the Soul Is in a Way All Things, the Hand the Organ of Organs, and the Intellect the Form of Forms",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_05/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on De Anima III.8 (431b20–432a14), Aquinas brings Aristotle‘s treatise on the cognitive powers to its grand architectural synthesis. Aristotle recapitulates his critique of Pre-Socratic materialism from Book I (such as…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure11.svg",
       "image_alt": "How the Soul Is in a Way All Things, the Hand the Organ of Organs, and the Intellect the Form of Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_05-notes",
         "de_anima-s5-notes",
@@ -1609,11 +2040,18 @@
       "type": "article",
       "title": "Summary — How the Soul Is in a Way All Things, the Hand the Organ of Organs, and the Intellect the Form of Forms",
       "url": "https://geometor.github.io/aquinas/de_anima/lect_05/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In Lecture 13 (Pirotta nos. 786–793), Aquinas synthesizes the entire noetics of De Anima around two master theses: how the rational soul is intentionally ‘all things,’ and why human intellection depends intrinsically upon sense and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure11.svg",
       "image_alt": "How the Soul Is in a Way All Things, the Hand the Organ of Organs, and the Intellect the Form of Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de_anima-lect_05-summary",
         "de_anima-s5-summary",
@@ -1627,12 +2065,17 @@
       "title": "Sentencia libri De anima",
       "url": "https://geometor.github.io/aquinas/de_anima/title-la.html",
       "subtitle": "In Aristotelis Librum De Anima Expositio (c. 1267–1268)",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Bibliographia et Fontes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image_alt": "Sentencia libri De anima",
       "facets": {
-        "author": "S. Thomas Aquinas, O.P. (1225–1274)"
+        "author": "S. Thomas Aquinas, O.P. (1225–1274)",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "de_anima-title-la",
@@ -1645,6 +2088,7 @@
       "type": "section",
       "title": "Technical Glossary — Scholastic & Geometric Lexicon",
       "url": "https://geometor.github.io/aquinas/glossary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "This lexicon defines 36 foundational Latin and Greek technical terms governing Aquinas’s philosophy of mathematics and its modern reception in Peter Hoenen and GEOMETOR. Every inline :term: tag links directly to its #term-<slug> anchor…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -1696,6 +2140,7 @@
       "type": "project",
       "title": "St. Thomas Aquinas",
       "url": "https://geometor.github.io/aquinas/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "St. Thomas Aquinas, O.P. (1225–1274) forged the classical synthesis between Aristotelian logic and Euclidean geometry, explaining how the mind abstracts mathematical form from sensible change into intelligible matter (materia…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -1712,6 +2157,7 @@
       "type": "log",
       "title": "Initial Five-Part Bilingual Book Codex of St. Thomas Aquinas on Mathematical Science",
       "url": "https://geometor.github.io/aquinas/log/26.315-initial-codex/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Completed the five-part, four-track critical Book Codex of St. Thomas Aquinas’s Opera de Scientia Mathematica et Materia Intelligibili (37 unabridged sections, 613 synchronized Latin and English paragraphs), paired with a 100% concordance…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -1740,6 +2186,7 @@
       "type": "article",
       "title": "Log",
       "url": "https://geometor.github.io/aquinas/log/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Chronological philological, translation, and compilation log for geometor.aquinas.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -1752,7 +2199,7 @@
       "title": "Commentary on Aristotle’s Metaphysics",
       "url": "https://geometor.github.io/aquinas/metaphysica/",
       "subtitle": "Sententia super Metaphysicam (c. 1270–1272)",
-      "kicker": "Treatise V · c. 1270–1272 · 5 Lectures · 4 Tracks",
+      "kicker": "GEOMETOR • aquinas",
       "hero_kicker": "Treatise V · c. 1270–1272 · 5 Lectures · 4 Tracks",
       "description": "Individual versus common intelligible matter, mathematical intermediates, and the landmark analysis of geometric discovery: geometers bring hidden truths to light by dividing figures in act…",
       "description_source": "meta",
@@ -1765,7 +2212,11 @@
         "year_sort": 1270,
         "year_label": "ca. 1270–1272",
         "year_display": "ca. 1270–1272",
-        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex"
+        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "bib": {
         "publisher": "GEOMETOR Scriptorium (ex Editionibus Leonina, Marietti et Decker)",
@@ -1787,12 +2238,17 @@
       "type": "article",
       "title": "On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_01/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 5 l. 9 n. 1 · Marietti #885] Here the Philosopher distinguishes in how many ways being is spoken of. And concerning this he does three things. First, he divides being into being per se and being per accidens. Second, he…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
       "image_alt": "On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "metaphysica"
@@ -1812,11 +2268,18 @@
       "type": "article",
       "title": "De distinctione entis in decem praedicamenta et esse significato per compositionem iudicii",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_01/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 5 l. 9 n. 1 · Marietti #885] Hic philosophus distinguit quot modis dicitur ens. Et circa hoc tria facit. Primo distinguit ens in ens per se et per accidens. Secundo distinguit modos entis per accidens, ibi, secundum accidens quidem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
       "image_alt": "On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_01-la",
         "metaphysica-s1-la",
@@ -1829,11 +2292,18 @@
       "type": "article",
       "title": "Commentary & Notes — On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_01/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Aquinas’s exposition of Metaphysics Δ.7 (1017a7–b9) transforms Aristotle‘s compact lexical entry into a foundational treatise on analogical predication and the architecture of the categories (paralleled in In III Physicorum, lect. 5, in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
       "image_alt": "On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_01-notes",
         "metaphysica-s1-notes",
@@ -1846,11 +2316,18 @@
       "type": "article",
       "title": "Summary — On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_01/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on Aristotle‘s philosophical lexicon (Metaphysics Δ.7, 1017a7–b9), Aquinas distinguishes ens per accidens (accidental predication across a common subject) from ens per se, which he subdivides into three fundamental orders…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure12.svg",
       "image_alt": "On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_01-summary",
         "metaphysica-s1-summary",
@@ -1863,12 +2340,17 @@
       "type": "article",
       "title": "On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_02/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 7 l. 10 n. 1 · Marietti #1482] Because the solution set forth above was not in every respect manifest—for he had not yet shown how parts are prior and posterior, nor again had he distinguished the universal composite from the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
       "image_alt": "On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "metaphysica"
@@ -1888,11 +2370,18 @@
       "type": "article",
       "title": "De partibus speciei et materiae: circulus aeneus et circulus mathematicus in materia intelligibili",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_02/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 7 l. 10 n. 1 · Marietti #1482] Quia solutio superius posita non erat usquequaque manifesta, nondum enim ostenderat quomodo partes sunt priores et posteriores, nec iterum distinxerat compositum universale a particulari, nec etiam…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
       "image_alt": "On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_02-la",
         "metaphysica-s2-la",
@@ -1905,11 +2394,18 @@
       "type": "article",
       "title": "Commentary & Notes — On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_02/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Expositing Metaphysics Z.10 (1034b20–1036a25), Aquinas brings crisp scholastic order to one of the most intricate chapters in the Aristotelian corpus. He introduces a fourfold distinction—form (forma), universal species (quod quid erat…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
       "image_alt": "On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_02-notes",
         "metaphysica-s2-notes",
@@ -1922,11 +2418,18 @@
       "type": "article",
       "title": "Summary — On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_02/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Expositing Metaphysics Z.10 (1034b20–1036a25), Aquinas resolves whether the parts of a whole are prior to the whole and enter its definition. He distinguishes parts of the form or ratio—which are prior to the composite and belong to the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure13.svg",
       "image_alt": "On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_02-summary",
         "metaphysica-s2-summary",
@@ -1939,12 +2442,17 @@
       "type": "article",
       "title": "How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_03/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 7 l. 11 n. 1 · Marietti #1501] In this part he resolves a certain doubt that could arise from the solution of the preceding question. For in solving the preceding question he had distinguished between the parts of the species and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
       "image_alt": "How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "metaphysica"
@@ -1964,11 +2472,18 @@
       "type": "article",
       "title": "Quomodo species mathematicae definiantur absque materia sensibili sed non absque materia intelligibili communi",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_03/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 7 l. 11 n. 1 · Marietti #1501] In ista parte determinat quamdam dubitationem, quae poterat oriri ex solutione praemissae quaestionis. Distinxerat enim, solvendo praemissam quaestionem, inter partes speciei, et partes individui, quod…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
       "image_alt": "How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_03-la",
         "metaphysica-s3-la",
@@ -1981,11 +2496,18 @@
       "type": "article",
       "title": "Commentary & Notes — How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_03/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In Metaphysics Z.11 (1036a26–1037b7), Aquinas tracks Aristotle‘s polemic against two wings of the Old Academy: Platonists who collapsed mathematical objects directly into Ideal Numbers (identifying the straight line itself with the Dyad…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
       "image_alt": "How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_03-notes",
         "metaphysica-s3-notes",
@@ -1998,11 +2520,18 @@
       "type": "article",
       "title": "Summary — How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_03/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Continuing into Metaphysics Z.11 (1036a26–1037b7), Aquinas confronts the Platonic and Pythagorean error—including the misleading ‘parable of Socrates the Younger’—which argued that just as bronze forms no part of the circle’s essence…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure14.svg",
       "image_alt": "How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_03-summary",
         "metaphysica-s3-summary",
@@ -2015,12 +2544,17 @@
       "type": "article",
       "title": "How the Name and Notion of Actuality Are Derived First from Sensible Motion",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_04/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 9 l. 3 n. 1 · Marietti #1795] After the Philosopher has above compared potencies with one another, he here begins to show how potency and act stand in relation to the same subject; and this text is divided into two parts. In the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
       "image_alt": "How the Name and Notion of Actuality Are Derived First from Sensible Motion",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "metaphysica"
@@ -2040,11 +2574,18 @@
       "type": "article",
       "title": "Quomodo nomen et ratio actus ex motu sensibili ad alia deriventur",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_04/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 9 l. 3 n. 1 · Marietti #1795] Postquam philosophus comparavit superius potentias adinvicem, hic incipit ostendere quomodo potentia et actus se habent in eodem subiecto: et dividitur in duas partes. In prima excludit quorumdam falsas…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
       "image_alt": "How the Name and Notion of Actuality Are Derived First from Sensible Motion",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_04-la",
         "metaphysica-s4-la",
@@ -2057,11 +2598,18 @@
       "type": "article",
       "title": "Commentary & Notes — How the Name and Notion of Actuality Are Derived First from Sensible Motion",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_04/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on Metaphysics Θ.3–4 (1046b29–1047b30), Aquinas confronts the Megarian school (Eucleides of Megara and his followers, whom Aristotle names in 1046b29), who collapsed dynamis into energeia out of deterministic convictions.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
       "image_alt": "How the Name and Notion of Actuality Are Derived First from Sensible Motion",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_04-notes",
         "metaphysica-s4-notes",
@@ -2074,11 +2622,18 @@
       "type": "article",
       "title": "Summary — How the Name and Notion of Actuality Are Derived First from Sensible Motion",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_04/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on Metaphysics Θ.3–4 (1046b29–1047b30), Aquinas first refutes the Megarian thesis that potency exists only when acting—showing that it abolishes habitual art and geometry, resurrects Protagorean subjectivism regarding sensible…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure36.svg",
       "image_alt": "How the Name and Notion of Actuality Are Derived First from Sensible Motion",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_04-summary",
         "metaphysica-s4-summary",
@@ -2091,12 +2646,17 @@
       "type": "article",
       "title": "On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_05/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 9 l. 10 n. 1 · Marietti #1883] After the Philosopher has compared act and potency with respect to the prior and the posterior, he here compares them with respect to good and evil; and concerning this he does two things. First, he…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
       "image_alt": "On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "metaphysica"
@@ -2116,11 +2676,18 @@
       "type": "article",
       "title": "De inventione veritatis geometricae per divisionem figurarum in actu (Euclides I.32 et III.31)",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_05/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 9 l. 10 n. 1 · Marietti #1883] Postquam comparavit philosophus actum et potentiam secundum prius et posterius, hic comparat ea secundum bonum et malum; et circa hoc duo facit. Primo dicit quod in bonis, actus est melior potentia.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
       "image_alt": "On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_05-la",
         "metaphysica-s5-la",
@@ -2133,11 +2700,18 @@
       "type": "article",
       "title": "Commentary & Notes — On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_05/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In Metaphysics Θ.9 (1051a21–33), Aristotle compressed two famous geometric proofs into ten terse, elliptical Greek lines that baffled commentators from Alexander of Aphrodisias to pseudo-Alexander and Averroes. Aquinas’s exposition in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
       "image_alt": "On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_05-notes",
         "metaphysica-s5-notes",
@@ -2150,11 +2724,18 @@
       "type": "article",
       "title": "Summary — On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)",
       "url": "https://geometor.github.io/aquinas/metaphysica/lect_05/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Expositing Metaphysics Θ.9 (1051a4–33), Aquinas first shows why actuality is better than potency in good things (and worse in evils, excluding evil and corruption from eternal beings lacking potency) and then delivers the locus classicus…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure37.svg",
       "image_alt": "On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "metaphysica-lect_05-summary",
         "metaphysica-s5-summary",
@@ -2168,12 +2749,17 @@
       "title": "Sententia super Metaphysicam",
       "url": "https://geometor.github.io/aquinas/metaphysica/title-la.html",
       "subtitle": "In duodecim libros Metaphysicorum Aristotelis expositio (c. 1270–1272)",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Bibliographia et Fontes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image_alt": "Sententia super Metaphysicam",
       "facets": {
-        "author": "S. Thomas Aquinas, O.P. (1225–1274)"
+        "author": "S. Thomas Aquinas, O.P. (1225–1274)",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "metaphysica-title-la",
@@ -2186,6 +2772,7 @@
       "type": "article",
       "title": "geometor.aquinas.compile_codex",
       "url": "https://geometor.github.io/aquinas/modules/api/geometor/aquinas/compile_codex/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Compile the unbundled, granular Multi-Track Book Codex RST tree for St. Thomas Aquinas.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2197,6 +2784,7 @@
       "type": "article",
       "title": "geometor.aquinas.concordance",
       "url": "https://geometor.github.io/aquinas/modules/api/geometor/aquinas/concordance/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Structured query, validation, and concordance API for geometor.aquinas.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2208,6 +2796,7 @@
       "type": "article",
       "title": "API Reference",
       "url": "https://geometor.github.io/aquinas/modules/api/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "This page contains auto-generated API reference documentation 1.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2219,6 +2808,7 @@
       "type": "article",
       "title": "Modules",
       "url": "https://geometor.github.io/aquinas/modules/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "GEOMETOR • aquinas — Opera de Scientia Mathematica et Materia Intelligibili.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2230,6 +2820,7 @@
       "type": "person",
       "title": "Albert the Great, St., O.P.",
       "url": "https://geometor.github.io/aquinas/people/albertus.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Dominican Polymath, Teacher of Aquinas & Doctor Universalis",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2250,6 +2841,7 @@
       "type": "person",
       "title": "Alexander of Aphrodisias",
       "url": "https://geometor.github.io/aquinas/people/alexander.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Peripatetic Commentator",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2270,6 +2862,7 @@
       "type": "person",
       "title": "Thomas Aquinas, St., O.P.",
       "url": "https://geometor.github.io/aquinas/people/aquinas.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Scholastic Philosopher, Theologian & Doctor Communis",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2292,6 +2885,7 @@
       "type": "person",
       "title": "Aristotle of Stagira",
       "url": "https://geometor.github.io/aquinas/people/aristotle.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Greek Philosopher (‘The Philosopher’)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2314,6 +2908,7 @@
       "type": "person",
       "title": "Augustine of Hippo, St.",
       "url": "https://geometor.github.io/aquinas/people/augustine.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Latin Church Father & Christian Neoplatonist",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2334,6 +2929,7 @@
       "type": "person",
       "title": "Averroes",
       "url": "https://geometor.github.io/aquinas/people/averroes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Andalusian Philosopher (‘The Commentator’)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2351,6 +2947,7 @@
       "type": "person",
       "title": "Avicenna",
       "url": "https://geometor.github.io/aquinas/people/avicenna.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Persian Philosopher & Physician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2368,6 +2965,7 @@
       "type": "person",
       "title": "Anicius Manlius Severinus Boethius",
       "url": "https://geometor.github.io/aquinas/people/boethius.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Roman Statesman, Philosopher & Translator",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2388,6 +2986,7 @@
       "type": "person",
       "title": "Roberto Busa, S.J.",
       "url": "https://geometor.github.io/aquinas/people/busa.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Pioneer of Computational Philology & Index Thomisticus",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2408,6 +3007,7 @@
       "type": "person",
       "title": "Thomas de Vio Cajetan, O.P.",
       "url": "https://geometor.github.io/aquinas/people/cajetan.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Dominican Philosopher, Cardinal & Commentator on the Summa",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2428,6 +3028,7 @@
       "type": "person",
       "title": "Marie-Raymond Cathala, O.P.",
       "url": "https://geometor.github.io/aquinas/people/cathala.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Dominican Editor of Aquinas’s Metaphysics Commentary",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2448,6 +3049,7 @@
       "type": "person",
       "title": "Bruno Decker",
       "url": "https://geometor.github.io/aquinas/people/decker.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Critical Editor of Super Boetium De Trinitate",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2468,6 +3070,7 @@
       "type": "person",
       "title": "Democritus of Abdera",
       "url": "https://geometor.github.io/aquinas/people/democritus.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Pre-Socratic Atomist Philosopher",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2488,6 +3091,7 @@
       "type": "person",
       "title": "Euclid of Alexandria",
       "url": "https://geometor.github.io/aquinas/people/euclid.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Alexandrian Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2510,6 +3114,7 @@
       "type": "person",
       "title": "Étienne Gilson",
       "url": "https://geometor.github.io/aquinas/people/gilson.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: French Historian of Medieval Philosophy",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2530,6 +3135,7 @@
       "type": "person",
       "title": "David Hilbert",
       "url": "https://geometor.github.io/aquinas/people/hilbert.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: German Mathematician & Axiomatic Formalist",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2552,6 +3158,7 @@
       "type": "person",
       "title": "Petrus Hubertus Jacobus Hoenen, S.J.",
       "url": "https://geometor.github.io/aquinas/people/hoenen.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Dutch Jesuit Physicist, Mathematician & Thomistic Epistemologist",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2574,6 +3181,7 @@
       "type": "section",
       "title": "People",
       "url": "https://geometor.github.io/aquinas/people/",
+      "kicker": "GEOMETOR • aquinas",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image_alt": "People",
@@ -2588,6 +3196,7 @@
       "type": "person",
       "title": "Immanuel Kant",
       "url": "https://geometor.github.io/aquinas/people/kant.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: German Critical Philosopher",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2608,6 +3217,7 @@
       "type": "person",
       "title": "Bernard J. F. Lonergan, S.J.",
       "url": "https://geometor.github.io/aquinas/people/lonergan.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Canadian Jesuit Philosopher & Theologian",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2628,6 +3238,7 @@
       "type": "person",
       "title": "Luca Pacioli, O.F.M.",
       "url": "https://geometor.github.io/aquinas/people/pacioli.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Franciscan Mathematician & Author of De Divina Proportione",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2650,6 +3261,7 @@
       "type": "person",
       "title": "Pappus of Alexandria",
       "url": "https://geometor.github.io/aquinas/people/pappus.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Late Antique Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2672,6 +3284,7 @@
       "type": "person",
       "title": "Peter Lombard",
       "url": "https://geometor.github.io/aquinas/people/peter-lombard.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Scholastic Theologian (‘Magister Sententiarum’)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2692,6 +3305,7 @@
       "type": "person",
       "title": "Angelo Maria Pirotta, O.P.",
       "url": "https://geometor.github.io/aquinas/people/pirotta.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Dominican Editor of Aquinas’s De Anima & Ethics Commentaries",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2712,6 +3326,7 @@
       "type": "person",
       "title": "Plato of Athens",
       "url": "https://geometor.github.io/aquinas/people/plato.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Greek Philosopher & Founder of the Academy",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2734,6 +3349,7 @@
       "type": "person",
       "title": "Claudius Ptolemy",
       "url": "https://geometor.github.io/aquinas/people/ptolemy.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Greco-Roman Mathematician & Astronomer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2756,6 +3372,7 @@
       "type": "person",
       "title": "Pythagoras of Samos",
       "url": "https://geometor.github.io/aquinas/people/pythagoras.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Pre-Socratic Philosopher & Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2776,6 +3393,7 @@
       "type": "person",
       "title": "Bertrand Russell",
       "url": "https://geometor.github.io/aquinas/people/russell.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: British Logician & Philosopher of Mathematics",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2798,6 +3416,7 @@
       "type": "person",
       "title": "Simplicius of Cilicia",
       "url": "https://geometor.github.io/aquinas/people/simplicius.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Neoplatonic Commentator on Aristotle",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2818,6 +3437,7 @@
       "type": "person",
       "title": "Themistius",
       "url": "https://geometor.github.io/aquinas/people/themistius.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Late Antique Peripatetic Paraphrast",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2838,6 +3458,7 @@
       "type": "person",
       "title": "William of Moerbeke, O.P.",
       "url": "https://geometor.github.io/aquinas/people/william-of-moerbeke.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Role: Dominican Hellenist & Translator",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -2859,6 +3480,7 @@
       "title": "Commentaries on Physics and On the Heavens",
       "url": "https://geometor.github.io/aquinas/physica/",
       "subtitle": "In octo libros Physicorum et In libros De caelo et mundo expositio (c. 1268–1273)",
+      "kicker": "GEOMETOR • aquinas",
       "hero_kicker": "ca. 1268–1273 · GEOMETOR Classical Canon · Critical Multi-Track Codex",
       "description": "Aquinas’s physical doctrine on mathematical entities: abstrahentium non est mendacium (no falsehood in abstraction), immobile place grounding rigid translation, the impossibility of composing a continuum from indivisible points, and…",
       "description_source": "meta",
@@ -2871,7 +3493,11 @@
         "year_sort": 1268,
         "year_label": "ca. 1268–1273",
         "year_display": "ca. 1268–1273",
-        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex"
+        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "bib": {
         "publisher": "GEOMETOR Scriptorium (ex Editionibus Leonina, Marietti et Decker)",
@@ -2893,12 +3519,17 @@
       "type": "article",
       "title": "How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
       "url": "https://geometor.github.io/aquinas/physica/lect_01/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 2 l. 3 n. 1] After the Philosopher has shown what nature is and in how many ways it is spoken of, here he consequently intends to show what things natural science considers. And it is divided into two parts: in the first, he shows…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
       "image_alt": "How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "physica"
@@ -2918,11 +3549,18 @@
       "type": "article",
       "title": "Quomodo differat mathematicus a physico et quod abstrahentium non est mendacium",
       "url": "https://geometor.github.io/aquinas/physica/lect_01/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 2 l. 3 n. 1] Postquam philosophus ostendit quid sit natura et quot modis dicitur, hic consequenter intendit ostendere de quibus considerat scientia naturalis. Et dividitur in partes duas: in prima ostendit quomodo differat naturalis…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
       "image_alt": "How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_01-la",
         "physica-s1-la",
@@ -2935,11 +3573,18 @@
       "type": "article",
       "title": "Commentary & Notes — How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
       "url": "https://geometor.github.io/aquinas/physica/lect_01/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Aquinas’s exposition comments on Aristotle‘s Physics II.2 (193b22–194a12), the locus classicus distinguishing natural philosophy (physike) from mathematics against Platonic Realism. Where Aristotle tersely remarks that the mathematician…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
       "image_alt": "How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_01-notes",
         "physica-s1-notes",
@@ -2952,11 +3597,18 @@
       "type": "article",
       "title": "Summary — How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
       "url": "https://geometor.github.io/aquinas/physica/lect_01/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Aquinas examines how mathematics and natural philosophy can treat the very same geometric realities—points, lines, surfaces, and solid bodies—without collapsing into a single science. Beginning with two aporiae (that natural bodies…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure26.svg",
       "image_alt": "How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_01-summary",
         "physica-s1-summary",
@@ -2969,12 +3621,17 @@
       "type": "article",
       "title": "On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating",
       "url": "https://geometor.github.io/aquinas/physica/lect_02/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 3 l. 5 n. 1] After the Philosopher has shown that motion is the act of the mobile and of the mover, he now raises a certain doubt concerning what has gone before. And first, he raises the doubt; second, he resolves it, at Yet…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
       "image_alt": "On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "physica"
@@ -2994,11 +3651,18 @@
       "type": "article",
       "title": "De actione et passione ac divisione entis in decem praedicamenta secundum modos essendi",
       "url": "https://geometor.github.io/aquinas/physica/lect_02/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 3 l. 5 n. 1] Postquam philosophus ostendit quod motus est actus mobilis et moventis, nunc movet quandam dubitationem circa praemissa. Et primo movet dubitationem: secundo solvit, ibi: at neque actum et cetera. Circa primum duo…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
       "image_alt": "On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_02-la",
         "physica-s2-la",
@@ -3011,11 +3675,18 @@
       "type": "article",
       "title": "Commentary & Notes — On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating",
       "url": "https://geometor.github.io/aquinas/physica/lect_02/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on Physics III.3 (202a13–202b29), Aquinas resolves Aristotle‘s famous aporia on the locus of motion—whether teaching (didaxis) and learning (mathesis), or action (poiesis) and passion (pathesis), are two motions or one—using…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
       "image_alt": "On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_02-notes",
         "physica-s2-notes",
@@ -3028,11 +3699,18 @@
       "type": "article",
       "title": "Summary — On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating",
       "url": "https://geometor.github.io/aquinas/physica/lect_02/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on Aristotle‘s dialectical investigation into where motion resides relative to mover and moved, Aquinas demonstrates that action (the act of the active principle) and passion (the act of the passive principle) are numerically…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure27.svg",
       "image_alt": "On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_02-summary",
         "physica-s2-summary",
@@ -3045,12 +3723,17 @@
       "type": "article",
       "title": "On the Definition of Immobile Place from Local Translation and Themistius’s Solution",
       "url": "https://geometor.github.io/aquinas/physica/lect_03/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 4 l. 7 n. 1] After the Philosopher has defined place, here he shows how something is in place. And concerning this he does two things: first, he shows how something is simply in place, and how not; second, he shows how that which is…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
       "image_alt": "On the Definition of Immobile Place from Local Translation and Themistius's Solution",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "physica"
@@ -3070,11 +3753,18 @@
       "type": "article",
       "title": "De definitione loci immobilis ex motu translationis et solutione Themistii",
       "url": "https://geometor.github.io/aquinas/physica/lect_03/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 4 l. 7 n. 1] Postquam philosophus definivit locum, hic ostendit qualiter aliquid sit in loco. Et circa hoc duo facit: primo ostendit qualiter aliquid simpliciter sit in loco, et qualiter non; secundo ostendit quomodo illud quod non…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
       "image_alt": "On the Definition of Immobile Place from Local Translation and Themistius's Solution",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_03-la",
         "physica-s3-la",
@@ -3087,11 +3777,18 @@
       "type": "article",
       "title": "Commentary & Notes — On the Definition of Immobile Place from Local Translation and Themistius’s Solution",
       "url": "https://geometor.github.io/aquinas/physica/lect_03/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Aquinas expounds Physics IV.5 (212a31–212b29), where Aristotle applies his definition of place—the first immobile boundary of what contains (to tou periechontos peras akinēton prōton, 212a20)—to the cosmos as a whole. Because the aporia…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
       "image_alt": "On the Definition of Immobile Place from Local Translation and Themistius's Solution",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_03-notes",
         "physica-s3-notes",
@@ -3104,11 +3801,18 @@
       "type": "article",
       "title": "Summary — On the Definition of Immobile Place from Local Translation and Themistius’s Solution",
       "url": "https://geometor.github.io/aquinas/physica/lect_03/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Having established Aristotle‘s definition of immobile place as the innermost immobile surface of the containing body, Aquinas confronts the classic cosmological and topological aporia of the outermost celestial sphere: since nothing…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure28.svg",
       "image_alt": "On the Definition of Immobile Place from Local Translation and Themistius's Solution",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_03-summary",
         "physica-s3-summary",
@@ -3121,12 +3825,17 @@
       "type": "article",
       "title": "That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points",
       "url": "https://geometor.github.io/aquinas/physica/lect_04/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 6 l. 1 n. 1] After the Philosopher has made determinations concerning the division of motion into its species, and concerning the unity and contrariety of motions and rests, in this sixth book he intends to determine the things that…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
       "image_alt": "That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "physica"
@@ -3146,11 +3855,18 @@
       "type": "article",
       "title": "Quod nullum continuum (linea, tempus vel motus) ex punctis indivisibilibus componi potest",
       "url": "https://geometor.github.io/aquinas/physica/lect_04/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 6 l. 1 n. 1] Postquam philosophus determinavit de divisione motus in suas species, et de unitate et contrarietate motuum et quietum, in hoc sexto libro intendit determinare ea quae pertinent ad divisionem motus, secundum quod…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
       "image_alt": "That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_04-la",
         "physica-s4-la",
@@ -3163,11 +3879,18 @@
       "type": "article",
       "title": "Commentary & Notes — That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points",
       "url": "https://geometor.github.io/aquinas/physica/lect_04/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Aquinas comments on the celebrated opening chapter of Physics VI (231a21–231b18), where Aristotle launches his refutation of spatial, temporal, and kinematic atomism (directed historically against Democritus, Xenocrates’ indivisible…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
       "image_alt": "That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_04-notes",
         "physica-s4-notes",
@@ -3180,11 +3903,18 @@
       "type": "article",
       "title": "Summary — That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points",
       "url": "https://geometor.github.io/aquinas/physica/lect_04/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Opening Book VI on the quantitative divisibility of motion, Aquinas presents Aristotle‘s apodictic demonstration that no continuum—whether a geometric line, temporal duration, or continuous motion—can be composed out of indivisibles (such…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure29.svg",
       "image_alt": "That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_04-summary",
         "physica-s4-summary",
@@ -3197,12 +3927,17 @@
       "type": "article",
       "title": "On the Perfection of Three-Dimensional Body and the Geometers’ Mode of Speaking of a Moving Point",
       "url": "https://geometor.github.io/aquinas/physica/lect_05/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 2 n. 1] After the Philosopher has shown by way of prologue that bodies and magnitudes must be treated in natural science, here he begins to pursue his principal purpose. And because, as was said above, in this work Aristotle…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
       "image_alt": "On the Perfection of Three-Dimensional Body and the Geometers' Mode of Speaking of a Moving Point",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "physica"
@@ -3222,11 +3957,18 @@
       "type": "article",
       "title": "De perfectione corporis in tribus dimensionibus et modo loquendi geometrarum de motu puncti",
       "url": "https://geometor.github.io/aquinas/physica/lect_05/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 1 l. 2 n. 1] Postquam philosophus ostendit prooemialiter quod determinandum est de corporibus et magnitudinibus in scientia naturali, hic incipit prosequi principale propositum. Et quia, ut supra dictum est, in hoc libro…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
       "image_alt": "On the Perfection of Three-Dimensional Body and the Geometers' Mode of Speaking of a Moving Point",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_05-la",
         "physica-s5-la",
@@ -3239,11 +3981,18 @@
       "type": "article",
       "title": "Commentary & Notes — On the Perfection of Three-Dimensional Body and the Geometers’ Mode of Speaking of a Moving Point",
       "url": "https://geometor.github.io/aquinas/physica/lect_05/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Commenting on the opening argument of De Caelo I.1 (268a1–268b10), Aquinas harmonizes the formal definition of the continuum in Categories 6 (5a1–2: parts joined at a common boundary, pros hena koinon horon) with the material definition…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
       "image_alt": "On the Perfection of Three-Dimensional Body and the Geometers' Mode of Speaking of a Moving Point",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_05-notes",
         "physica-s5-notes",
@@ -3256,11 +4005,18 @@
       "type": "article",
       "title": "Summary — On the Perfection of Three-Dimensional Body and the Geometers’ Mode of Speaking of a Moving Point",
       "url": "https://geometor.github.io/aquinas/physica/lect_05/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Launching the treatise on the corporeal universe, Aquinas synthesizes Aristotle‘s dual definitions of the continuum—the formal logical definition of the Categories (that whose parts are joined at one common boundary) and the material…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure30.svg",
       "image_alt": "On the Perfection of Three-Dimensional Body and the Geometers' Mode of Speaking of a Moving Point",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_05-summary",
         "physica-s5-summary",
@@ -3273,12 +4029,17 @@
       "type": "article",
       "title": "On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures",
       "url": "https://geometor.github.io/aquinas/physica/lect_06/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 2 l. 2 n. 1] After the Philosopher has made determinations concerning the perpetuity of the heaven, here he treats of the diversity of its parts. And first, he treats of the diversity of the parts of the heaven taken according to…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
       "image_alt": "On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "physica"
@@ -3298,11 +4059,18 @@
       "type": "article",
       "title": "De differentiis positionis in corporibus naturalibus et quomodo considerantur in corporibus mathematicis",
       "url": "https://geometor.github.io/aquinas/physica/lect_06/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[lib. 2 l. 2 n. 1] Postquam philosophus determinavit de perpetuitate caeli, hic determinat de diversitate partium eius. Et primo determinat de diversitate partium caeli quae accipiuntur secundum diversitatem situs in eodem caelo; secundo…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
       "image_alt": "On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_06-la",
         "physica-s6-la",
@@ -3315,11 +4083,18 @@
       "type": "article",
       "title": "Commentary & Notes — On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures",
       "url": "https://geometor.github.io/aquinas/physica/lect_06/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Aquinas comments here on the first half of De Caelo II.2 (284b6–285b8), where Aristotle critiques the Pythagorean attribution of right and left to the cosmos (cf. Metaphysics I.5, 986a22–26, the ten-column systoichia of principles) by…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
       "image_alt": "On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_06-notes",
         "physica-s6-notes",
@@ -3332,11 +4107,18 @@
       "type": "article",
       "title": "Summary — On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures",
       "url": "https://geometor.github.io/aquinas/physica/lect_06/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Investigating whether positional polarities such as right and left belong intrinsically to the celestial sphere as the Pythagoreans claimed, Aquinas develops a rigorous ontology of directional orientation (differentiae positionum) across…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure31.svg",
       "image_alt": "On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "physica-lect_06-summary",
         "physica-s6-summary",
@@ -3350,12 +4132,17 @@
       "title": "Commentaria in libros Physicorum et De Caelo",
       "url": "https://geometor.github.io/aquinas/physica/title-la.html",
       "subtitle": "In octo libros Physicorum et In libros De caelo et mundo expositio (c. 1268–1273)",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Bibliographia et Fontes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image_alt": "Commentaria in libros Physicorum et De Caelo",
       "facets": {
-        "author": "S. Thomas Aquinas, O.P. (1225–1274)"
+        "author": "S. Thomas Aquinas, O.P. (1225–1274)",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "physica-title-la",
@@ -3368,11 +4155,18 @@
       "type": "book",
       "title": "Introduction — Aquinas’s Philosophy of Mathematical Science",
       "url": "https://geometor.github.io/aquinas/prooemium/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Across the history of Western mathematics and philosophy, few problems have proved deeper than the paradox of geometric exactitude and necessity. A circle traced by a brass compass upon parchment or rendered as pixels upon a screen is…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
       "image_alt": "Aquinas Philosophy of Geometry",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "prooemium",
         "prooemium-en"
@@ -3384,11 +4178,18 @@
       "type": "section",
       "title": "Prooemium Editoris — De Scientia Mathematica apud S. Thomam",
       "url": "https://geometor.github.io/aquinas/prooemium/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Hic codex colligit atque integre exhibet triginta septem lectiones et articulos capitales quibus Sanctus Thomas de Aquino (1225–1274) naturam, obiectum, methodum et certitudinem scientiae mathematicae fundavit. Omnes textus Latini (613…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
       "image_alt": "Aquinas Philosophy of Geometry",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "prooemium-la"
       ]
@@ -3399,11 +4200,18 @@
       "type": "section",
       "title": "Introduction Notes — GEOMETOR & the Thomistic-Hoenen Tradition",
       "url": "https://geometor.github.io/aquinas/prooemium/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Within the geometor workspace, geometor-aquinas bridges the classical mathematical canon (euclid, elements, pappus, pacioli) and the modern epistemological synthesis of Peter Hoenen (hoenen). When Fra Luca Pacioli argued in De Divina…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
       "image_alt": "Aquinas Philosophy of Geometry",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "prooemium-notes"
       ]
@@ -3414,11 +4222,18 @@
       "type": "section",
       "title": "Introduction Summary — Architecture of the Codex",
       "url": "https://geometor.github.io/aquinas/prooemium/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "This Codex unites the foundational primary texts in which St. Thomas Aquinas establishes the ontology, psychology, logic, and heuristic discovery of geometry across six canonical treatises.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure21.svg",
       "image_alt": "Aquinas Philosophy of Geometry",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "prooemium-summary"
       ]
@@ -3429,6 +4244,7 @@
       "type": "source_record",
       "title": "Opera Omnia S. Thomae de Aquino (Corpus Thomisticum)",
       "url": "https://geometor.github.io/aquinas/sources/corpus-thomisticum-latin.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Five Latin source witnesses (pars_1..5_.la.txt) for Aquinas’s mathematical & noetic commentaries.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
@@ -3454,6 +4270,7 @@
       "type": "article",
       "title": "Sources",
       "url": "https://geometor.github.io/aquinas/sources/",
+      "kicker": "GEOMETOR • aquinas",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image_alt": "Sources",
@@ -3467,12 +4284,17 @@
       "type": "article",
       "title": "Being Itself as Most Formal of All; the Geometer’s Infinite Line; Apprehending Absolute Being",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_01/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[I q. 7 a. 1 arg. 1] We proceed thus to the first article. It seems that God is not infinite. For everything infinite is imperfect, since it has the character of part and of matter, as is said in Book III of the Physics. But God is most…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
       "image_alt": "Being Itself as Most Formal of All; the Geometer's Infinite Line; Apprehending Absolute Being",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "summa_theologiae"
@@ -3492,11 +4314,18 @@
       "type": "article",
       "title": "Ipsum esse maxime formale omnium; linea infinita geometrae; apprehensio esse absoluti",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_01/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[I q. 7 a. 1 arg. 1] Ad primum sic proceditur. Videtur quod Deus non sit infinitus. Omne enim infinitum est imperfectum, quia habet rationem partis et materiae, ut dicitur in III Physic. Sed Deus est perfectissimus. Ergo non est infinitus.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
       "image_alt": "Being Itself as Most Formal of All; the Geometer's Infinite Line; Apprehending Absolute Being",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_01-la",
         "summa_theologiae-s6-la",
@@ -3509,11 +4338,18 @@
       "type": "article",
       "title": "Commentary & Notes — Being Itself as Most Formal of All; the Geometer’s Infinite Line; Apprehending Absolute Being",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_01/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In Summa Theologiae I, q. 7, a. 1 and 3, Aquinas transforms Aristotle‘s critique of the actual infinite (Physics III.4–8 and De Caelo I.5–7) by synthesizing it with Neoplatonic-Christian participation metaphysics (John Damascene and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
       "image_alt": "Being Itself as Most Formal of All; the Geometer's Infinite Line; Apprehending Absolute Being",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_01-notes",
         "summa_theologiae-s6-notes",
@@ -3526,11 +4362,18 @@
       "type": "article",
       "title": "Summary — Being Itself as Most Formal of All; the Geometer’s Infinite Line; Apprehending Absolute Being",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_01/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "These three articles from the Prima Pars establish the metaphysical polarity between quantitative limitation and subsistent esse, together with the abstractive power of created intellect. In Question 7, Article 1, Aquinas distinguishes…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure22.svg",
       "image_alt": "Being Itself as Most Formal of All; the Geometer's Infinite Line; Apprehending Absolute Being",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_01-summary",
         "summa_theologiae-s6-summary",
@@ -3543,12 +4386,17 @@
       "type": "article",
       "title": "On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_02/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[I q. 84 a. 6 arg. 1] We proceed thus to the sixth article. It seems that intellectual knowledge is not received from sensible things. For Augustine says in the Book of Eighty-Three Questions that the pureness of truth is not to be…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
       "image_alt": "On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "summa_theologiae"
@@ -3568,11 +4416,18 @@
       "type": "article",
       "title": "De origine scientiae ex sensibilibus, conversione ad phantasmata et triplici abstractione",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_02/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[I q. 84 a. 6 arg. 1] Ad sextum sic proceditur. Videtur quod intellectiva cognitio non accipiatur a rebus sensibilibus. Dicit enim Augustinus, in libro octoginta trium quaest., quod non est expectanda sinceritas veritatis a corporis…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
       "image_alt": "On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_02-la",
         "summa_theologiae-s7-la",
@@ -3585,11 +4440,18 @@
       "type": "article",
       "title": "Commentary & Notes — On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_02/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Written at the height of Aquinas’s maturity (c. 1267–1268, contemporary with his Sentencia libri De anima in Part III of this Codex), Questions 84 and 85 orchestrate a grand historical dialectic among Democritus (De Somno, De Generatione…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
       "image_alt": "On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_02-notes",
         "summa_theologiae-s7-notes",
@@ -3602,11 +4464,18 @@
       "type": "article",
       "title": "Summary — On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_02/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In the Treatise on Man, Aquinas delivers his definitive account of human intellectual cognition. Question 84, Article 6 traces an Aristotelian middle path between Democritus (who reduced intellect to passive sensory effluxes) and Plato…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure23.svg",
       "image_alt": "On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_02-summary",
         "summa_theologiae-s7-summary",
@@ -3619,12 +4488,17 @@
       "type": "article",
       "title": "That Esse Is the Actuality of All Acts and the Perfection of All Perfections",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_03/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[q. 7 a. 2 arg. 1] For Damascene says in Book I of On the Orthodox Faith: That God is, indeed, is manifest to us; yet what He is according to substance and nature is altogether incomprehensible and unknown. Now one and the same thing…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
       "image_alt": "That Esse Is the Actuality of All Acts and the Perfection of All Perfections",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "summa_theologiae"
@@ -3644,11 +4518,18 @@
       "type": "article",
       "title": "Quod ipsum esse est actualitas omnium actuum et perfectio omnium perfectionum",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_03/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[q. 7 a. 2 arg. 1] Dicit enim Damascenus, in I Lib. Orth. fidei: quoniam quidem Deus est, manifestum est nobis; quid vero sit secundum substantiam et naturam, incomprehensibile est omnino et ignotum. Non autem potest esse idem notum et…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
       "image_alt": "That Esse Is the Actuality of All Acts and the Perfection of All Perfections",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_03-la",
         "summa_theologiae-s8-la",
@@ -3661,11 +4542,18 @@
       "type": "article",
       "title": "Commentary & Notes — That Esse Is the Actuality of All Acts and the Perfection of All Perfections",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_03/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "De Potentia q. 7, a. 2 (disputed at Rome c. 1265–1266) represents Aquinas’s most daring metaphysical synthesis, weaving together Aristotle (Metaphysics IV, V.7, Posterior Analytics I–II, On Interpretation I.1), Boethius (De Hebdomadibus)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
       "image_alt": "That Esse Is the Actuality of All Acts and the Perfection of All Perfections",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_03-notes",
         "summa_theologiae-s8-notes",
@@ -3678,11 +4566,18 @@
       "type": "article",
       "title": "Summary — That Esse Is the Actuality of All Acts and the Perfection of All Perfections",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_03/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Addressing eleven incisive objections against the identity of essence and esse in God, Aquinas constructs a rigorous causal and metaphysical demonstration. Because all created causes, despite differing in their proper specific effects…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure24.svg",
       "image_alt": "That Esse Is the Actuality of All Acts and the Perfection of All Perfections",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_03-summary",
         "summa_theologiae-s8-summary",
@@ -3695,12 +4590,17 @@
       "type": "article",
       "title": "Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_04/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[q. 10 a. 6 arg. 1] For between things that do not share in matter there can be neither action nor passion, as is clear through Boethius in the book On the Two Natures and through the Philosopher in the book On Generation and Corruption.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
       "image_alt": "Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "summa_theologiae"
@@ -3720,11 +4620,18 @@
       "type": "article",
       "title": "Utrum mens humana cognitionem a sensibilibus accipiat et de origine primorum principiorum",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_04/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[q. 10 a. 6 arg. 1] Eorum enim quae non communicant in materia, non potest esse actio et passio, ut per Boetium in Lib. de duabus naturis patet et per philosophum in libro de generatione. Sed mens nostra non communicat in materia cum…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
       "image_alt": "Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_04-la",
         "summa_theologiae-s9-la",
@@ -3737,11 +4644,18 @@
       "type": "article",
       "title": "Commentary & Notes — Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_04/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Disputed at Paris c. 1256–1259, De Veritate q. 10, a. 6 presents Aquinas’s earliest comprehensive map of ancient and medieval epistemology, testing Aristotle‘s De Anima III.4–5 and Posterior Analytics I.18 and II.19 against nine…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
       "image_alt": "Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_04-notes",
         "summa_theologiae-s9-notes",
@@ -3754,11 +4668,18 @@
       "type": "article",
       "title": "Summary — Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/art_04/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In this masterly disputed question on the mind (De Mente), Aquinas classifies and critiques four historical accounts of the origin of science—two purely extrinsic (Platonic separate Ideas and Avicenna‘s separate intelligentia agens) and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure25.svg",
       "image_alt": "Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "summa_theologiae-art_04-summary",
         "summa_theologiae-s9-summary",
@@ -3772,6 +4693,7 @@
       "title": "Summa Theologiae and Disputed Questions",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/",
       "subtitle": "Summa Theologiae et Quaestiones Disputatae de Potentia et de Veritate (c. 1256–1273)",
+      "kicker": "GEOMETOR • aquinas",
       "hero_kicker": "ca. 1256–1273 · GEOMETOR Classical Canon · Critical Multi-Track Codex",
       "description": "Aquinas’s mature theological syntheses: Ipsum Esse as the actuality of all acts, the geometer’s infinite line, turning to phantasms in the Summa Theologiae, and the origin of indemonstrable principles in De Potentia and De Veritate.",
       "description_source": "meta",
@@ -3784,7 +4706,11 @@
         "year_sort": 1256,
         "year_label": "ca. 1256–1273",
         "year_display": "ca. 1256–1273",
-        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex"
+        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "bib": {
         "publisher": "GEOMETOR Scriptorium (ex Editionibus Leonina, Marietti et Decker)",
@@ -3802,12 +4728,17 @@
       "title": "Summa Theologiae et Quaestiones Disputatae",
       "url": "https://geometor.github.io/aquinas/summa_theologiae/title-la.html",
       "subtitle": "Summa Theologiae, Quaestiones Disputatae de Potentia et de Veritate (c. 1256–1273)",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Bibliographia et Fontes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image_alt": "Summa Theologiae et Quaestiones Disputatae",
       "facets": {
-        "author": "S. Thomas Aquinas, O.P. (1225–1274)"
+        "author": "S. Thomas Aquinas, O.P. (1225–1274)",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "summa_theologiae-title-la",
@@ -3820,12 +4751,17 @@
       "type": "article",
       "title": "Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_01/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 5 pr.] Here there is a twofold question. The first concerns the division of speculative science, which he sets down in the text. The second concerns the modes which he attributes to the parts of speculative science. Concerning…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
       "image_alt": "Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "super_boetium_de_trinitate"
@@ -3845,11 +4781,18 @@
       "type": "article",
       "title": "De conveniente divisione scientiae speculativae in naturalem, mathematicam et divinam",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_01/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 5 pr.] Hic est duplex quaestio. Prima de divisione speculativae, quam in littera ponit. Secunda de modis, quos partibus speculativae attribuit. Circa primum quaeruntur quattuor.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
       "image_alt": "Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_01-la",
         "super_boetium_de_trinitate-s1-la",
@@ -3862,11 +4805,18 @@
       "type": "article",
       "title": "Commentary & Notes — Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_01/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Aquinas constructs his division of theoretical philosophy by synthesizing Boethius‘s De Trinitate (c. 2) with three canonical Aristotelian loci: Metaphysics VI.1 (1026a10–19), which establishes physics, mathematics, and theology according…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
       "image_alt": "Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_01-notes",
         "super_boetium_de_trinitate-s1-notes",
@@ -3879,11 +4829,18 @@
       "type": "article",
       "title": "Summary — Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_01/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Ten objections challenge the Boethian and Aristotelian division of theoretical philosophy into physics, mathematics, and theology. They argue successively from Aristotle‘s three intellectual virtues in Ethics VI (wisdom, science…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure16.svg",
       "image_alt": "Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_01-summary",
         "super_boetium_de_trinitate-s1-summary",
@@ -3896,12 +4853,17 @@
       "type": "article",
       "title": "Whether Natural Philosophy Treats of What Exists in Motion and Matter",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_02/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 5 a. 2 arg. 1] We proceed thus to the second article. It seems that natural science does not treat of those things that exist in motion and matter. For matter is the principle of individuation. Now no science treats of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
       "image_alt": "Whether Natural Philosophy Treats of What Exists in Motion and Matter",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "super_boetium_de_trinitate"
@@ -3921,11 +4883,18 @@
       "type": "article",
       "title": "Utrum naturalis philosophia sit de his quae sunt in motu et materia",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_02/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 5 a. 2 arg. 1] Ad secundum sic proceditur. Videtur quod scientia naturalis non sit de his quae sunt in motu et materia. Materia enim est individuationis principium. Sed nulla scientia est de individuis, sed de solis…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
       "image_alt": "Whether Natural Philosophy Treats of What Exists in Motion and Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_02-la",
         "super_boetium_de_trinitate-s2-la",
@@ -3938,11 +4907,18 @@
       "type": "article",
       "title": "Commentary & Notes — Whether Natural Philosophy Treats of What Exists in Motion and Matter",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_02/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Article 2 rests upon Aristotle‘s anti-Platonic polemic in Metaphysics I.6 (987a32–b10) and VII.7–11 (1033a24–1037a10), together with Physics II.2 and VIII.5–10 and On the Soul III.4 (429b10–22). Whereas Plato inferred from Cratylean…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
       "image_alt": "Whether Natural Philosophy Treats of What Exists in Motion and Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_02-notes",
         "super_boetium_de_trinitate-s2-notes",
@@ -3955,11 +4931,18 @@
       "type": "article",
       "title": "Summary — Whether Natural Philosophy Treats of What Exists in Motion and Matter",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_02/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Seven objections question how a true demonstrative science of mobile and material things is possible at all: matter is the principle of individuation whereas science treats solely of universals; intellection inherently abstracts from…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure17.svg",
       "image_alt": "Whether Natural Philosophy Treats of What Exists in Motion and Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_02-summary",
         "super_boetium_de_trinitate-s2-summary",
@@ -3972,12 +4955,17 @@
       "type": "article",
       "title": "Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_03/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 5 a. 3 arg. 1] We proceed thus to the third article. It seems that mathematical consideration is not without matter concerning things that have their being in matter. For since truth consists in the adequation of thing and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
       "image_alt": "Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "super_boetium_de_trinitate"
@@ -3997,11 +4985,18 @@
       "type": "article",
       "title": "Utrum mathematica consideratio sit sine motu et materia de his quae sunt in materia (De Materia Intelligibili)",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_03/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 5 a. 3 arg. 1] Ad tertium sic proceditur. Videtur quod mathematica consideratio non sit sine materia de his quae habent esse in materia. Cum enim veritas consistat in adaequatione rei ad intellectum, oportet esse falsitatem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
       "image_alt": "Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_03-la",
         "super_boetium_de_trinitate-s3-la",
@@ -4014,11 +5009,18 @@
       "type": "article",
       "title": "Commentary & Notes — Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_03/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "This article—universally recognized as Aquinas’s masterwork on the philosophy of mathematics—weaves together On the Soul III.6 (430a26–b6, the understanding of indivisibles versus composition and division), Physics II.2 (193b31–35…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
       "image_alt": "Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_03-notes",
         "super_boetium_de_trinitate-s3-notes",
@@ -4031,11 +5033,18 @@
       "type": "article",
       "title": "Summary — Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_03/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Eight objections challenge the claim that mathematics considers material realities without matter and motion: considering material things without matter seems to violate truth as adaequatio rei et intellectus; every science must consider…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure18.svg",
       "image_alt": "Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_03-summary",
         "super_boetium_de_trinitate-s3-summary",
@@ -4048,12 +5057,17 @@
       "type": "article",
       "title": "Whether Divine Science Treats of What Exists Without Matter and Motion",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_04/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 5 a. 4 arg. 1] We proceed thus to the fourth article. It seems that divine science does not treat of things separated from motion and matter. For divine science seems above all to treat of God. Yet we cannot arrive at the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
       "image_alt": "Whether Divine Science Treats of What Exists Without Matter and Motion",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "super_boetium_de_trinitate"
@@ -4073,11 +5087,18 @@
       "type": "article",
       "title": "Utrum divina scientia sit de his quae sunt sine materia et motu",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_04/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 5 a. 4 arg. 1] Ad quartum sic proceditur. Videtur quod scientia divina non sit de rebus a motu et materia separatis. Scientia enim divina maxime videtur esse de Deo. Sed ad Dei cognitionem pervenire non possumus nisi per…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
       "image_alt": "Whether Divine Science Treats of What Exists Without Matter and Motion",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_04-la",
         "super_boetium_de_trinitate-s4-la",
@@ -4090,11 +5111,18 @@
       "type": "article",
       "title": "Commentary & Notes — Whether Divine Science Treats of What Exists Without Matter and Motion",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_04/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "In reconciling Aristotle‘s two characterizations of first philosophy—as the universal science of being insofar as it is being (Metaphysics IV.1, 1003a21) and as theology studying immobile, separable divine substance (Metaphysics VI.1…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
       "image_alt": "Whether Divine Science Treats of What Exists Without Matter and Motion",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_04-notes",
         "super_boetium_de_trinitate-s4-notes",
@@ -4107,11 +5135,18 @@
       "type": "article",
       "title": "Summary — Whether Divine Science Treats of What Exists Without Matter and Motion",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_04/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Eight objections argue that divine science cannot treat realities wholly separated from matter and motion: human reason reaches God only through visible material effects (Romans 1); Scripture, Augustine, and Plato speak of divine wisdom…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure19.svg",
       "image_alt": "Whether Divine Science Treats of What Exists Without Matter and Motion",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_04-summary",
         "super_boetium_de_trinitate-s4-summary",
@@ -4124,12 +5159,17 @@
       "type": "article",
       "title": "Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_05/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 6 pr.] Next we inquire concerning the modes which he attributes to the speculative sciences. And concerning this, four points are asked.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
       "image_alt": "Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "super_boetium_de_trinitate"
@@ -4149,11 +5189,18 @@
       "type": "article",
       "title": "Utrum oporteat versari in naturalibus rationabiliter, in mathematicis disciplinaliter et in divinis intellectualiter",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_05/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 6 pr.] Deinde quaeritur de modis quos scientiis speculativis attribuit. Et circa hoc quaeruntur quattuor.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
       "image_alt": "Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_05-la",
         "super_boetium_de_trinitate-s5-la",
@@ -4166,11 +5213,18 @@
       "type": "article",
       "title": "Commentary & Notes — Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_05/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Expounding Boethius‘s famous methodological triad (De Trinitate c. 2: in naturalibus rationabiliter, in mathematicis disciplinaliter, in divinis intellectualiter), Aquinas synthesizes Posterior Analytics I.27 (87a31–37, arithmetic as more…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
       "image_alt": "Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_05-notes",
         "super_boetium_de_trinitate-s5-notes",
@@ -4183,11 +5237,18 @@
       "type": "article",
       "title": "Summary — Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_05/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Organized as a triple disputation with twelve objections and six sed contra authorities, Question VI, Article 1 examines Boethius‘s appropriation of three cognitive modes to the three theoretical sciences: proceeding rationally…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure20.svg",
       "image_alt": "Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_05-summary",
         "super_boetium_de_trinitate-s5-summary",
@@ -4200,12 +5261,17 @@
       "type": "article",
       "title": "Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_06/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 6 a. 2 arg. 1] We proceed thus to the second article. It seems that in divine things one must be led to imaginations. For divine science is never handed down more fittingly than in Sacred Scripture. Yet in Sacred Scripture…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
       "image_alt": "Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)",
       "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ],
         "tags": [
           "aquinas",
           "super_boetium_de_trinitate"
@@ -4225,11 +5291,18 @@
       "type": "article",
       "title": "Utrum in divinis sit omnino imaginatio relinquenda (Quod Iudicium Mathematicum Terminatur ad Imaginationem)",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_06/la.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "[pars 3 q. 6 a. 2 arg. 1] Ad secundum sic proceditur. Videtur quod in divinis oporteat ad imaginationes deduci. Scientia enim divina numquam competentius traditur quam in sacra Scriptura. Sed in sacra Scriptura in divinis deducimur ad…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
       "image_alt": "Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_06-la",
         "super_boetium_de_trinitate-s6-la",
@@ -4242,11 +5315,18 @@
       "type": "article",
       "title": "Commentary & Notes — Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_06/notes.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Question VI, Article 2 brings Aquinas’s theory of scientific judgment to completion by uniting On the Soul III.7–8 (431a16–b2, 432a8–14: the soul never understands without a phantasm, and phantasms stand to the intellective soul as…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
       "image_alt": "Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_06-notes",
         "super_boetium_de_trinitate-s6-notes",
@@ -4259,11 +5339,18 @@
       "type": "article",
       "title": "Summary — Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/art_06/summary.html",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Six objections contend that even divine science must be led back to the imagination (ad imaginationes deduci): Sacred Scripture clothes divine truths in sensible metaphors; Aristotle teaches in On the Soul that the soul never understands…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image": "https://geometor.github.io/aquinas/_images/figure15.svg",
       "image_alt": "Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "super_boetium_de_trinitate-art_06-summary",
         "super_boetium_de_trinitate-s6-summary",
@@ -4277,7 +5364,7 @@
       "title": "Commentary on Boethius’s On the Trinity (Questions V–VI)",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/",
       "subtitle": "Expositio super librum Boethii De Trinitate — De Divisione Scientiae Speculativae et Materia Intelligibili (c. 1257–1259)",
-      "kicker": "Treatise I · c. 1257–1259 · 6 Articles · 4 Tracks",
+      "kicker": "GEOMETOR • aquinas",
       "hero_kicker": "Treatise I · c. 1257–1259 · 6 Articles · 4 Tracks",
       "description": "Aquinas’s foundational division of speculative science: distinguishing mathematical abstractio formae from metaphysical separatio, defining materia intelligibilis.",
       "description_source": "meta",
@@ -4290,7 +5377,11 @@
         "year_sort": 1257,
         "year_label": "ca. 1257–1259",
         "year_display": "ca. 1257–1259",
-        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex"
+        "series": "GEOMETOR Classical Canon · Critical Multi-Track Codex",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "bib": {
         "publisher": "GEOMETOR Scriptorium (ex Editionibus Leonina, Marietti et Decker)",
@@ -4313,12 +5404,17 @@
       "title": "Super Boetium De Trinitate (Quaestiones V–VI)",
       "url": "https://geometor.github.io/aquinas/super_boetium_de_trinitate/title-la.html",
       "subtitle": "Expositio super librum Boethii De Trinitate — De Divisione Scientiae Speculativae et Materia Intelligibili (c. 1257–1259)",
+      "kicker": "GEOMETOR • aquinas",
       "description": "Bibliographia et Fontes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
       "image_alt": "Super Boetium De Trinitate (Quaestiones V–VI)",
       "facets": {
-        "author": "S. Thomas Aquinas, O.P. (1225–1274)"
+        "author": "S. Thomas Aquinas, O.P. (1225–1274)",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "super_boetium_de_trinitate-title-la",
@@ -4331,6 +5427,7 @@
       "type": "section",
       "title": "Usage",
       "url": "https://geometor.github.io/aquinas/usage/",
+      "kicker": "GEOMETOR • aquinas",
       "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/aquinas/_static/medallion.svg",
