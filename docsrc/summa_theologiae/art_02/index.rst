@@ -4,6 +4,7 @@
 :title: On the Origin of Science from Sensible Things, Turning to Phantasms, and Threefold Abstraction
 :tags: aquinas, summa_theologiae
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Synthesizes Aquinas's mature account of intellectual cognition in the Prima Pars: the origin of science from sensibles, continual turning to phantasms, and threefold abstraction.
 
 .. _summa_theologiae-art_02:
 .. _summa_theologiae-art_02-en:

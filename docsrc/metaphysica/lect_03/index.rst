@@ -4,6 +4,7 @@
 :title: How Mathematical Species Are Defined Without Sensible Matter Yet Not Without Common Intelligible Matter
 :tags: aquinas, metaphysica
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Refutes Platonic separation by showing that mathematical species abstract from sensible matter yet necessarily include common intelligible matter (continuous extension) in their definition.
 
 .. _metaphysica-lect_03:
 .. _metaphysica-lect_03-en:

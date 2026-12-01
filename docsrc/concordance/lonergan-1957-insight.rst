@@ -12,7 +12,7 @@ Lonergan 1957 Insight
 
 **Lonergan, Bernard J. F., S.J.** (1904) — *Insight: A Study of Human Understanding (lonergan:1957:insight)*
 
-Author / Editor: Lonergan, Bernard J. F., S.J. (1904 – 1984) Edition / Locus: London: Longmans, Green & Co., 1957 (Ch. 1 on Euclid I.1)
+Author / Editor: Lonergan, Bernard J. F., S.J. (1904 – 1984) Edition / Locus: London: Longmans, Green & Co., 1957 (Ch. 1 on :ref:`Euclid I.1 <euclid:i.1>`)
 
 .. citation-formats::
 

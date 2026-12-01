@@ -4,6 +4,7 @@
 :title: Whether the Human Mind Receives Knowledge from Sensible Things and on First Indemonstrable Principles
 :tags: aquinas, summa_theologiae
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Investigates in De Veritate how the human mind derives scientific knowledge from sensible things and how first indemonstrable axioms shine forth under the light of the agent intellect.
 
 .. _summa_theologiae-art_04:
 .. _summa_theologiae-art_04-en:

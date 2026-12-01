@@ -4,6 +4,7 @@
 :title: Why the Soul Never Understands Without a Phantasm and How Mathematical Entities Are Understood in Abstraction
 :tags: aquinas, de_anima
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves why the embodied human soul never understands without turning to a phantasm and explains how mathematical entities are apprehended cleanly in abstraction from sensible matter.
 
 .. _de_anima-lect_04:
 .. _de_anima-lect_04-en:

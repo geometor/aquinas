@@ -43,7 +43,7 @@ Overview of the Treatises
    * - :ref:`Metaphysics <metaphysica>`
      - *In Metaphysicam* (V.9, VII.10–11, IX.3 & 10)
      - Individual vs. common *materia intelligibilis*; discovery by division in act; agent intellect
-     - Bronze vs. mathematical circles; Euclid I.32 & III.31 auxiliary constructions; diagonal incommensurability
+     - Bronze vs. mathematical circles; :ref:`Euclid I.32 <euclid:i.32>` & :ref:`III.31 <euclid:iii.31>` auxiliary constructions; diagonal incommensurability
    * - :ref:`Summa Theologiae <summa_theologiae>`
      - *Summa Theologiae* I, *De Potentia* 7.2, *De Veritate* 10.6
      - Ipsum esse; geometer's infinite line; agent intellect; indemonstrable principles

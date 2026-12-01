@@ -34,7 +34,6 @@ from geometor.aquinas.concordance import (
     load_latin_part,
     load_part_apparatus,
     load_persons,
-    load_sources_manifest,
     slugify_apparatus_key,
     verify_codex_integrity,
 )
@@ -1041,7 +1040,7 @@ def compile_all(repo_root: Path | None = None) -> dict[str, object]:
     tracks_frontmatter = ":tracks: English: index | Latin: la | Summary: summary | Notes: notes"
 
     # 3. Write each of the 6 canonical books
-    for b_idx, b_cfg in enumerate(BOOKS_CONFIG, start=1):
+    for _b_idx, b_cfg in enumerate(BOOKS_CONFIG, start=1):
         b_slug = b_cfg["slug"]
         b_dir = docsrc_dir / b_slug
         b_dir.mkdir(parents=True, exist_ok=True)
@@ -1317,7 +1316,7 @@ def compile_all(repo_root: Path | None = None) -> dict[str, object]:
                 "",
                 rst_heading(f"Commentary & Notes — {principle_title}", H1_CHAR),
                 "",
-                f".. rubric:: *Aristotelian Sources, Euclidean Counterparts, Hoenen's Noetics, and GEOMETOR Significance*",
+                ".. rubric:: *Aristotelian Sources, Euclidean Counterparts, Hoenen's Noetics, and GEOMETOR Significance*",
                 "",
                 rst_heading("Aristotelian & Scholastic Foundations", H2_CHAR),
                 "",

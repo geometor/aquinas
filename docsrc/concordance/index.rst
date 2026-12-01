@@ -483,7 +483,7 @@ aquinas:anal-post:I.10.7 — I.10.7
 
 * **Critical Edition**: Leonine I\* 2, Lib. I, lect. 10, n. 7
 * **Aristotelian Foundation**: Posterior Analytics I.4, 73b25–74a3
-* **Euclidean Counterpart**: Elements I.32 (interior angles equal to two right angles belonging *per se* and *secundum quod ipsum* to triangle qua triangle, not qua isosceles)
+* **Euclidean Counterpart**: :ref:`Elements I.32 <euclid:i.32>` (interior angles equal to two right angles belonging *per se* and *secundum quod ipsum* to triangle qua triangle, not qua isosceles)
 * **Codex Status**: Complementary Metaphysical / Logical Locus
 * **Cited in Hoenen (1954)**: Caput II p. 57 (``S. Thomas Analyt. Post. I lect. 10 n. 7``)
 * **Hoenen's Doctrinal Argument**: Defines *universale / secundum quod ipsum* (*commensurate universal*) predication: the geometer proves two right angles of triangle universally only when abstracting from equilateral, isosceles, or scalene particularities.
@@ -526,7 +526,7 @@ aquinas:anal-post:I.19.2 — I.19.2
 * **Codex Edition**: Unabridged in :ref:`English (pars-2) <pars-2-s9-en>` · :ref:`Diplomatic Latin <pars-2-s9-la>`
 * **Cited in Hoenen (1954)**: Caput IV p. 144 (``S. Th. lect.``); Caput IV p. 145 (``19 n. 2``)
 * **Hoenen's Doctrinal Argument**: Distinguishes *suppositiones* (propositions to which the learner assents) from *petitiones* (postulates assumed even without prior opinion of the learner) and self-evident *communes animi conceptiones*.
-* **GEOMETOR Architectural Significance**: Directly illuminates Postulates 1–3 (line and circle constructors) and Postulate 5 (parallel postulate) in `geometor.elements`.
+* **GEOMETOR Architectural Significance**: Directly illuminates Postulates 1–3 (line and circle constructors) and :ref:`Postulate 5 <euclid:i.post.5>` (parallel postulate) in `geometor.elements`.
 
 .. _conc-aquinas-anal-post-i-19-4:
 
@@ -548,11 +548,11 @@ aquinas:anal-post:I.2.5 — I.2.5
 
 * **Critical Edition**: Leonine I\* 2, Lib. I, lect. 2, n. 5
 * **Aristotelian Foundation**: Posterior Analytics I.1, 71a11–17
-* **Euclidean Counterpart**: Elements I.def.19–20 (nominal/quidditative definition of triangle) vs. Elements I.1 (demonstrative construction proving *quia est*)
+* **Euclidean Counterpart**: :ref:`Elements I.def.19 <euclid:i.def.19>`–:ref:`20 <euclid:i.def.20>` (nominal/quidditative definition of triangle) vs. :ref:`Elements I.1 <euclid:i.1>` (demonstrative construction proving *quia est*)
 * **Codex Edition**: Unabridged in :ref:`English (pars-2) <pars-2-s2-en>` · :ref:`Diplomatic Latin <pars-2-s2-la>`
 * **Cited in Hoenen (1954)**: Caput IV p. 146 (``Anal. Post. I lect. 2 n. 5``); Caput VII p. 223 (``Anal. Post. I lect. 2 n. 5``)
 * **Hoenen's Doctrinal Argument**: Distinguishes the twofold foreknowledge (*praecognitio*): regarding principles one must foreknow *quia verum est*; regarding the subject-genus (unit, magnitude) both *quid est* and *quia est*; regarding derived figures and attributes (triangle, angle-sum) first *quid nominis* and then *quia est* via construction.
-* **GEOMETOR Architectural Significance**: Explains why Euclid I.1 constructs an equilateral triangle before assuming triangles exist: in `geometor.model`, geometric existence (*quia est*) is established by constructive intersection.
+* **GEOMETOR Architectural Significance**: Explains why :ref:`Euclid I.1 <euclid:i.1>` constructs an equilateral triangle before assuming triangles exist: in `geometor.model`, geometric existence (*quia est*) is established by constructive intersection.
 
 .. _conc-aquinas-anal-post-i-42-7:
 
@@ -561,7 +561,7 @@ aquinas:anal-post:I.42.7 — I.42.7
 
 * **Critical Edition**: Leonine I\* 2, Lib. I, lect. 42, n. 3–7
 * **Aristotelian Foundation**: Posterior Analytics I.27, 87a31–37
-* **Euclidean Counterpart**: Elements I.def.1 (point as indivisible having position in the continuum) vs. VII.def.1 (unit without position)
+* **Euclidean Counterpart**: :ref:`Elements I.def.1 <euclid:i.def.1>` (point as indivisible having position in the continuum) vs. :ref:`VII.def.1 <euclid:vii.def.1>` (unit without position)
 * **Codex Edition**: Unabridged in :ref:`English (pars-2) <pars-2-s10-en>` · :ref:`Diplomatic Latin <pars-2-s10-la>`
 * **Cited in Hoenen (1954)**: Caput III p. 66 (``lect. 42 n. 7``)
 * **Hoenen's Doctrinal Argument**: Demonstrates how geometry adds *positio* (spatial situs in *materia intelligibilis*) to the arithmetical unit: *unitas est substantia non posita, punctus autem est substantia posita*.
@@ -655,7 +655,7 @@ aquinas:de-anima:III.8 — III.8
 
 * **Critical Edition**: Leonine XLV.1, Lib. III, lect. 8; ed. Pirotta (Marietti), nos. 705–719
 * **Aristotelian Foundation**: De Anima III.4, 429b10–22
-* **Euclidean Counterpart**: The straight (*rectum*, Euclid I.def.4) in the intelligible continuum vs. the snub (*simum*) in sensible flesh
+* **Euclidean Counterpart**: The straight (*rectum*, :ref:`Euclid I.def.4 <euclid:i.def.4>`) in the intelligible continuum vs. the snub (*simum*) in sensible flesh
 * **Codex Edition**: Unabridged in :ref:`English (pars-3) <pars-3-s3-en>` · :ref:`Diplomatic Latin <pars-3-s3-la>`
 * **Cited in Hoenen (1954)**: Caput II p. 62 (``De anim. III lect. 8``)
 * **Hoenen's Doctrinal Argument**: Expounds Aristotle's proportion *carnes et ossa : simum :: continuum : rectum*: just as natural forms require sensible matter, geometric forms (*rectum*, *curvum*) require continuous extension (*materia intelligibilis*) apprehended by turning back upon phantasms.
@@ -668,7 +668,7 @@ aquinas:de-anima:b1-l11 — b1-l11
 
 * **Critical Edition**: Leonine XLV.1, Lib. I, lect. 11; ed. Pirotta (Marietti), nos. 168–177 (esp. n. 170)
 * **Aristotelian Foundation**: De Anima I.4, 409a3–7
-* **Euclidean Counterpart**: Kinematic generation of a line by a flowing point vs. Euclid I.def.2–4
+* **Euclidean Counterpart**: Kinematic generation of a line by a flowing point vs. :ref:`Euclid I.def.2 <euclid:i.def.2>`–:ref:`4 <euclid:i.def.4>`
 * **Codex Edition**: Unabridged in :ref:`English (pars-3) <pars-3-s1-en>` · :ref:`Diplomatic Latin <pars-3-s1-la>`
 * **Cited in Hoenen (1954)**: Caput IV p. 107 (``lect. 11, ed. Pirotta n. 170``)
 * **Hoenen's Doctrinal Argument**: Analyzes Democritus's parallel with geometers who imagine a moving point describing a line: motion belongs not to abstract mathematical essence in itself, but to the constructive *imaginatio* tracing spatial continuity.
@@ -688,7 +688,7 @@ aquinas:de-caelo:b1-l2 — b1-l2
 * **Codex Edition**: Unabridged in :ref:`English (pars-4) <pars-4-s5-en>` · :ref:`Diplomatic Latin <pars-4-s5-la>`
 * **Cited in Hoenen (1954)**: Caput IV p. 108 (``De Caelo I lect. 2 n. 9``)
 * **Hoenen's Doctrinal Argument**: Establishes that three dimensions exhaust continuous spatial extension (line -> surface -> body) and clarifies that geometers speak of a moving point generating a line *imaginando* for pedagogical manifestation, not physical causation.
-* **GEOMETOR Architectural Significance**: Connects planar geometry (`model`) to the five regular Platonic solids of Euclid Book XIII and Luca Pacioli (`pacioli`).
+* **GEOMETOR Architectural Significance**: Connects planar geometry (`model`) to the five regular Platonic solids of :ref:`Euclid Book XIII <euclid:book-xiii>` and Luca Pacioli (`pacioli`).
 
 .. _conc-aquinas-de-caelo-b2-l2:
 
@@ -784,7 +784,7 @@ aquinas:de-trin:q5-a3 — q5-a3
 
 * **Critical Edition**: Leonine L, q. 5 a. 3 co. & ad 3; ed. Decker, pp. 181–189
 * **Aristotelian Foundation**: De Anima III.7, 431b12–17; Physics II.2, 193b22–194a12; Metaphysics VII.10, 1036a9–12
-* **Euclidean Counterpart**: Elements I.def.1–23 (continuous magnitudes abstracted from sensible qualities while retaining spatial extension)
+* **Euclidean Counterpart**: :ref:`Elements I.def.1 <euclid:i.def.1>`–:ref:`23 <euclid:i.def.23>` (continuous magnitudes abstracted from sensible qualities while retaining spatial extension)
 * **Codex Edition**: Unabridged in :ref:`English (pars-1) <pars-1-s3-en>` · :ref:`Diplomatic Latin <pars-1-s3-la>`
 * **Cited in Hoenen (1954)**: Caput IV p. 101 (``In Boet. de Trin. q. 5 a. 3 ad 3``)
 * **Hoenen's Doctrinal Argument**: Foundational locus for the twofold operation of the intellect: separation (negative judgment of esse in metaphysics) vs. abstraction of the whole (physics) vs. abstraction of form from sensible matter leaving *materia intelligibilis* (substance as subject of continuous quantity).
@@ -826,11 +826,11 @@ aquinas:de-veritate:10.6.sc2 — 10.6.sc2
 
 * **Critical Edition**: Leonine XXII.2, De Veritate, q. 10, a. 6, sed contra 2 & co.
 * **Aristotelian Foundation**: Posterior Analytics II.19, 99b35–100b17
-* **Euclidean Counterpart**: Euclid Common Notion 5 (*omne totum est maius sua parte*) known through singular sensible experience illuminated by agent intellect
+* **Euclidean Counterpart**: :ref:`Euclid Common Notion 5 <euclid:i.cn.5>` (*omne totum est maius sua parte*) known through singular sensible experience illuminated by agent intellect
 * **Codex Edition**: Unabridged in :ref:`English (pars-5) <pars-5-s9-en>` · :ref:`Diplomatic Latin <pars-5-s9-la>`
 * **Cited in Hoenen (1954)**: Caput II p. 38 (``(Q. D. de Ver. q. 10 a. 6 sed contra 2)``); Caput VII p. 236 (``Q. D. de Ver. q. 10 a. 6 « sed contra » 2``)
 * **Hoenen's Doctrinal Argument**: Twice cited by Hoenen (Caput II & Caput VII): *omnis nostra cognitio originaliter consistit in notitia primorum principiorum indemonstrabilium; horum autem cognitio in nobis a sensu oritur*.
-* **GEOMETOR Architectural Significance**: Explains how Euclid's Common Notion 5 ('the whole is greater than the part') is immediately intuited in any concrete segment division (including the golden section!).
+* **GEOMETOR Architectural Significance**: Explains how :ref:`Euclid's Common Notion 5 <euclid:i.cn.5>` ('the whole is greater than the part') is immediately intuited in any concrete segment division (including the golden section!).
 
 .. _conc-aquinas-de-veritate-4-2:
 
@@ -936,7 +936,7 @@ aquinas:met:5.9 — 5.9
 
 * **Critical Edition**: ed. Cathala–Spiazzi (Marietti), Lib. V, lect. 9, nos. 885–897
 * **Aristotelian Foundation**: Metaphysics V.7, 1017a7–b9
-* **Euclidean Counterpart**: Truth of geometric propositions (e.g., incommensurability of the square's diagonal, Euclid X.117) signified by the copula *est*
+* **Euclidean Counterpart**: Truth of geometric propositions (e.g., incommensurability of the square's diagonal, :ref:`Euclid X.117 <euclid:book-x>`) signified by the copula *est*
 * **Codex Edition**: Unabridged in :ref:`English (pars-5) <pars-5-s1-en>` · :ref:`Diplomatic Latin <pars-5-s1-la>`
 * **Cited in Hoenen (1954)**: Appendix p. 284 (``Met. V l. 9``)
 * **Hoenen's Doctrinal Argument**: Distinguishes the fourfold sense of *ens*: *per accidens*, *per se* in the ten categories, *ens ut verum* signified by the judgmental copula (using the diagonal's incommensurability with the side as prime example!), and *actus/potentia*.
@@ -962,7 +962,7 @@ aquinas:met:9.10.1894 — 9.10.1894
 
 * **Critical Edition**: ed. Cathala–Spiazzi (Marietti), Lib. IX, lect. 10, nos. 1888–1894 (esp. n. 1894)
 * **Aristotelian Foundation**: Metaphysics IX.9, 1051a21–33
-* **Euclidean Counterpart**: Euclid I.32 (triangle angle-sum via parallel auxiliary line) and Euclid III.31 (Thales's right angle in a semicircle via auxiliary radius)
+* **Euclidean Counterpart**: :ref:`Euclid I.32 <euclid:i.32>` (triangle angle-sum via parallel auxiliary line) and :ref:`Euclid III.31 <euclid:iii.31>` (Thales's right angle in a semicircle via auxiliary radius)
 * **Codex Edition**: Unabridged in :ref:`English (pars-5) <pars-5-s5-en>` · :ref:`Diplomatic Latin <pars-5-s5-la>`
 * **Cited in Hoenen (1954)**: Appendix p. 273 (``S. Th. lect. 10 n. 1894``)
 * **Hoenen's Doctrinal Argument**: Crowning heuristic text of the Codex: *geometrae inveniunt veritatem dividendo*! Geometric theorems latent in potency become immediately manifest (*statim manifestum est videnti*) the moment auxiliary divisions are drawn in act.
@@ -1001,7 +1001,7 @@ aquinas:met:III.7.416 — III.7.416
 
 * **Critical Edition**: ed. Cathala–Spiazzi (Marietti), Lib. III, lect. 7, n. 416
 * **Aristotelian Foundation**: Metaphysics III.2, 997b25–998a19
-* **Euclidean Counterpart**: Tangent line touching a circle at a single indivisible point (Euclid III.16) vs. Protagoras's empiricist objection
+* **Euclidean Counterpart**: Tangent line touching a circle at a single indivisible point (:ref:`Euclid III.16 <euclid:iii.16>`) vs. Protagoras's empiricist objection
 * **Codex Status**: Complementary Metaphysical / Logical Locus
 * **Cited in Hoenen (1954)**: Caput III p. 66 (``S. Th. lect. 7 n. 416``)
 * **Hoenen's Doctrinal Argument**: Refutes Protagoras's claim that because a physical ruler touches a bronze hoop along a segment rather than at a single point, geometry is false: mathematical tangency holds rigorously in *materia intelligibilis*.
@@ -1053,7 +1053,7 @@ aquinas:met:X.2.1938 — X.2.1938
 
 * **Critical Edition**: ed. Cathala–Spiazzi (Marietti), Lib. X, lect. 2, n. 1938
 * **Aristotelian Foundation**: Metaphysics X.1, 1052b20–1053a14
-* **Euclidean Counterpart**: Commensurable unit measure vs. incommensurable magnitudes (Euclid Book X) requiring two measures
+* **Euclidean Counterpart**: Commensurable unit measure vs. incommensurable magnitudes (:ref:`Euclid Book X <euclid:book-x>`) requiring two measures
 * **Codex Status**: Complementary Metaphysical / Logical Locus
 * **Cited in Hoenen (1954)**: Caput VI p. 216 (``l. 2 n. 1938``)
 * **Hoenen's Doctrinal Argument**: Analyzes the nature of quantitative measure (*mensura*): while arithmetic measures by an absolutely indivisible unit, continuous geometry posits a conventional unit foot and discovers magnitudes (like the diagonal) measurable only across two incommensurable dimensions.
@@ -1079,7 +1079,7 @@ aquinas:met:b7-l10 — b7-l10
 
 * **Critical Edition**: ed. Cathala–Spiazzi (Marietti), Lib. VII, lect. 10, nos. 1494–1500 (esp. n. 1496) & lect. 11, nos. 1501–1536
 * **Aristotelian Foundation**: Metaphysics VII.10–11, 1035b31–1037a5
-* **Euclidean Counterpart**: Elements I.def.15 (universal definition of the circle) vs. individual circles in *materia intelligibilis* and semicircles as material parts
+* **Euclidean Counterpart**: :ref:`Elements I.def.15 <euclid:i.def.15>` (universal definition of the circle) vs. individual circles in *materia intelligibilis* and semicircles as material parts
 * **Codex Edition**: Unabridged in :ref:`English (pars-5) <pars-5-s2-en>` · :ref:`Diplomatic Latin <pars-5-s2-la>`
 * **Cited in Hoenen (1954)**: Caput IV p. 101 (``Met. VII lect. 10 (Cath. n. 1496)``)
 * **Hoenen's Doctrinal Argument**: Shows that just as bronze individuates sensible circles, *materia intelligibilis individualis* (designated continuous dimensions) individuates multiple mathematical circles of the same species, while *materia intelligibilis communis* enters mathematical definitions.
@@ -1176,7 +1176,7 @@ aquinas:phys:IV.7 — IV.7
 
 * **Critical Edition**: Leonine II, Lib. IV, lect. 7, nos. 1–12
 * **Aristotelian Foundation**: Physics IV.4, 211b5–212a21
-* **Euclidean Counterpart**: Elements Common Notion 4 & Proposition I.4 (congruence/superposition of figures across immobile spatial positions)
+* **Euclidean Counterpart**: :ref:`Elements Common Notion 4 <euclid:i.cn.4>` & :ref:`Proposition I.4 <euclid:i.4>` (congruence/superposition of figures across immobile spatial positions)
 * **Codex Edition**: Unabridged in :ref:`English (pars-4) <pars-4-s3-en>` · :ref:`Diplomatic Latin <pars-4-s3-la>`
 * **Cited in Hoenen (1954)**: Appendix p. 262 (``lectionem 7``)
 * **Hoenen's Doctrinal Argument**: Explains how the mind abstracts immobile place (*terminus continentis immobilis primus*) by observing successive bodies replacing one another through local translation.
@@ -1274,7 +1274,7 @@ aquinas:scg:I.36 — I.36
 * **Codex Status**: Complementary Metaphysical / Logical Locus
 * **Cited in Hoenen (1954)**: Caput II p. 57 (``S. c. G. I 36``)
 * **Hoenen's Doctrinal Argument**: Shows how our intellect forms affirmative propositions to unite diverse conceptual aspects signifying a single reality.
-* **GEOMETOR Architectural Significance**: Models multi-property equivalence on a single geometric figure in `geometor.elements` (e.g., Euclid I.5–I.6).
+* **GEOMETOR Architectural Significance**: Models multi-property equivalence on a single geometric figure in `geometor.elements` (e.g., :ref:`Euclid I.5 <euclid:i.5>`–I.6).
 
 Scriptum super Libros Sententiarum
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1380,7 +1380,7 @@ aquinas:st:I.7.1 — I.7.1
 
 * **Critical Edition**: Leonine IV, ST I, q. 7, a. 1 (& q. 7, a. 3)
 * **Aristotelian Foundation**: Physics III.6, 207a7–15
-* **Euclidean Counterpart**: Euclid Postulate 2 (indefinite extendibility of a straight line) vs. determinate species of geometric figures (ST I, q. 7, a. 3)
+* **Euclidean Counterpart**: :ref:`Euclid Postulate 2 <euclid:i.post.2>` (indefinite extendibility of a straight line) vs. determinate species of geometric figures (ST I, q. 7, a. 3)
 * **Codex Edition**: Unabridged in :ref:`English (pars-5) <pars-5-s6-en>` · :ref:`Diplomatic Latin <pars-5-s6-la>`
 * **Cited in Hoenen (1954)**: Appendix p. 258 (``S. Th. I q. 7 a. 1``)
 * **Hoenen's Doctrinal Argument**: Establishes that *ipsum esse* is most formal of all (*illud quod est maxime formale omnium est ipsum esse*), whereas quantitative infinity comes from the side of matter lacking formal boundary—and in q. 7 a. 3 shows that the geometer never needs an actually infinite line, only a finite line extendable in potency as far as needed.
@@ -1393,10 +1393,10 @@ aquinas:st:I.75.6 — I.75.6
 
 * **Critical Edition**: Leonine V, ST I, q. 75, a. 6
 * **Aristotelian Foundation**: De Anima I.4, 408b18–29; III.4, 429a24–b5
-* **Euclidean Counterpart**: Necessary connection between form and *per se* property (*sicut triangulo habere tres angulos aequales duobus rectis*, Euclid I.32)
+* **Euclidean Counterpart**: Necessary connection between form and *per se* property (*sicut triangulo habere tres angulos aequales duobus rectis*, :ref:`Euclid I.32 <euclid:i.32>`)
 * **Codex Status**: Complementary Metaphysical / Logical Locus
 * **Cited in Hoenen (1954)**: Appendix p. 280 (``S. Th. I q. 75 a. 6``)
-* **Hoenen's Doctrinal Argument**: Uses Euclid I.32 as the paradigm of *per se* ontological necessity: just as a triangle cannot lack three angles equal to two right angles, so *esse* inseparably follows subsistent intellectual form.
+* **Hoenen's Doctrinal Argument**: Uses :ref:`Euclid I.32 <euclid:i.32>` as the paradigm of *per se* ontological necessity: just as a triangle cannot lack three angles equal to two right angles, so *esse* inseparably follows subsistent intellectual form.
 * **GEOMETOR Architectural Significance**: Illustrates how geometric necessity serves Aquinas as the clearest analogate for metaphysical necessity.
 
 .. _conc-aquinas-st-i-85-1-ad2:

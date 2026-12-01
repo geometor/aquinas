@@ -4,6 +4,7 @@
 :title: On the Origin of the Habit of First Principles (Intellectus) from Sense, Memory, and Experience
 :tags: aquinas, analytica_posteriora
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Traces the genesis of the intellectual habit of first indemonstrable principles (intellectus) from sensation, memory, and collative experience illuminated by the agent intellect.
 
 .. _analytica_posteriora-lect_11:
 .. _analytica_posteriora-lect_11-en:

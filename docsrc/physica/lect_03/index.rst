@@ -4,6 +4,7 @@
 :title: On the Definition of Immobile Place from Local Translation and Themistius's Solution
 :tags: aquinas, physica
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Analyzes immobile place as the innermost unmoving boundary of a containing body, providing the spatial framework grounding rigid translation and congruence of figures.
 
 .. _physica-lect_03:
 .. _physica-lect_03-en:

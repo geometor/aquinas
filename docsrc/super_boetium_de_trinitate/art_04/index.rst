@@ -4,6 +4,7 @@
 :title: Whether Divine Science Treats of What Exists Without Matter and Motion
 :tags: aquinas, super_boetium_de_trinitate
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Clarifies how divine science treats realities existing wholly without matter and motion, distinguishing theological contemplation of separated substances from mathematical abstraction.
 
 .. _super_boetium_de_trinitate-art_04:
 .. _super_boetium_de_trinitate-art_04-en:

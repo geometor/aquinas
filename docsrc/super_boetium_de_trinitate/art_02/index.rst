@@ -4,6 +4,7 @@
 :title: Whether Natural Philosophy Treats of What Exists in Motion and Matter
 :tags: aquinas, super_boetium_de_trinitate
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Explains how natural philosophy achieves true demonstrative science of mobile, material beings by abstracting universal natures that include common sensible matter while leaving aside individual matter.
 
 .. _super_boetium_de_trinitate-art_02:
 .. _super_boetium_de_trinitate-art_02-en:

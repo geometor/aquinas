@@ -4,6 +4,7 @@
 :title: On Positional Directions in Natural Bodies and How They Are Considered by Position in Mathematical Figures
 :tags: aquinas, physica
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Distinguishes intrinsic directional poles in living bodies from purely relational orientation in inanimate bodies and geometric figures considered by position.
 
 .. _physica-lect_06:
 .. _physica-lect_06-en:

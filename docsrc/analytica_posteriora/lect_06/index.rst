@@ -4,6 +4,7 @@
 :title: Against Those Who Deny Demonstration or Posit Circular Demonstration
 :tags: aquinas, analytica_posteriora
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Refutes both infinite regress and circular demonstration by proving that immediate first principles must be known more certainly and believed more firmly than derived conclusions.
 
 .. _analytica_posteriora-lect_06:
 .. _analytica_posteriora-lect_06-en:

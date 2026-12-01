@@ -4,6 +4,7 @@
 :title: On Sound in Act and Potency and Its Fluent Mode of Being in Motion
 :tags: aquinas, de_anima
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Analyzes sound in act and potency as a fluent mode of being existing in motion, contrasting successive phenomena with the permanent being of static geometric magnitudes.
 
 .. _de_anima-lect_02:
 .. _de_anima-lect_02-en:

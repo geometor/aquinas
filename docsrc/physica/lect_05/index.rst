@@ -4,6 +4,7 @@
 :title: On the Perfection of Three-Dimensional Body and the Geometers' Mode of Speaking of a Moving Point
 :tags: aquinas, physica
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Establishes three-dimensional body as the complete genus of continuous magnitude and interprets the geometer's moving point as a generative mode of speaking rather than atomism.
 
 .. _physica-lect_05:
 .. _physica-lect_05-en:

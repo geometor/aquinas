@@ -4,6 +4,7 @@
 :title: On the Necessity of Logic and the Most Certain Mode of Demonstration in the Mathematical Sciences
 :tags: aquinas, analytica_posteriora
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Grounds logic in the reflexivity of human reason and establishes why mathematics exemplifies the most certain mode of scientific demonstration.
 
 .. _analytica_posteriora-lect_01:
 .. _analytica_posteriora-lect_01-en:

@@ -107,7 +107,7 @@ communes animi conceptiones — common conceptions of the mind
 * **Tradition**: Latin (Boethian / Euclidean)
 * **English Rendering**: *common conceptions of the mind*
 
-Boethius's and Aquinas's technical name for Euclidean Common Notions (*koinai ennoiai*), such as 'if equals be subtracted from equals, the remainders are equal' (C.N. 3) and 'every whole is greater than its part' (C.N. 5) (*In I Anal. Post.* lect. 19; *De Veritate* q. 10 a. 6).
+Boethius's and Aquinas's technical name for Euclidean Common Notions (*koinai ennoiai*), such as 'if equals be subtracted from equals, the remainders are equal' (:ref:`C.N. 3 <euclid:i.cn.3>`) and 'every whole is greater than its part' (:ref:`C.N. 5 <euclid:i.cn.5>`) (*In I Anal. Post.* lect. 19; *De Veritate* q. 10 a. 6).
 
 .. _term-compositio-et-divisio:
 
@@ -267,7 +267,7 @@ materia intelligibilis individualis — individual intelligible matter
 * **Tradition**: Latin (Scholastic)
 * **English Rendering**: *individual intelligible matter*
 
-Particular designated continuous dimensions (such as *these* lines or *these* two semicircles) that individuate multiple mathematical figures of the exact same species—allowing the geometer to intersect two distinct circles of equal radius as in Euclid I.1 (In VII Metaph. lect. 10, Cathala #1496).
+Particular designated continuous dimensions (such as *these* lines or *these* two semicircles) that individuate multiple mathematical figures of the exact same species—allowing the geometer to intersect two distinct circles of equal radius as in :ref:`Euclid I.1 <euclid:i.1>` (In VII Metaph. lect. 10, Cathala #1496).
 
 .. _term-materia-sensibilis:
 

@@ -4,6 +4,7 @@
 :title: Whether Speculative Science Is Fittingly Divided into Natural, Mathematical, and Divine
 :tags: aquinas, super_boetium_de_trinitate
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Defends the Boethian and Aristotelian division of speculative science into natural philosophy, mathematics, and divine science according to distinct degrees of separation from matter and motion.
 
 .. _super_boetium_de_trinitate-art_01:
 .. _super_boetium_de_trinitate-art_01-en:
