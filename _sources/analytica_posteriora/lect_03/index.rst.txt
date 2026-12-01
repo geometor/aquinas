@@ -4,6 +4,7 @@
 :title: On Universal Knowledge and Recognizing the Singular Triangle Inscribed in a Semicircle
 :tags: aquinas, analytica_posteriora
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Resolves Plato's Meno paradox of learning by distinguishing universal foreknowledge from simultaneous recognition of a singular triangle inscribed in a semicircle.
 
 .. _analytica_posteriora-lect_03:
 .. _analytica_posteriora-lect_03-en:

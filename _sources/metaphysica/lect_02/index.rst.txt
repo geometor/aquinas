@@ -4,6 +4,7 @@
 :title: On Parts of the Form vs. Parts of Matter: Bronze Circle and Mathematical Circle in Intelligible Matter
 :tags: aquinas, metaphysica
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Distinguishes formal parts from material parts through the bronze circle and mathematical circle, establishing individual intelligible matter as the principle individuating congruent figures.
 
 .. _metaphysica-lect_02:
 .. _metaphysica-lect_02-en:

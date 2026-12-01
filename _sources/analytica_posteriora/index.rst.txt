@@ -74,7 +74,7 @@ Key Scholastic & Mathematical Concepts
    * - *Demonstratio quasi operativa*
      - Quasi-operative demonstration
      - ``Lib. I, lect. 2 & lect. 18``
-     - Aquinas's technical characterization of Euclidean constructive propositions (such as *Elements* I.1 and I.46), which demonstrate the mathematical existence (*quia est*) of composite figures like the equilateral triangle and square from presupposed lines and circles before proving further attributes of them.
+     - Aquinas's technical characterization of Euclidean constructive propositions (such as *Elements* :ref:`I.1 <euclid:i.1>` and :ref:`I.46 <euclid:i.46>`), which demonstrate the mathematical existence (*quia est*) of composite figures like the equilateral triangle and square from presupposed lines and circles before proving further attributes of them.
    * - *Dignitates / Communes animi conceptiones*
      - Axioms / Common conceptions of the mind
      - ``Lib. I, lect. 5 & lect. 18–19``

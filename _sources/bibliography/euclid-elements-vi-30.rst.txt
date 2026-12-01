@@ -13,7 +13,7 @@ Elements (euclid:elements:VI.30)
 
 **Author / Editor**: Euclid of Alexandria (fl. c. 300 BC)
 
-* **Edition / Locus**: Book VI, Proposition 30 (Division in Extreme and Mean Ratio — Golden Section)
+* **Edition / Locus**: :ref:`Book VI, Proposition 30 <euclid:vi.30>` (Division in Extreme and Mean Ratio — Golden Section)
 
 .. citation-formats::
 

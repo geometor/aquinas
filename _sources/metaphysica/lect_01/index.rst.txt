@@ -4,6 +4,7 @@
 :title: On the Division of Per Se Being into Ten Categories and Being Signified by Propositional Judgment
 :tags: aquinas, metaphysica
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Divides per se being into the ten categories and distinguishes real categorial being from veritative being signified by affirmative and negative propositional judgment.
 
 .. _metaphysica-lect_01:
 .. _metaphysica-lect_01-en:

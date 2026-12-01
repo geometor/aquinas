@@ -4,6 +4,7 @@
 :title: On Democritus's Account of Motion and How Geometers Imagine a Moving Point Describing a Line
 :tags: aquinas, de_anima
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Expounds Aristotle's refutation of Xenocrates's self-moving number and clarifies how geometers speak of a moving point generating a line without composing continua of points.
 
 .. _de_anima-lect_01:
 .. _de_anima-lect_01-en:

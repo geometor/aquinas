@@ -4,6 +4,7 @@
 :title: That No Particular Science Demonstrates Its Own Proper Principles, Which Belong to First Philosophy
 :tags: aquinas, analytica_posteriora
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Demonstrates that no particular science can prove its own proper principles, which must belong per se to its subject-genus and find defense only in First Philosophy.
 
 .. _analytica_posteriora-lect_07:
 .. _analytica_posteriora-lect_07-en:

@@ -4,6 +4,7 @@
 :title: On the Twofold Foreknowledge (That It Is and What It Is) of Subject and Attribute: Unit and Triangle
 :tags: aquinas, analytica_posteriora
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Distinguishes twofold foreknowledge—that a primary subject exists and what a name signifies—contrasting the arithmetic unit with the geometric triangle and Euclid's quasi-operative constructions.
 
 .. _analytica_posteriora-lect_02:
 .. _analytica_posteriora-lect_02-en:

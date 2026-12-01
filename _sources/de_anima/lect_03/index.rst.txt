@@ -4,6 +4,7 @@
 :title: On the Object of the Intellect: Flesh and Bone vs. the Continuum, the Snub vs. the Straight, and Reflection upon the Phantasm
 :tags: aquinas, de_anima
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Distinguishes sensible flesh and bone from the continuous geometric magnitude and the snub from the straight, establishing how intellect reflects upon phantasms in mathematical abstraction.
 
 .. _de_anima-lect_03:
 .. _de_anima-lect_03-en:

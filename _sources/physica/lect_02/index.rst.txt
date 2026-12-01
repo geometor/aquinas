@@ -4,6 +4,7 @@
 :title: On Action and Passion and the Division of Being into Ten Categories Proportional to Modes of Predicating
 :tags: aquinas, physica
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Derives the ten categories from modes of predicating action and passion and highlights how geometric definitions and circle generation exhibit quantitative form apart from physical change.
 
 .. _physica-lect_02:
 .. _physica-lect_02-en:

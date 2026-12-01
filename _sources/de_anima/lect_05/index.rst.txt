@@ -4,6 +4,7 @@
 :title: How the Soul Is in a Way All Things, the Hand the Organ of Organs, and the Intellect the Form of Forms
 :tags: aquinas, de_anima
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Synthesizes Aristotelian noetics around the intellect as the form of forms and the human hand as the organ of organs, grounding constructive instrumentation in rational openness.
 
 .. _de_anima-lect_05:
 .. _de_anima-lect_05-en:

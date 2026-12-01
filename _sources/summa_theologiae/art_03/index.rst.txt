@@ -4,6 +4,7 @@
 :title: That Esse Is the Actuality of All Acts and the Perfection of All Perfections
 :tags: aquinas, summa_theologiae
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves in De Potentia that esse is the actuality of all acts and the perfection of all perfections, anchoring the distinction between self-evident propositions in themselves and to us.
 
 .. _summa_theologiae-art_03:
 .. _summa_theologiae-art_03-en:

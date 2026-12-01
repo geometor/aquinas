@@ -13,7 +13,7 @@ Elements (euclid:elements:I.1)
 
 **Author / Editor**: Euclid of Alexandria (fl. c. 300 BC)
 
-* **Edition / Locus**: Book I, Proposition 1 (Equilateral Triangle Construction)
+* **Edition / Locus**: :ref:`Book I, Proposition 1 <euclid:i.1>` (Equilateral Triangle Construction)
 
 .. citation-formats::
 

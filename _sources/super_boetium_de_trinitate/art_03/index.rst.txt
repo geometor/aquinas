@@ -4,6 +4,7 @@
 :title: Whether Mathematical Consideration Is Without Motion and Matter Concerning Things That Exist in Matter (On Intelligible Matter)
 :tags: aquinas, super_boetium_de_trinitate
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Establishes the decisive distinction between abstraction of the whole, mathematical abstraction of form in intelligible matter, and negative metaphysical separation (separatio).
 
 .. _super_boetium_de_trinitate-art_03:
 .. _super_boetium_de_trinitate-art_03-en:

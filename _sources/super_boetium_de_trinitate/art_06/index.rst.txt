@@ -4,6 +4,7 @@
 :title: Whether in Divine Things Imagination Must Be Altogether Relinquished (Why Mathematical Judgment Terminates at the Imagination)
 :tags: aquinas, super_boetium_de_trinitate
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves why divine science must transcend sensory images whereas mathematical judgment necessarily terminates at the imagination, verifying exact quantitative relations in spatial phantasms.
 
 .. _super_boetium_de_trinitate-art_06:
 .. _super_boetium_de_trinitate-art_06-en:

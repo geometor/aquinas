@@ -4,6 +4,7 @@
 :title: What Unqualified Scientific Knowledge Is and How Demonstration Proceeds from Primary, True, Immediate Causes
 :tags: aquinas, analytica_posteriora
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Defines unqualified scientific knowledge and explains why strict demonstration must proceed from true, primary, immediate, better-known, and causal premises.
 
 .. _analytica_posteriora-lect_04:
 .. _analytica_posteriora-lect_04-en:
