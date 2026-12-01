@@ -4,6 +4,7 @@
 :title: On the Three Elements Required in Every Demonstrative Science: Subject-Genus, Proper Attributes, and Common Axioms
 :tags: aquinas, analytica_posteriora
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Sets out the three elements required in every demonstrative science—subject-genus, common axioms contracted analogically, and proper attributes—illustrating them with rational and surd lines.
 
 .. _analytica_posteriora-lect_08:
 .. _analytica_posteriora-lect_08-en:

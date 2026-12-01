@@ -15,6 +15,7 @@
 :year_label: ca. 1267–1268
 :tracks: English: index | Latin: title-la
 :excerpt: Aquinas's psychological foundations for mathematics: why the human soul never understands without turning to phantasms (conversio ad phantasmata), the distinction between physical flesh/bone and spatial continuum, and the hand as organ of organs.
+:card_image: de_anima/lect_01/figure.svg
 
 .. _de_anima:
 .. _de_anima-index:

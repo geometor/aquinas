@@ -4,6 +4,7 @@
 :title: Whether One Must Proceed Rationally in Natural Things, Disciplinably in Mathematics, and Intellectually in Divine Things
 :tags: aquinas, super_boetium_de_trinitate
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Expounds Boethius's three methodological modes of inquiry—proceeding rationally in physics, disciplinably (with highest demonstrative certitude) in mathematics, and intellectually in metaphysics.
 
 .. _super_boetium_de_trinitate-art_05:
 .. _super_boetium_de_trinitate-art_05-en:

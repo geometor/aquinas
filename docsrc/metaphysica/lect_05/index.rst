@@ -4,6 +4,7 @@
 :title: On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)
 :tags: aquinas, metaphysica
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Expounds Aristotle's landmark analysis of geometric discovery: theorems latent in potency become immediately manifest to intellect when auxiliary constructions divide figures in act.
 
 .. _metaphysica-lect_05:
 .. _metaphysica-lect_05-en:
@@ -11,8 +12,8 @@
 .. _pars-5-s5-en:
 .. _pars-5-s5:
 
-Metaphysics Book IX, Lecture 10 — On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)
-====================================================================================================================
+Metaphysics Book IX, Lecture 10 — On Discovering Geometric Truth by Dividing Figures in Act (Triangle Angle-Sum and Semicircle Right Angle)
+===========================================================================================================================================
 
 .. rubric:: *In IX Metaphysicorum, Lectio 10 — De inventione veritatis geometricae per divisionem figurarum in actu (Euclides I.32 et III.31)*
 

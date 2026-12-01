@@ -8,8 +8,8 @@
 .. _metaphysica-s5-notes:
 .. _pars-5-s5-notes:
 
-Commentary & Notes — On Discovering Geometric Truth by Dividing Figures in Act (Euclid I.32 and III.31)
-=======================================================================================================
+Commentary & Notes — On Discovering Geometric Truth by Dividing Figures in Act (Triangle Angle-Sum and Semicircle Right Angle)
+==============================================================================================================================
 
 .. rubric:: *Aristotelian Sources, Euclidean Counterparts, Hoenen's Noetics, and GEOMETOR Significance*
 
@@ -21,7 +21,7 @@ In *Metaphysics* Θ.9 (1051a21–33), :person:`Aristotle <aristotle>` compressed
 Euclidean & Classical Geometric Counterparts
 --------------------------------------------
 
-Aquinas supplies full, crystal-clear reconstructions of both Euclidean theorems cited by :person:`Aristotle <aristotle>`! First (Marietti nn. 1889–1890), for the theorem that a triangle's interior angles equal two right angles (*Elements* I.32), Aquinas produces base *AC* of triangle *ABC* continuously to form an exterior angle at *C*; invoking *Elements* I.13 (a straight line standing on a straight line makes two right angles or angles equal to two right angles) alongside the equality of the exterior angle to the two opposite interior angles (proved in :person:`Euclid <euclid>` via a parallel through *C* using I.29 and Postulate 2), the angle-sum theorem becomes immediately visible. Second (Marietti nn. 1891–1893), for Thales's theorem that every angle inscribed in a semicircle is a right angle (*Elements* III.31), Aquinas bisects diameter *AC* at center *D* and draws radius *DB*; because *DA*, *DC*, and *DB* are equal radii, triangles *DBA* and *DBC* are isosceles (*Elements* I.5), and by applying the exterior angle property (*Elements* I.32) to angles *BDC* and *ADB* at the center—whose sum equals two right angles (*Elements* I.13)—their sum is shown to be double the inscribed angle *ABC*, proving immediately that *ABC* is one right angle (a famously elegant pre-Euclidean variant of *Elements* III.31 preserved by Pappus and Eutocius!).
+Aquinas supplies full, crystal-clear reconstructions of both Euclidean theorems cited by :person:`Aristotle <aristotle>`! First (Marietti nn. 1889–1890), for the theorem that a triangle's interior angles equal two right angles (*Elements* :ref:`I.32 <euclid:i.32>`), Aquinas produces base *AC* of triangle *ABC* continuously to form an exterior angle at *C*; invoking *Elements* :ref:`I.13 <euclid:i.13>` (a straight line standing on a straight line makes two right angles or angles equal to two right angles) alongside the equality of the exterior angle to the two opposite interior angles (proved in :person:`Euclid <euclid>` via a parallel through *C* using I.29 and :ref:`Postulate 2 <euclid:i.post.2>`), the angle-sum theorem becomes immediately visible. Second (Marietti nn. 1891–1893), for Thales's theorem that every angle inscribed in a semicircle is a right angle (*Elements* :ref:`III.31 <euclid:iii.31>`), Aquinas bisects diameter *AC* at center *D* and draws radius *DB*; because *DA*, *DC*, and *DB* are equal radii, triangles *DBA* and *DBC* are isosceles (*Elements* :ref:`I.5 <euclid:i.5>`), and by applying the exterior angle property (*Elements* :ref:`I.32 <euclid:i.32>`) to angles *BDC* and *ADB* at the center—whose sum equals two right angles (*Elements* :ref:`I.13 <euclid:i.13>`)—their sum is shown to be double the inscribed angle *ABC*, proving immediately that *ABC* is one right angle (a famously elegant pre-Euclidean variant of *Elements* :ref:`III.31 <euclid:iii.31>` preserved by Pappus and Eutocius!).
 
 Hoenen's De Noetica Geometriae & Judgment Theory
 ------------------------------------------------

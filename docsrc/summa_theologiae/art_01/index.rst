@@ -4,6 +4,7 @@
 :title: Being Itself as Most Formal of All; the Geometer's Infinite Line; Apprehending Absolute Being
 :tags: aquinas, summa_theologiae
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Contrasts quantitative limitation and the geometer's potentially infinite line against subsistent being itself (Ipsum Esse), clarifying how created intellect apprehends being and magnitude.
 
 .. _summa_theologiae-art_01:
 .. _summa_theologiae-art_01-en:

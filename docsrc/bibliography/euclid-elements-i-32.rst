@@ -13,7 +13,7 @@ Elements (euclid:elements:I.32)
 
 **Author / Editor**: Euclid of Alexandria (fl. c. 300 BC)
 
-* **Edition / Locus**: Book I, Proposition 32 (Interior Angles of a Triangle Equal Two Right Angles)
+* **Edition / Locus**: :ref:`Book I, Proposition 32 <euclid:i.32>` (Interior Angles of a Triangle Equal Two Right Angles)
 
 .. citation-formats::
 

@@ -4,6 +4,7 @@
 :title: On Common Conceptions of the Mind, Hypotheses, Postulates, and Why the Geometer Does Not Demonstrate of Lines Drawn in Dust
 :tags: aquinas, analytica_posteriora
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Distinguishes common conceptions of the mind, hypotheses, and postulates, explaining why the geometer demonstrates not of imperfect lines drawn in dust but of intelligible magnitudes signified through them.
 
 .. _analytica_posteriora-lect_09:
 .. _analytica_posteriora-lect_09-en:

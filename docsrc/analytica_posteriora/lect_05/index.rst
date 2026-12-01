@@ -4,6 +4,7 @@
 :title: On the Division of Immediate Principles into Axioms, Hypotheses, and Postulates
 :tags: aquinas, analytica_posteriora
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Divides immediate demonstrative principles into self-evident axioms (dignitates), hypotheses (suppositiones), and postulates (petitiones), mapping Aristotle's taxonomy onto Euclid's foundations.
 
 .. _analytica_posteriora-lect_05:
 .. _analytica_posteriora-lect_05-en:

@@ -4,6 +4,7 @@
 :title: How One Science Is More Certain and Prior to Another: The Unit Without Position and the Point Having Position
 :tags: aquinas, analytica_posteriora
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Ranks scientific certitude and priority by ontological simplicity, contrasting the arithmetic unit without position against the geometric point having position in the continuum.
 
 .. _analytica_posteriora-lect_10:
 .. _analytica_posteriora-lect_10-en:

@@ -4,6 +4,7 @@
 :title: How the Name and Notion of Actuality Are Derived First from Sensible Motion
 :tags: aquinas, metaphysica
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Refutes the Megarian denial of potency and shows how the name and notion of actuality arise first from sensible motion while illuminating the habitual potency of geometry.
 
 .. _metaphysica-lect_04:
 .. _metaphysica-lect_04-en:

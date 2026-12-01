@@ -4,6 +4,7 @@
 :title: How the Mathematician Differs from the Natural Philosopher and Why There Is No Falsehood in Those Who Abstract
 :tags: aquinas, physica
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Distinguishes the mathematician from the natural philosopher and defends the realist maxim abstrahentium non est mendacium—considering figure apart from sensible matter entails no falsehood.
 
 .. _physica-lect_01:
 .. _physica-lect_01-en:

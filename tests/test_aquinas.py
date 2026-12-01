@@ -114,7 +114,7 @@ def test_concordance_and_apparatus_registries() -> None:
         assert entry.key in citations
 
 
-def test_full_codex_integrity_and_rst_compilation() -> None:
+def test_full_codex_integrity_and_rst_compilation(tmp_path: Path) -> None:
     stats = verify_codex_integrity()
     assert stats["parts"] == 5
     assert stats["sections"] == 37
@@ -123,10 +123,11 @@ def test_full_codex_integrity_and_rst_compilation() -> None:
     assert stats["concordance_keys"] == 78
 
     repo_root = get_resources_dir().parent
-    compiled_stats = compile_all(repo_root)
+    (tmp_path / "resources").symlink_to(repo_root / "resources")
+    compiled_stats = compile_all(tmp_path)
     assert compiled_stats == stats
 
-    docsrc_dir: Path = repo_root / "docsrc"
+    docsrc_dir: Path = tmp_path / "docsrc"
     assert (docsrc_dir / "index.rst").is_file()
 
     # Prooemium tracks and figure
@@ -152,19 +153,21 @@ def test_full_codex_integrity_and_rst_compilation() -> None:
 
     assert total_units == 37
 
-    # Shared Apparatus at docsrc root
-    for app_file in ("concordance.rst", "bibliography.rst", "people/index.rst", "glossary.rst"):
+    # Shared Apparatus compiled into tmp_path/docsrc
+    for app_file in ("concordance.rst", "bibliography.rst", "persons.rst", "glossary.rst"):
         assert (docsrc_dir / app_file).is_file()
 
-    # Verify anchor presence in apparatus RST files
+    # Verify anchor presence in compiled & live apparatus RST files
     bib_rst = (docsrc_dir / "bibliography.rst").read_text(encoding="utf-8")
     for k in load_citations():
         assert f".. _cite-{slugify_apparatus_key(k)}:" in bib_rst
 
-    persons_rst = "\n".join(p.read_text(encoding="utf-8") for p in sorted((docsrc_dir / "people").glob("*.rst")))
+    live_docsrc = repo_root / "docsrc"
+    assert (live_docsrc / "people" / "index.rst").is_file()
+    persons_rst = "\n".join(p.read_text(encoding="utf-8") for p in sorted((live_docsrc / "people").glob("*.rst")))
     for k in load_persons():
         assert f".. _person-{slugify_apparatus_key(k)}:" in persons_rst
 
-    glossary_rst = (docsrc_dir / "glossary.rst").read_text(encoding="utf-8")
+    glossary_rst = (live_docsrc / "glossary.rst").read_text(encoding="utf-8")
     for k in load_glossary():
         assert f".. _term-{slugify_apparatus_key(k)}:" in glossary_rst

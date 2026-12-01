@@ -4,6 +4,7 @@
 :title: That No Continuum (Line, Time, or Motion) Can Be Composed of Indivisible Points
 :tags: aquinas, physica
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Presents Aristotle's apodictic demonstration that no continuum—line, motion, or time—can be composed of indivisible points, grounding Euclid's non-atomistic continuum.
 
 .. _physica-lect_04:
 .. _physica-lect_04-en:
