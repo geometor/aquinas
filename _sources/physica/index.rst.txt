@@ -16,6 +16,8 @@
 :tracks: English: index | Latin: title-la
 :excerpt: Aquinas's physical doctrine on mathematical entities: abstrahentium non est mendacium (no falsehood in abstraction), immobile place grounding rigid translation, the impossibility of composing a continuum from indivisible points, and three-dimensional magnitude.
 :card_image: physica/lect_04/figure.svg
+:kicker: Critical Latin & English Codex · ca. 1268–1273 · Physics & De Caelo · 4 Tracks
+:media_style: vector
 
 .. _physica:
 .. _physica-index:

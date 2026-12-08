@@ -18,6 +18,7 @@
 :kicker: Treatise V · c. 1270–1272 · 5 Lectures · 4 Tracks
 :description: Individual versus common intelligible matter, mathematical intermediates, and the landmark analysis of geometric discovery: geometers bring hidden truths to light by dividing figures in act…
 :card_image: metaphysica/lect_05/figure.svg
+:media_style: vector
 
 .. _metaphysica:
 .. _metaphysica-index:

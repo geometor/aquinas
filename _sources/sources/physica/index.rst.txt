@@ -11,7 +11,7 @@
 Commentaries on Physics and On the Heavens — Sources & Build
 ============================================================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read Commentaries on Physics and On the Heavens </physica/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read Commentaries on Physics and On the Heavens </physica/index>`
 
 The Journey
 -----------
@@ -23,8 +23,6 @@ Semantic Assembly & Graphics
 
 * **Parallel Track Assembly** — Primary witness texts and English translations are organized into folder-per-unit codex nodes (EN · LA · Summary · Notes) via ``photon-platform/publish``, keeping primary translations separate from summaries and notes.
 * **Vector Diagrams** — Figures are authored as clean theme-aware SVGs co-located with their corresponding units.
-
-.. include:: _stats.rst.inc
 
 Specimen Pages
 --------------

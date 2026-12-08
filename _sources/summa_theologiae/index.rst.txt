@@ -16,6 +16,8 @@
 :tracks: English: index | Latin: title-la
 :excerpt: Aquinas's mature theological syntheses: Ipsum Esse as the actuality of all acts, the geometer's infinite line, turning to phantasms in the Summa Theologiae, and the origin of indemonstrable principles in De Potentia and De Veritate.
 :card_image: summa_theologiae/art_01/figure.svg
+:kicker: Critical Latin & English Codex · ca. 1256–1273 · Summa & Disputed Questions · 4 Tracks
+:media_style: vector
 
 .. _summa_theologiae:
 .. _summa_theologiae-index:
