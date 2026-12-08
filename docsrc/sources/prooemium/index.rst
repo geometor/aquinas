@@ -7,7 +7,7 @@
 Introduction — Aquinas's Philosophy of Mathematical Science — Sources & Build
 =============================================================================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read Introduction — Aquinas's Philosophy of Mathematical Science </prooemium/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read Introduction — Aquinas's Philosophy of Mathematical Science </prooemium/index>`
 
 The Journey
 -----------
@@ -19,8 +19,6 @@ Semantic Assembly & Graphics
 
 * **Parallel Track Assembly** — Primary witness texts and English translations are organized into folder-per-unit codex nodes (EN · LA · Summary · Notes) via ``photon-platform/publish``, keeping primary translations separate from summaries and notes.
 * **Vector Diagrams** — Figures are authored as clean theme-aware SVGs co-located with their corresponding units.
-
-.. include:: _stats.rst.inc
 
 Specimen Pages
 --------------
